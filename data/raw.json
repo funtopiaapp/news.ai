@@ -1,35 +1,1241 @@
 {
- "fetched_at": "2026-12-19T06:10:42.460502+00:00",
+ "fetched_at": "2026-12-19T12:20:57.789640+00:00",
  "sections": {
   "immigration": {
    "title": "Immigration: EB-1 & L-1A",
    "blurb": "Green-card and work-visa news that matters for EB-1 and L-1A holders.",
-   "items": []
+   "items": [
+    {
+     "title": "US proposes doubling premium processing time for EB-1 green card petitions; Indian professionals may face - The Times of India",
+     "link": "https://news.google.com/rss/articles/CBMipAJBVV95cUxNcnhsWnI0dmV6Y3NmV2RUWnEtVXAxdmVhcnpzVTlXVnVaOElLNldwaG9pTDFHaEdDQ0ptMHBrSUxLM25KRGpIdkNGNWtWYm5zaFRaSVY5djFiaU5FWVBjNTAyYk5xbkxZUFU0RjQyYnlkNUs1Uzc4dl94ZC1wWVQxSTgwMmRudmNyUFpOTmRFUGNQUDIzY1Y1T0w3b2F1bmtFd1ZyMEJqNUFNc2tqbjI5aWZYOEZlbTZmMjFnWTFoMEtfanVGVVljYThFLWRxbV9kYlFJWmpMRnRzaEN5Rl9uWjlmcVQ4YWZ1akhVU1RfaFNLZXhCa3dyTGlONmtXU21iSWhfV25Jc09JcW5nX082WEZlRk1oSWd1clZ3bWk2VURKNkdl0gGqAkFVX3lxTE5QUlFoTXo4Mm1SLUJTUGpKOGotdzNYNXh1WnBtMHRxaHpRN3JwS28zMnNoejlMcmFBTmxaWjNnME1rc0JDa29pQ21CeW5VZ0FnRTdweWlLbTdsN1lGcGFJeEdUVTZSRU1saUNsS2dSNGFRWGViQjdhVGNsX3ZvbG82MDlERjFxVlp5b1JDOFkySFkyanNBdG45SndFdE5mWE9OVFVwdFhHaHdxaXBxNzh4eHhtUG9xMFQ1Z2dxZWlpbGIzRE1kbDZVR3F1b0RYdWotNmxTOHRHT1VyNi1NTzAydDNTeGl3RjF6SU1oVFR4empKSWNfemRsakhaREt6UzR5U3VTRjdoN1lGOEhVLXFCUERwTjNxSXd2RlY3ZzJpcTRXM3VjOUtiNGc?oc=5",
+     "source": "The Times of India",
+     "feed": "EB-1 updates",
+     "published": "2026-12-15T15:30:00+00:00",
+     "snippet": "US proposes doubling premium processing time for EB-1 green card petitions; Indian professionals may face The Times of India"
+    },
+    {
+     "title": "DHS Proposes Longer Green Card Processing Times for EB-1 - Demokratis.co.id",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE90NnBqTmtndHN6SGlabXJ0SURiWGVPVUpkcjBtblNyUXZnS05XMVlrejRiS0NQOUkzQzBBSkU2Z012U00xT0F0RVV2bzJDV2ljZnBKUFczM3JZSzk0eFNmTlR3LXE?oc=5",
+     "source": "Demokratis.co.id",
+     "feed": "EB-1 updates",
+     "published": "2026-12-14T18:09:00+00:00",
+     "snippet": "DHS Proposes Longer Green Card Processing Times for EB-1 Demokratis.co.id"
+    },
+    {
+     "title": "E-2 vs. L-1A: Moving British staff to a new US office - London Business News",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTUhUMW5saXJYZ3hvWlF6UE5CRV9nRG0wYW9FTmVzUmE5b0ZJN1JVTktEMVNFZFAwd0RDdU5wU1lRWTZIcUlkMXJmZU1XZUNjTFJESWZrd01Xb1lockZCZkR6SW1qcURRUE1uTXhCYnhaMU85bzNTMmszdnd6d3Q3RHB0Qno2RzNkWGFFQQ?oc=5",
+     "source": "London Business News",
+     "feed": "L-1A news",
+     "published": "2026-12-14T15:28:25+00:00",
+     "snippet": "E-2 vs. L-1A: Moving British staff to a new US office London Business News"
+    },
+    {
+     "title": "AAO Adopted Decision: L-1A Manager Can Rely on Foreign Parent Staff - immigration-analytics.com",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNM0ZEeV9MNXBJZXJVNzlHUEJZTDRqLTMydXUxNTNRbXdnbjFBUjE0Wnljai1BdmZzOC1LYlctN3piZUJVS2w1ZG9kLU5Ya0RYc3JpSFlfUXFSZTRKdXBaWHpsSEd5S2pqRDc0eGtjNWVUeU9DdnFTMjhmVVU3NUJZUndyUHZ5eldk?oc=5",
+     "source": "immigration-analytics.com",
+     "feed": "L-1A news",
+     "published": "2026-12-11T13:12:10+00:00",
+     "snippet": "AAO Adopted Decision: L-1A Manager Can Rely on Foreign Parent Staff immigration-analytics.com"
+    },
+    {
+     "title": "Waiting for a US Green Card? What the December 2026 Visa Bulletin means for Indians - The Indian Express",
+     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPeTZQQXJud0MzQS0zRmk0QV8zdXROVnF5bW1LYnUyRGRHZmRGYUQ2OVVRV2JaVzNCQzhsdjRaYVJoRWVOaEFqelN4aVZWczVxLWNyMWNhSFp6UnFyeGY1RE9NVkd6LWZ5TGpQQzRtU2p6Mnpac2xMNmIzNUN5SXA4OHJYT3BGZGJEaGU2UFBxOTNjRnZWSWVKUS1wRlRJS1hOcXAtaGZaSkduOGw2MFZxR1NlbGxmazNhSmZTNDhCbkpNUU5LNEdSOTNScFQxdFVwZmRScDZ4c9IB3gFBVV95cUxNUFF2SlR0QlZMeHVVNGJZei03RFNBdk9paFdmcXdkZmtlQ2oxS1BTN3JCM1RxWjg4bTZvMDdrQmcxSHBsbG1pU0pQWnNFNmpMYlY2R3lxLXdnd05wcm5jYW1qMFdRaXk0WF9Xbi1Vc2VWTTFJSmhZMGxRQ2RBMTdTMm5MQlVoaU1USWM2Rmg3TmRfY3lUeEpXN1BLNk9Dcm1oU2EyZGdiV01hQjZLa2J5NUd3dVBCTU9DRkItVzZYRU14YkVLYmU1SVktbGMtMXN5RVlRYjdqY2E1OW81Mnc?oc=5",
+     "source": "The Indian Express",
+     "feed": "EB-1 updates",
+     "published": "2026-12-08T08:00:00+00:00",
+     "snippet": "Waiting for a US Green Card? What the December 2026 Visa Bulletin means for Indians The Indian Express"
+    },
+    {
+     "title": "December 2026 Visa Bulletin: Dates, What Moved & How to File - immigration-analytics.com",
+     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1PTThqdk13czFjMUFDZ2txYk9oVnFoelBnZ0ZUOUk5c2JGa2lsV0Q5aDdydXh5NnpCU3VjbU1oNTctVnVKY1RYWUExVnlmN0ZncjJjX0h4QlFtTEp1VGh3UTFlaXpPREpyTkR6TWVXRDRyU2xpMFE4VkpXUDI3UQ?oc=5",
+     "source": "immigration-analytics.com",
+     "feed": "EB-1 updates",
+     "published": "2026-12-08T08:00:00+00:00",
+     "snippet": "December 2026 Visa Bulletin: Dates, What Moved & How to File immigration-analytics.com"
+    },
+    {
+     "title": "Visa Bulletin: What Changed For You This Month (Incl. F2A) - Legal 500",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOQTVQekliUUY5UWlERmNhMWFzM2J2MUxCbFljTG90bzN2R1FyNm1XWGE2eVBocXB5X0lsNzQtRlQtNm1ORThiVEdTSjJ4UWstcUdDMVRheE9WN0hHVnE5LVlYTThDTEhyVVc2cEdrNkNWa0o2eFNTQkFDaXo2bVA4cDdTbVNQRmdxTjN3UXJ4RlI1OGQ0SXZaZVJxZ01BaWttQXE1MGNMMF9aQWcwM21ncHJ3SnVSR2hHdkE?oc=5",
+     "source": "Legal 500",
+     "feed": "EB-1 updates",
+     "published": "2026-12-04T08:00:00+00:00",
+     "snippet": "Visa Bulletin: What Changed For You This Month (Incl. F2A) Legal 500"
+    },
+    {
+     "title": "US December 2026 Visa Bulletin Holds EB-1 and EB-2 Cutoffs Steady While Warning of Retrogression - CASRAI",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVmN2cXdrRVBIckozSEhhUjhZT1ZWRmZacWpMUFRJMzNvR2JzQ0hqeE5wcDN0a00xWDZWQ2hRamdIVTNpbEszSmxWSDF1ZlBhdGdSRVJidnpHeTNMUzc0NnktUVF0RnY4a1draTZOeEo5eUN4SXA2QkN1QzFaQ0gtV3hYcEtPUldjQXRPUDF0VlU?oc=5",
+     "source": "CASRAI",
+     "feed": "EB-1 updates",
+     "published": "2026-12-03T08:00:00+00:00",
+     "snippet": "US December 2026 Visa Bulletin Holds EB-1 and EB-2 Cutoffs Steady While Warning of Retrogression CASRAI"
+    },
+    {
+     "title": "US green card backlogs continue for Indians as December 2026 visa bulletin shows limited progress - Moneycontrol.com",
+     "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQekppdThIeGF4OURRaGlmbzJOa3VsQzRLY2gyU3hrMkh0emxIMkstOFZpQWxVMTVwMXY5QzhrRmRRNWEteTlIdXRzZFNDRDdzOVBvRUJUMDh1YzRZa1U3YmQyU1FXMHpxS2gzb01iNVZITHBXR0FreDBMWHl2dGJ2ZDNhQVVZTnlhbEFaMlJVSjZieENhMDYxMmNodlRDYjJrU080dnJhWXBhc3dSNmJIcEdVSjVLUWxsOVZ5a0tfdEtDYzZzVm9PdnNwb1VNMFFkdUd0akYtS1Fydnh2OFdNZEhuZElZNl9IR1HSAe8BQVVfeXFMUDI5OVd2MEpkbjhpcjU1bWtuSmVpSVlHekoyTEVBWldSLV9BdHU2M0lQX21wbEc4czhtYXg0WUQ1TmlrZUJ5clc4VGtIV2VZU0M0anpCX2xvUzdfdUhaamFIS2x1S3pwLXc5LVloTEVMV2tXMEc3a1F4Ri1xUE92aXFjZ3hVdmF5QkdLc1R6dzBnS09GeWRXUjNsbmRyckFNeTNNaVE0NzdZLUN5a2FVaHhiU093VXNZdHNpWXFoZjBVOTRPUW4tamt5VTRCYm5mZ1NhM1Nva3BMdkg3MEZ2UWVBSUtiS3VYcjdETnRSRVk?oc=5",
+     "source": "Moneycontrol.com",
+     "feed": "EB-1 updates",
+     "published": "2026-12-02T09:37:16+00:00",
+     "snippet": "US green card backlogs continue for Indians as December 2026 visa bulletin shows limited progress Moneycontrol.com"
+    },
+    {
+     "title": "December 2026 Visa Bulletin: Green Card Backlogs, Notable Advances, and What Lies Ahead in 2027 - Chugh, LLP - Attorneys & CPAs",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRlk2WXRPb0RvT3NhY1BjVUNqVnNzbkFycTBwZTZEeFBqNHdDX1pCT0ROd1R4Z2ZWMXVlNDM1RHRmdUtHNE9ZSVA3V0NsckFVLWh6WENrRW9KOFVoTTFxQUFhc0plVEJqQ2F4Q3UySFhCaUlsN01fUnBKeVdwa1dJbFAwcmxCd21zR2RYSjlrSXFlYkxJUlExdzRRMUR6QkkwOUU4RjdCWDBjQ2FRb181SUFBSERpbHNFaGxF?oc=5",
+     "source": "Chugh, LLP - Attorneys & CPAs",
+     "feed": "EB-1 updates",
+     "published": "2026-12-01T08:00:00+00:00",
+     "snippet": "December 2026 Visa Bulletin: Green Card Backlogs, Notable Advances, and What Lies Ahead in 2027 Chugh, LLP - Attorneys & CPAs"
+    },
+    {
+     "title": "US Visa Bulletin December 2026: Latest Green Card priority dates for India, EB-1, EB-2, EB-3 and Family based Visas - Education Times",
+     "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPaVBQNGNzaTFzV05QOEVndjh2Q2VaN0ZLWFJLb09XSXhMcDVWSUsxdENmUGs5Z3o2LUVSRC10ZUdCcjNJa3kteXVjLVVJNFpCYXNtVmlYXzJkTTcwUmJRZ1c1Yi1Xei1rWVltTkhIdWVSTUZZQWN4SHZtckVWRXdUaWF1M0hxczhlTkN2OEstU3RMWGhYVW9IV2lHbGN0d0FYM1haMVk2OVRPOURSbDlYSUdVWm1sWWdOMmFiTVFtOGhfX3lNWVF1c2o1OERidEtrampqZF95bU9WWUhwSzkxR1EzVUduVXVDZUl0aVdhWXQ0TExGcEt5Tm5CMEF2cjlKa1JZMWZCNU9wRTRZemfSAZMCQVVfeXFMTWRuMWYzSUNuYzQta3ZIM2tsTUFvOUtELVZMYWFOQWxsUlowenpCYlA0bkJBMXhRWUMtWFRiVnFlT0VjSmgwY2NmNVk2WUtxczVaZ24wcWVpUHZkcmwxSTlCX1RiWkJBU0VodHg1aFVvODI3NHl5R1ZOWFktUXZha2tpYV9qZW8ta3BuX1pCTVc2OUI1ekl0bWZiN3JXZEdPWnlrMFJRNlJHYmZkb2xWYUs0MUFNQ0N2cHEydE1PdjJfMDFranJZbDhqRGdlVzNHUldmNndNYWFXN2ZpU0N5TTBleG1TemJVcDN0ZVl0YWNoSUJGbE5FWjhUV0xyVm1NeVZ3RGppcUV1Qy1OcEstXzRDMVk?oc=5",
+     "source": "Education Times",
+     "feed": "EB-1 updates",
+     "published": "2026-12-01T08:00:00+00:00",
+     "snippet": "US Visa Bulletin December 2026: Latest Green Card priority dates for India, EB-1, EB-2, EB-3 and Family based Visas Education Times"
+    },
+    {
+     "title": "The employer\u2019s guide to reading the Visa Bulletin - BAL Immigration Law",
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOT2dWODY5clpCOUlSd1dyN1ZoVVZFSzkzemJFYXpVYXR1YmtHbGg5VDlvU2dRak91LUp4SkFiTG16TXJjSzU1NmUtS3YyTUZ1eVNpR0hvNGh4ekVyMy1vUExqX1hVanlnSDlkNEh4Q01kYTNkRnRkd3BiYWRxYmVIcFhNbHZRSlpQV2c?oc=5",
+     "source": "BAL Immigration Law",
+     "feed": "EB-1 updates",
+     "published": "2026-11-30T08:00:00+00:00",
+     "snippet": "The employer\u2019s guide to reading the Visa Bulletin BAL Immigration Law"
+    },
+    {
+     "title": "US Visa Bulletin December 2026: Six-month jump for Indians in sibling Green Card queue but no good news f - The Times of India",
+     "link": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxPekdJX0NaQ04xM1dRU1JWcTExRFVhOXo3Zjl5WTNkUzlrOVNlNnl2UlF5dTNTWUlpZGJIOWZpVTdDQjlmdnAwaG40SmwzWlpQandWcUsweHc3eW50NU9jMDFwS19mMTNuYWE5Umo0d0x0a3VId0F0X051LVFjZTBVanRyN1ltbTNoOWNvaDJmWWNMMVByMWtVczJmRmQ4T3E3VGtHWjhuS3BZZXE4M09wSWNMTld4VTNpWDFsXzY5U1NLWmprd0E0X2Q0WVc2bTB5ZlpfTlZBb3hBdkF1emFlTWtKZmEwcV95OEt3WkFzN0pSMUF6QmlCTWVPY1pMNU51TGdZT0NzUFRhOGdwNFBXQ0t2UjFvRFlHWHdMQWV2Y09SRDRYbWJjdTVVR1NZREJBWUU3SVZlZjhoc2F4SDAwb3JHUndVOXFZbkNOblozdjZXcldYMmpDSWpSMlJFODVaX0tJMNIB6gJBVV95cUxNZU9CNTg2RmhKYk04Wjdob09xeWV5R2Z3aFZNRlpJUW10UmhWWjhmSHdYRjVGVThITDl6ckpMdTVydWNjWWRURVBqanJNWG1VcHZhYXR2QXhxU0NKX19mUUhxeFQ5ZlIyaHJqMHVfOFByRklHOHB0WHZoanZyOVhlTkM3VDlkQjlNZ1pKZjkxaDNqaUszNmxzZVN3VkVVUU9meXFmX2ZLTWk5dklXV2ktVlFpSlA0OHFkXzVkZDMtaXM1RUVWdnFFMk55RDZOYWlYck9MaEoyZXhHMXFuWHBneWNEQ2JITmZLT19oaFJqNU5MSkNwalk4MHU1VFdlZm43MXZJX2ozenRQYm02S0pTZHR4Ml9rWGNvNVRkc1FYVnZQdEdZWkl6Q1J2YXF4bHN0MHVTSXVxWkdOTjNqdlFUdU94UXZIaGNodlRWbHFUb2JCQ0NyUWY0Z1VZMUFwcWhBZU5UUExRQ3U5dw?oc=5",
+     "source": "The Times of India",
+     "feed": "EB-1 updates",
+     "published": "2026-11-30T08:00:00+00:00",
+     "snippet": "US Visa Bulletin December 2026: Six-month jump for Indians in sibling Green Card queue but no good news f The Times of India"
+    },
+    {
+     "title": "US Visa Bulletin November 2026: India EB-3 advances, EB-1 and EB-2 remain unchanged - Business Today",
+     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPMlJCeGg4MGMyMjlsMDFvMEl0LW0ydmQxQ3NfR3p3NkdDU1VTZHNzaUJ4Qm1NeVBrTTlaLXhNRG16b2dXd0xlSjdqSkNoaERucTRPTFJROUVsUTc1b1RRMlFSVWZoWUVhS0V1bmNLdkRIWXQ0V3ZES2VGS3NJRUJxU2QzejNOamV3UnVJVjRzLXFoVDJBMlNHb3VobHZzd0FucHQxaGtqbEpsazRMRUdXTEVFYkEwVWYtZUNQNkZySzM3RGxlc0tYZE5kWnlEOUFVTl9KUHd0YXNBblHSAeABQVVfeXFMTV9vSkNldF9YMXM5aGtDMXhpOXpscjIxd3VaZmVld1dxOEN0TnpidTB4UHFCQ3U0ZUJVdlRWYUNsSVc5Q0xCcFhFQUl3MkdHOXpBVjN5ckVSeERRb0x2MnNJMzUxbEVKWWNlN3h2bW42NGw0MGszaDMtY2lsU2dzS0VpSkVfOGhhbGxMaXF4YWNscGVrSjBoTFJfRW9NQTU0YTdYaDNxMTVXN1FTUkdITzdmd1JhWHRFbkJFNWRoNE9laEVxQ0F1WEdLLXJxQndfYTFaSTU0Z0J0UVlfcDhmTzY?oc=5",
+     "source": "Business Today",
+     "feed": "EB-1 updates",
+     "published": "2026-11-30T08:00:00+00:00",
+     "snippet": "US Visa Bulletin November 2026: India EB-3 advances, EB-1 and EB-2 remain unchanged Business Today"
+    },
+    {
+     "title": "Waiting for a US Green Card? December Visa Bulletin Brings Bad News for Indians - Dynamite News",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdkVQWmlDQ2JuNjVkVmN1d0hmRWwwOWQyNjdyd3hocGpTQjZ5U0I0R2VPN2UxSWZOTVNuU1dRWHRSYVphVlhNSkNySzlGcGJvWkJ2UHVETzYtX0NFRUFSX19LMkhYQVFYVTVvYXEtZ25QcndqNUVURGswNmplZnAzeVJMd21zSWdIakM1ZlZhTlExTVlHOUtnYUxoNmRkSnB1eWEzVdIBqgFBVV95cUxQY3pEejFMOEY0RTVwM2VEd2hpamlSRmtZbXloWlduejZIcmpfSGRDZXZFM3c2N1VJN2FReFZDV3F4YlRxX2ZBOWd0aHo4ZFRtcmpZeEZPcEQ5U0RDcFloNzZ3b2Nhb1h3eWVHSm5JSU9wMVJwYXozS1F5UXA0eENRM1duZzA1UFhHbzAzdkxsUDFrelp2clBRckdjc1JpaXhvdTdEQmpMOVFfQQ?oc=5",
+     "source": "Dynamite News",
+     "feed": "EB-1 updates",
+     "published": "2026-11-29T08:00:00+00:00",
+     "snippet": "Waiting for a US Green Card? December Visa Bulletin Brings Bad News for Indians Dynamite News"
+    },
+    {
+     "title": "US December 2026 Visa Bulletin out: What Indian green card applicants need to know - The Financial Express",
+     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPby02SGZRM25SamE1RjVneVdXZWtNdF81N3loTWN0T3hlM2lIOTZxU0ZRZFItbHl2MHNfODBubGVfSnI3TnNiTHVLcVRoWkk2ZkZteUNHbDJlRmNscHItUGtVTW5aWVlyMUYtVjh4UTdIRjdrVVZXazk0N1htc01qVk9sYWpoYnhPYU1vVm1tM3FxMTVGYWNlTmI4REpnb1h0ajFXN2doU2tLYjdwZGZ2MHp6S2hGWllaT1pPaENBeGpNZmhkOVNfVlZWdVY3NTRS0gHXAUFVX3lxTE92allMbGh1MnpYRm5feThGQXZJN0I1WGRfRV90bDB1MFhIU1dSb3pCUGh0blBXSEpHT19lNldsZmxUSkJfVDBKNWROR1psZGszZnZ3MDRPaUdxcXUtcm5laFVHM0ZFZWE4T2dydGsxWUt5eUNPQzQ0WVRwcmFfa2VsUWtqeTNPN3MzT3N3WVctT25sNUp0Y2xzNkpSZEFLclI4RGktd1I1YnBlZ05CcFJuMDBjYXZBUmx5TlN3T19zcmdoQzI4VVc1MzI4dzlXOVpPWWpZVHlz?oc=5",
+     "source": "The Financial Express",
+     "feed": "EB-1 updates",
+     "published": "2026-11-28T08:00:00+00:00",
+     "snippet": "US December 2026 Visa Bulletin out: What Indian green card applicants need to know The Financial Express"
+    },
+    {
+     "title": "US visa bulletin December 2026: Green card dates advance for Indian families, employment categories unchanged | Hindustan Times - Hindustan Times",
+     "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPVml6SHlpdEJEOHhRbDJYeFg0SXNOcy1IbVh4Z1BJWlFaMWV3blFScS1TUEdNREMxbVdOSlJqcTFhbDFzbl9ZdEhyNTdOd1FMTVdCdDFiekJwNGpHNEg0UUdUOWdnWHJlcmRaVDByelRfZ0NjTXpXdEIxdGxONEtwMlJBUWtSN3U3WnZ6X2NTRUJpZGkwM3g2YWM1SXZqYjBaWUdXYnJSOGpFUlNJYnQ3N3NYYlNYYUs1Nlh0U29WQ3lWNHJodExqaHVNcS1LeWtVM3R4MXJuQnN4ZGd0NW5hQU1yb1QzWm1PYkl0c053SkJqeXplR1HSAfsBQVVfeXFMUHBrc0t5eEllWldya2xPWGNDeUdaQlVQa1IwZTBob09XZlFlOGEyRDZmdHVGamxWZFRld3Y4SEp1T2J0LWdFTTJzcmowOEd5cVVYVzdzYjktcW5WWFJRMkhrTjJIaUV4aldPNjRnNFA2ajR1MG9jSFJGSkxRRU9BZUU4RGEyNk16UEpXWHFKQmZPdXk0cUttRHdPVjZDX0ZFZVJsUWxGU1hPQVpBNFdpdnl5Mk1oQzZ5WWk2SmcxeWZxV05jUFhXTllWOWdwU1lnYVVKamFaYXJVa2F2eno1LXJWcUptdERhdFQ3WGxaakJRck9wWGtuX005R0E?oc=5",
+     "source": "Hindustan Times",
+     "feed": "EB-1 updates",
+     "published": "2026-11-28T08:00:00+00:00",
+     "snippet": "US visa bulletin December 2026: Green card dates advance for Indian families, employment categories unchanged | Hindustan Times Hindustan Times"
+    },
+    {
+     "title": "US Visa Bulletin December 2026: India EB-1, EB-2, EB-3 dates unchanged. Check details - Business Today",
+     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPdllPMVM2S0p6YVBfUHR2RzRsNkNSYkhGWkV6aTB0RTZLQzZtNm9WSDY3aUR6TXItYjZDZ0JfVlUtMjBYYWRrYlluRWpSUUE5X3VEVm04NU5LakItYmFoT2l0X2VBTTRYR0FWTGF5dy1va2JJLWFmX3VKbnRPak81eXYzZmpmSWwyUFJSTFJPRFM5amJNR0huUGVPUlc1MnlHeG5KOWk3VnlLUHhSUE52Z09YeTFtSTBmbERiM3BKUU0weW1JMmppUUNYSWg4SDFVQVZjMWVvdk5mSzDSAeABQVVfeXFMT0xkb0NoaS0yRWlCNGV0cEtMLVA0Y25PeTJrLTczQkdkR1JYbWlvRVluMWdfWUNTbGl1S3phSjVaTGRMSTdOd09Ed1Jub2FPUWdldTVqZXFkSVZUMkIxOWNuUG8xZnpiV25ZbGZWZTN5Q0V3Rl9zRE1vakFka3FObHVJcDhUZHNoOVY5MWFwcVhHTmgtcTAxQktFWnppdmd2Qi1aYTZSVjF0SXlVUHdtWU5fNEp0WWJseXhITWtiVWU1VkFtam5rU2JjcWhsbVJZeHU4NGgyXzNaMF9PVFdpNjA?oc=5",
+     "source": "Business Today",
+     "feed": "EB-1 updates",
+     "published": "2026-11-27T16:05:35+00:00",
+     "snippet": "US Visa Bulletin December 2026: India EB-1, EB-2, EB-3 dates unchanged. Check details Business Today"
+    },
+    {
+     "title": "December 2026 Visa Bulletin - Latest Update - Boundless Immigration",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5TY1BvLTY4OXVDVUJQdzJ1RmRpZ2dnelFzX0N1VXlXZDhUNWVtMkhKckM5aXgwcVQ2cU5UdlhyQU10RVpZTTRBaUNLNTl4aW1EWUJOTFRVQQ?oc=5",
+     "source": "Boundless Immigration",
+     "feed": "EB-1 updates",
+     "published": "2026-11-27T08:00:00+00:00",
+     "snippet": "December 2026 Visa Bulletin - Latest Update Boundless Immigration"
+    },
+    {
+     "title": "L-1 Visa in 2026: Issuance Data, Country Breakdown, and What It Means - Visa Franchise",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9xMlBnVFR4SzN6QUdkN3JsS19QSVNGN1ZObTI2ZnR5SDhYSWNLSnVGM2pnMWhNWm0yYzE1T3oxSUMtOGZ5eXlaVDlvbEVIRWxzYmwtUHFHZlNTUWtZMzVvZ1k1c05lTEN0RmF2bkNfOFo?oc=5",
+     "source": "Visa Franchise",
+     "feed": "L-1A news",
+     "published": "2026-11-26T08:00:00+00:00",
+     "snippet": "L-1 Visa in 2026: Issuance Data, Country Breakdown, and What It Means Visa Franchise"
+    },
+    {
+     "title": "November 2026 Visa Bulletin : Final Action Dates Advance, Filing Dates Hold - Ogletree",
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZVlwNDQxRWJTUGNpZXpEMzE2bHN5eTJLSXFVV1h0UDNLdTNwV3M1Q0VRNGw3VGpMb2trSDJYcFhBMklCcGlqdEFnOWtHaE5MMXdLZkgyTHFJWVAybzVzU0MzOWNYZkVNejJ6em1aWlZTLXBRZWZOYkh0UWhhbGVrb2hndDl0ZlZtZTVoWWlSZmpndjF3NE16S3RDSnRScENqcnllMWdlbWNxeVZVbzBXYWduX25SR2l3UHJRYXl6TnRGQQ?oc=5",
+     "source": "Ogletree",
+     "feed": "EB-1 updates",
+     "published": "2026-11-13T08:00:00+00:00",
+     "snippet": "November 2026 Visa Bulletin : Final Action Dates Advance, Filing Dates Hold Ogletree"
+    },
+    {
+     "title": "4 ways you can get a job in the US without a H-1B visa - Graduate Management Admission Council",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQUXkydkxELURFUkJ0dHl6LVdyNzA2dDl6cU9DSEZkVlZPVG9qVGxwRWlPeTBMLWhHSUptLWVGQ0NaRzF6NGh1M3R3YTdLWms1U1ZfRndjNWM0UG5CNVRuejlEX1A1cUtkN1NDNXJpSXRWTk5uczZrT3NCMFB0MFJNeUt3RHpmNmkwNUEydXNfQWh0MVlqUjNpOVkzTFBlXzZiVzFSR0NObGF4N1JRXzFjSGR3V0k1QWE0Ui11V0lB?oc=5",
+     "source": "Graduate Management Admission Council",
+     "feed": "L-1A news",
+     "published": "2026-11-05T08:00:00+00:00",
+     "snippet": "4 ways you can get a job in the US without a H-1B visa Graduate Management Admission Council"
+    },
+    {
+     "title": "November Visa Bulletin brings new Green Card filing dates: Who can apply now? - El Cronista",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPdVF5Ujk3eGQ2N0k3RzZCVC1TVjM0NEZWbWZSUDQtTWFDdWRKemxkNVJUT1hGWmRWVjhSOWRJQjU4NzI4djR5N1VfY1JDVlJKRG1YR0RXRGdfRGxWbWdxbmoyVjN4NTRpbDJjZEM5eFpiYmxuUXFSQThZWWIzRlJOZUhqWUNYVmlWSHJmY1NhNThFLXlmS01FVkFBVnhIb2NvMlk3bEFROHZuV0huWmRweWFoN1FjbEU?oc=5",
+     "source": "El Cronista",
+     "feed": "EB-1 updates",
+     "published": "2026-11-02T08:00:00+00:00",
+     "snippet": "November Visa Bulletin brings new Green Card filing dates: Who can apply now? El Cronista"
+    },
+    {
+     "title": "US Department of State Releases November 2026 Visa Bulletin - Morgan Lewis",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPNmZJM1NlZk1KcFZ6T0xzc1Q4ZEU3dUFxNGlaWmgzc3dDNXlod1dMMWQxTlNYMTFmQW02cVZIYVJpMW1xajAtOU55ak1tZmQyMmdfdnFYb01GZHYyVk9CTnhXVW91UEhsQmZoQnZoVGl3aVBySldnRFlpRW9vN09DZTN3OGdQU01XUVFlcTQ4bVJISy1ZeHZ3dFZTeEpmbHZBQlE?oc=5",
+     "source": "Morgan Lewis",
+     "feed": "EB-1 updates",
+     "published": "2026-10-29T07:00:00+00:00",
+     "snippet": "US Department of State Releases November 2026 Visa Bulletin Morgan Lewis"
+    },
+    {
+     "title": "Trump Corporate Gold Card for U.S. employers - Expatica",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQaVlJZTQ2ZlJCSWRPXzZTZmk2VzR1S0h1aXlYYmdXbl83amlWNkk5UnpRczViZURDZFh0bUZreVZPaU1tNTVIbVRuOURJUi1ya0hQYTVBTFExdzVpb0RTbzQwUkRVcnJNSGFVblg2UGMxalRZQWVIUGtkVmg3VmxVZg?oc=5",
+     "source": "Expatica",
+     "feed": "EB-1 updates",
+     "published": "2026-10-28T07:00:00+00:00",
+     "snippet": "Trump Corporate Gold Card for U.S. employers Expatica"
+    }
+   ]
   },
   "ai-tech": {
    "title": "AI & Technology",
    "blurb": "AI breakthroughs, model releases, and big tech moves.",
-   "items": []
+   "items": [
+    {
+     "title": "Here Are the Ways the Much-Feared AI Crisis Could Actually Happen - Futurism",
+     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBIWl8zZEYyd253dG83azMySHJpRHlxM1NOLTlOR0QxNE5pWnVSeVJZR2gzN1pBTktVUWVfVGQwamhtWldBOFdVYU1oT2xadjZBSlBNTWtjVFhmdDVyWHR6eG9qVDA4ZE9TSjlZcGRqWUxNZzhHTmx4cnprbEo?oc=5",
+     "source": "Futurism",
+     "feed": "AI news",
+     "published": "2026-12-19T11:51:00+00:00",
+     "snippet": "Here Are the Ways the Much-Feared AI Crisis Could Actually Happen Futurism"
+    },
+    {
+     "title": "Why is the world fighting over AI chips? - Al Jazeera",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZ0FibFZKdUFkOEc5RU13eUdHR1Awd3dPeENPdUhQWXlOOF9wVXVrMjg0bGkydlRaRjNzQWpsYi1ZcEh1ZVdpaW90aWRDR2ZjaUxVbmVwZUxDb2w3UGRHZnJZcU05cW9DVzU3SW9GSzBVUm9MSjZDd3VTZkhhYlk0bWRZZXdzN2htTWdyR9IBkgFBVV95cUxPR3JLc3dRR1dHNWpoNEhESWdJZllfbURTUUloMVI1Mkk2QXhSYS1LTDdmelV4Nkp3QUs3YWRWRmFCcWFSMzUxM09mMU9nSnVBdXlfZW1WWGp5c2NNZ3BjNkg1eTNCRjZtZm9sRHh3TlF5Zm1HaWVZODQ5V09sZEowOTI5Z3RVanlnS05Oc0gwNll3QQ?oc=5",
+     "source": "Al Jazeera",
+     "feed": "AI news",
+     "published": "2026-12-19T11:37:30+00:00",
+     "snippet": "Why is the world fighting over AI chips? Al Jazeera"
+    },
+    {
+     "title": "ARTEX, CyberStrikeAI and More: Tracking the Rise of Offensive AI Frameworks - Security Affairs",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOY0g4ajg2enpxdnJHQ1hyYkxqRm93Wm9EM25TdUlFa2JTRXRoUHJkQzI0eF9fZmFlYnBKcXQ5ZERULVN2LVNDc1JjYWp1Um9qZTlTdmttc0RWOWtJYVVYS1dOOS1LV3RLR2twMzVSWnVRbFFzNUMweENPVmYxTzRzdE9na3FPMktIUjBXblAzNUJ0OF8tQ2s2dWwxU3FPTWpTajB0RG5ORDdlMVlydDRjNmJYa2Y1MmfSAbwBQVVfeXFMUFBraExHaG85LU5qR0ozM08yOG9lT3VsT3RUSlBvdkJkWXQ5cFlwUVM0bjg1Uk5VLWRoRno5OThGNHZhSU1WOHlrbmNtWlZVM1ZTVEg3dVlPY0dfQnpFZzZIa2NaMVd0bkxhRjJGeGhTQ2w4N3FMMmEwM2UtLVo4VkF1MVFtb0NIQ0EzRWtIWlVsX1VUWmhUbzBBWTg5UUlqR0FBR3NaYklUQjBPb2RFSS1GUndRR1pULWFmaEg?oc=5",
+     "source": "Security Affairs",
+     "feed": "AI news",
+     "published": "2026-12-19T11:34:59+00:00",
+     "snippet": "ARTEX, CyberStrikeAI and More: Tracking the Rise of Offensive AI Frameworks Security Affairs"
+    },
+    {
+     "title": "Portugal in the New Geography of Artificial Intelligence - The Portugal News",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVHoxZVNtVHNRRnQtLXVWRTdXdEF2NkpXQkNxZEhZUXp2WXFIeWEybG1paHlfXzlBQ3k0dFpkSl8wSWJVTFR1a3RKVk5JOHRsVFlPNnc0c2tIRF91ZkNtNXVaNEJ0d2VOTHk1QWg2Y2RPUURkVjFGYlNkaS1oeDZzSG1RYUJWUlFqQTRMV0F4WTVaVUxYWnZpR1pseWxHbWpKYVM4Yl9WVldCc19VaUIySHZ3?oc=5",
+     "source": "The Portugal News",
+     "feed": "AI news",
+     "published": "2026-12-19T11:26:15+00:00",
+     "snippet": "Portugal in the New Geography of Artificial Intelligence The Portugal News"
+    },
+    {
+     "title": "Commentary: The future won't be built for us. It will be built for the machines. - Daily Montanan",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSzIxUDFiQ1FIY1l3OVFoWm1qcXNlNy1RSy11N2pHNHBkZjJBcVhLYkFSSUhtOFpqMW8tTnJYeW9nWU9IZUlVaDFQZkQzUVJfRm1GVUZpdDdKVmNrZE0tSU5scjdqZ0FEVGczeERadlI1aGRya2hmajZKV2tPTDBoVVR0dmtLUTdDNVNpejlpVld6VnpLZG9Penk2bW11XzlnMTVKVG1R?oc=5",
+     "source": "Daily Montanan",
+     "feed": "AI news",
+     "published": "2026-12-19T11:20:11+00:00",
+     "snippet": "Commentary: The future won't be built for us. It will be built for the machines. Daily Montanan"
+    },
+    {
+     "title": "China\u2019s Wang Warns Against Unchecked AI Development, Competition - Bloomberg",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNVlRLWUs5SGZiRlJwZVlZb0FDOFA5X0h6eS1aOFNiam1IaXNtcU85VVNNM1dTSUlJWTVGRlJFNllyM1RLR0FHRzJCTWRhNFRBSUFMeXFVQU80VjIwMlNtRWpjQW5vdTZ2dkFvYl9jTFZFOUpFZDNYUS05eklhNjRJN3ZaZkMtQVgyU1RoV2w2ODh4MHpJR2FQMnk1SmRlZmtMSnVSZlBjQlJScXQ3YTN2WFRRMnc?oc=5",
+     "source": "Bloomberg",
+     "feed": "AI news",
+     "published": "2026-12-19T11:03:54+00:00",
+     "snippet": "China\u2019s Wang Warns Against Unchecked AI Development, Competition Bloomberg"
+    },
+    {
+     "title": "A $400 tire blemish? Hertz's AI scanners face scrutiny - USA Today",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPRzh3ZGE4TlZjS2pjeURqWlRkN3ZpalJWaFptdTlHcTQyLUhUNnZOa2I3eThkeUxranlYN0E1aE9mcEh4bW1nc05MOUhjRk5qWl9QTEpqRWtPQ3BRcEZFMHZYcGU4eTl1RTdDMi15X0kyQ0M1bjdyZHh0WE13TzhzMW02UlNKeGU5dmJBazB3VG05dGdIQnZ2MU9id292QzkyWEhlUklEcw?oc=5",
+     "source": "USA Today",
+     "feed": "AI news",
+     "published": "2026-12-19T10:05:00+00:00",
+     "snippet": "A $400 tire blemish? Hertz's AI scanners face scrutiny USA Today"
+    },
+    {
+     "title": "Former employees say OpenAI and Anthropic prioritized winning over safety - NPR",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObVRwNFJPTzZWeU1KTnp0MXJuZm5ibWJHQnloQlR2S0Z1d19pQ1pzelY5WHRlLXR1elRpblU3THdzM1d0bXJxSWlnVmdIREkzeGlXU1Jsb2ZKVk02bEJnWmRhc2tFSElaT1Y1amRmN01oSHVUY2twR1JwckcwVHRwXzlNcUhwNnNoUWRvZVBkWC1Td01hRGJCZg?oc=5",
+     "source": "NPR",
+     "feed": "AI news",
+     "published": "2026-12-19T10:00:00+00:00",
+     "snippet": "Former employees say OpenAI and Anthropic prioritized winning over safety NPR"
+    },
+    {
+     "title": "DISTRICT-19 DEMOCRATS: AI can help, but it\u2019s artificial, not super intelligence - Southernminn.com",
+     "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQS0NKRU9HaEpnbDBESVZuQy0zS21vaXFiS1ZCUUNXVGxOQmk1aXlaMlZQWFJzNmwyMHc1Q25ZNG5GazZ0YjVBaVRyMm84RS10dy14VEtIMF94SVVmaUFNR1M1WmFfZC1BcTdGWGNVSjY1clJnUVh5OVJqSkxUaS1yekItUUNEMWsyOUs1MVdzdVNtRGZvZWI3Y0FaMlBzXzRxVVlMbXV3TnRLX000dEpqQUxnaktJemttbUxZMkhmU0Ixb3lKTDVxajFTQmtvc05CbnUwd1JvekFUTXNvV09ScmQ4b1Q5d0dxTXhqaTEzNkZsZWJQZ2Q5Z3NkLUdEWTNHZDBsWk4tekRRSkRBOXQ3MEhDZkhZME0?oc=5",
+     "source": "Southernminn.com",
+     "feed": "AI news",
+     "published": "2026-12-19T10:00:00+00:00",
+     "snippet": "DISTRICT-19 DEMOCRATS: AI can help, but it\u2019s artificial, not super intelligence Southernminn.com"
+    },
+    {
+     "title": "Adam Silver unveils \u2018holy grail\u2019 plans for the NBA using artificial intelligence - Yahoo Sports",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQcEdyRF9CcHUzbWYyT1NjVTdIRy1mbTJSRjJydExYdXNRS2dpSHhTMFEwMUg4M0J3cUFtcF8wbVg4bDZwM0I0Q0dISTdUNUNzRzl0b2NzcXdabmc0c2pHNTBZclN2cWh1NEVBa2U5NC1YRE5Ga2Y4UTk4aXBEZEVUUjBSUnVPdXduTGY4?oc=5",
+     "source": "Yahoo Sports",
+     "feed": "AI news",
+     "published": "2026-12-19T09:53:21+00:00",
+     "snippet": "Adam Silver unveils \u2018holy grail\u2019 plans for the NBA using artificial intelligence Yahoo Sports"
+    },
+    {
+     "title": "Adam Silver unveils \u2018holy grail\u2019 plans for the NBA using artificial intelligence - Yardbarker",
+     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQSmM3b0hpMzNfSU5lUThsc09rajFURVo5cWRtcFRMU2NpS3pWdlk4YnJYY2FxeGw3WXMxWE1tUWJtak92ckFKeTYtcEtIZDZzdHRjSFV6NG8zTm9qSmQ4VFl5eVlza2l3ZU90OFFDcFVZa2ZhYzRadUpScDNBSXV6NS10S2dWcVJVLVE4bVRjZG5zZFp3SksxUHlGd0pDdUFMQUVIT3lMR0ZGNUdhaVMtdlRRbll4RC1OZ0dXTVdHcVZubTh1N3l6QjBxTVdvem11MkE?oc=5",
+     "source": "Yardbarker",
+     "feed": "AI news",
+     "published": "2026-12-19T09:25:43+00:00",
+     "snippet": "Adam Silver unveils \u2018holy grail\u2019 plans for the NBA using artificial intelligence Yardbarker"
+    },
+    {
+     "title": "Pupils in NI use AI for work much less than global average, study finds - BBC",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5YN05EMjVKZEljUEotUVBQNDMxa1k1RTZPeTZNb3lOdmF1M3hqWUpJS01JUmp0MEtpQjhRNjJORzkxdWxJUFBuRDlULUpEZ19qY05HUHNLa1RpSzg?oc=5",
+     "source": "BBC",
+     "feed": "AI news",
+     "published": "2026-12-19T06:37:31+00:00",
+     "snippet": "Pupils in NI use AI for work much less than global average, study finds BBC"
+    },
+    {
+     "title": "Why does Nvidia matter? It's a pillar of the AI industry, Wall Street and the U.S. economy - NBC Bay Area",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVEQ1S0ozQzRPejlDYXVRUWtuTGJkV19RdEpzZmpEVDJuZjlDeEFNTHRkS0tWREp5a2hwNG1qbERsQjhEZ2gwUkJrUXh5Tk9FUjhiVnJRSXNMS1ZZSGNlT0h2ZVFpQWdRM290RXp5eXdoS0xyT0ZZcXdTTlNjRG5YUWFNb0RsTUJ50gGQAUFVX3lxTE9LcTFrUEFnUnZ2Y3o3cHpJREdpNVc1bExZN2dBQmw0RWV0MlVaa28tTFV2MnloMm9meGl1SklOVXEtMlZnbWt4WVlZUmRhWi1iVjFuSzlkUzRPaUtJTHh0LVNkUVBtMG5VbXhvZG04ZFpqUThiTHAyZEotOGVpU1VyS05LcFNKME1fdlJNV09uZg?oc=5",
+     "source": "NBC Bay Area",
+     "feed": "AI news",
+     "published": "2026-12-19T06:05:40+00:00",
+     "snippet": "Why does Nvidia matter? It's a pillar of the AI industry, Wall Street and the U.S. economy NBC Bay Area"
+    },
+    {
+     "title": "Artificial intelligence breaks into the treasures of Arab heritage.. Can algorithms unlock the secrets of history? - \u0635\u0648\u062a \u0627\u0644\u0625\u0645\u0627\u0631\u0627\u062a",
+     "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOXzVaVXlqOU9DWTZmUm5vQjZWWjZYeWhFWkY5dmwwMzhFVTFjVW5PLUJBOHpybkd2UTlFZW13SGlCRGZYS1dHWWpMUTc2RlFfVGhycmlUTGtIQmtXa0RZNkszb3lBSkVObXo5UXctSU41MzY0aTlXb1FIMnRIdVR4WkhHSHRNNXBsbkI2YzBRcktEYlhYZDJFeWVXSkJoOXVEVlJTYUJYWEdXSE9FUzQ0N2s5UXVQMFh5MkdIT2lsWWtLV0VPYjU4dUxHM21aNTkyeDZCM0dIM2Z1bHRkclBRbS1CMjU4TWFVR1NkYU0tMTRXSHJTTE1OLUx4Rkg?oc=5",
+     "source": "\u0635\u0648\u062a \u0627\u0644\u0625\u0645\u0627\u0631\u0627\u062a",
+     "feed": "AI news",
+     "published": "2026-12-19T05:52:48+00:00",
+     "snippet": "Artificial intelligence breaks into the treasures of Arab heritage.. Can algorithms unlock the secrets of history? \u0635\u0648\u062a \u0627\u0644\u0625\u0645\u0627\u0631\u0627\u062a"
+    },
+    {
+     "title": "A.I. Artificial Intelligence Is Now Available On 4k Blu-ray In SteelBook Edition - HD Report",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNemJFUEdNOGNkODBJb1JtdU9NSjZIMUJ1R2xTZV85VkkxT2hDbFR0YTBsVlR5R296cGRfVzRsaU82S29vM2lMZEcyMS0tRnIxdm5MTjQ5RDBzV0o2UVgxN2UyeldsRXJRNXlnWnZVcnZHYkpPbmZfRkxwelM5MFpULXdwWXRRaXBWTG5RS3Q4cEpOYVAzbXBlQnN4bTBlcTg1MTVBVWJ5UlJobWJib2NnVXJKYw?oc=5",
+     "source": "HD Report",
+     "feed": "AI news",
+     "published": "2026-12-19T05:25:45+00:00",
+     "snippet": "A.I. Artificial Intelligence Is Now Available On 4k Blu-ray In SteelBook Edition HD Report"
+    },
+    {
+     "title": "FAA officials push for AI to take some air traffic control duties, NYT reports - Reuters",
+     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPQ2o3MkZ4VWVqM3AwSm9qdUl5YUtjM3Y0WmxtbWhJU3dyWUJPU0Fkdm9Qb0pfNU9EVzdzbkNuT25zTHBoMExjMmZ6S19WUk0tblZncTBfODZnZy05NTNHRHQ4eV9kWDJZaUhBNzFvWVhlaU5YdU90ZmxwcHJfWElHckd5b0l2ZjhIQjdNMVY5R1hSa0xyMXlEbnpTeFYwb1ZYbzhLcFBrSnREdVVsc2JyUHV3RlAxQm1hQm1GMGdHWG9nTFc4OUJvQ1VRUmFMQQ?oc=5",
+     "source": "Reuters",
+     "feed": "AI news",
+     "published": "2026-12-19T05:18:58+00:00",
+     "snippet": "FAA officials push for AI to take some air traffic control duties, NYT reports Reuters"
+    },
+    {
+     "title": "Fresno County Sheriff's Office suspect photo was altered with AI, experts warn of legal risks - ABC30 Fresno",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxObTJ4SDluS2ZQVEZJVFNQejhSTUloU3NjazB3TDNaSmFoNzF5anR0YUtyekNGUHFNalRTSmJiSV94N0I1cFZ1c1dJcGdCUExxYXpzLTFEa2dDYXBBQTVIZXd1bmZWU2dZa1dSNFZSbGlYZzhUOGFqbVRVZWF0N3NSckk0OElmZVdFMXM0XzdURzU0MVN5M0VFY3lYeS1GZWNBTGhaa09mbnhOa3FlY2h1M0lzSFo3U3PSAbwBQVVfeXFMTWtSNzFub0NONGhhbHhWRGs4Ql8ycFQzeGRfaUl3dkFpc2wyUzlESXBjc3g2N3prU3Vudkt4akdqOHJ5ek5qSEcxdjFKNko3WC1iczF6akdYeGN2Nmk1a3I5RXJpbWFJQUFsUERKRmZEUnc4WkpDdUYzZlozeG1ueTQtS3VOMXJFYllPV1pibGd4b2dNT0pCMUxkc2FSZzNHSkhfSlNWb2theGY2ZzJLQlB6eUd2VFRfaHNfWlc?oc=5",
+     "source": "ABC30 Fresno",
+     "feed": "AI news",
+     "published": "2026-12-19T05:15:51+00:00",
+     "snippet": "Fresno County Sheriff's Office suspect photo was altered with AI, experts warn of legal risks ABC30 Fresno"
+    },
+    {
+     "title": "Image processing and machine learning-based artificial intelligence models for leaf area prediction across eight peach genotypes - Nature",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA5ZzNpZldlSVdUU2dhU0N1eDNTT3hFdERlZjM3RVR4TUI0Tk83b1ozNGU5T3pBTkFTTWlFOUFGM2NpUGFpYnRvSm9sVlptZF92a2d4QTJOWDlfM1Q2TzZ3?oc=5",
+     "source": "Nature",
+     "feed": "AI news",
+     "published": "2026-12-19T04:38:57+00:00",
+     "snippet": "Image processing and machine learning-based artificial intelligence models for leaf area prediction across eight peach genotypes Nature"
+    },
+    {
+     "title": "FAA officials privately push for AI to take some air traffic control duties, NYT reports - Forth.News",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE53djZNVEc2TEFYd191UmZfZHFsSFMzWGk0YWNGNlN1SkVCamxlRWNhU3VsRzRKUmotTWIyTDYxMjRaeHN4YTI3OTdENTdNZlk1T20xRV9JMy1KR2UtZTV0ZzFXNA?oc=5",
+     "source": "Forth.News",
+     "feed": "AI news",
+     "published": "2026-12-19T03:47:11+00:00",
+     "snippet": "FAA officials privately push for AI to take some air traffic control duties, NYT reports Forth.News"
+    },
+    {
+     "title": "FILE PHOTO: Illustration shows AI (Artificial Intelligence) letters and robot miniature - The Lufkin Daily News",
+     "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQaXlhc2VfOUcyWWdlQ204YlkzM2gtQUhyWmJMQTdXZEhpY0Y0cjlYZVBrS1VhN2ttV0JQZ0E0Yk0wbXBWVHJMaTlSMjdvcm94ckpPcFRfLXRfX0dyQ1JCOWVWUzQtdzNRNlZ0RVh0SzBKMzhtaGl0QVRnX21aRkdkYkhVSFRqZ3hlTGhqT3JSM3BIREYwNjU5amdwZG9FdDMzQWQ5cWdCUk53d0tXaWJ4bzhZdXBGOG8xMUtETkJCRUtyWnBTdDdZZTZsN1IyeTlOZjlqN2V4T2tUdF9NZjdSOF9hY3NVZUM2M0lTZWk2NnBnTUhhYUdUMGY3VFRkT1NkbU9QeFdxQWc0eGY1Mmlj?oc=5",
+     "source": "The Lufkin Daily News",
+     "feed": "AI news",
+     "published": "2026-12-19T03:42:33+00:00",
+     "snippet": "FILE PHOTO: Illustration shows AI (Artificial Intelligence) letters and robot miniature The Lufkin Daily News"
+    },
+    {
+     "title": "F.A.A. Officials Privately Push for A.I. to Take Over Some Air Traffic Duties - The New York Times",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNOXJweGloRU1iWmFwejRZMUctNWZfb3M5QlNRNTdhN016OEFZUDBxY3drclpBS1ZDQURsX2FPOWQ5akI5UjhleEJoR2lBRWRja0QydzBIS3A5YXZqUE9hUVpLdE1HMVNkNGZzcE8wekFQdjZaODFhV2NqVXdnZmNDVUJmdndwel8weHcxZ2g2WkZHejdtVnp6T2cwSGI?oc=5",
+     "source": "The New York Times",
+     "feed": "AI news",
+     "published": "2026-12-19T03:21:01+00:00",
+     "snippet": "F.A.A. Officials Privately Push for A.I. to Take Over Some Air Traffic Duties The New York Times"
+    },
+    {
+     "title": "Second Google engineer resigns publicly amid AI concerns - ABC News - Breaking News, Latest News and Videos",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPbVM5WDd1WWRuSEdPZUtYaUNiajVvTFF0cVpVTTQzV0Z3cUExWHkxZU9SZk1LSkNVWTA5ZXZ5UWFicjRWUGRHRF8yNlVWakhud1JFRFJzWjBDczBaWUJPc19EeS1ERnBMbS1mV3ZHY3hDS2ZXZy0xcGI4U3NXN2J3R01lckdPb2ZWbmhFb1pIWml0OXNZTDdoZk1QVFRhdEk1aUHSAacBQVVfeXFMUHBfeUdJcS1raGxGRTVidm5QWlBSc2Q5bjJMWUExMHgtZVh5RkxrR2xzRmZrYVlxajBTRVV0TzdxRmwzcGN2MzJZSmktcmpRTzR6Q1hPWGJZb0FBNk1YdEZZQ0xuT09vei1Zb0dsRnhNR2RyalFId1lEQm9LOGNHZEZfUG5CR0I3OVpWOEdvaHBJV041N0FkenBNam5leTFCNldyX3Rhdjg?oc=5",
+     "source": "ABC News - Breaking News, Latest News and Videos",
+     "feed": "AI news",
+     "published": "2026-12-19T02:52:45+00:00",
+     "snippet": "Second Google engineer resigns publicly amid AI concerns ABC News - Breaking News, Latest News and Videos"
+    },
+    {
+     "title": "Closing the gap between human expertise and machine precision: human\u2013robot collaboration in surgical robotics - Springer Nature Link",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5aOXJNT1FDb3pBaXd0UDlKNk9NZ25JVW04TDRMVW5XZ19TbWd6YlJOenRUVXRMLWFwVmRrSW9LM2R0R21sQjhrOTlEQ1NCU28tM2ZUWHljTEwwZ05ubHhiSDZpV1dNTjJiYXlZTw?oc=5",
+     "source": "Springer Nature Link",
+     "feed": "AI news",
+     "published": "2026-12-19T02:49:27+00:00",
+     "snippet": "Closing the gap between human expertise and machine precision: human\u2013robot collaboration in surgical robotics Springer Nature Link"
+    },
+    {
+     "title": "Texas Lawmaker Proposes Department of Artificial Intelligence - Hoodline",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSWVpakpZRWl5SEF3NXNBa3VncVNFUWtVNUJUcWpvTDl1M1dsVWR2eEd2ZWJqQ0FHeXhwUjFfUWlaeGpUX2VQSE01TE8tS2hNZUQxakszaC1wY2RiODNjSXd6eng3YjlhVkJLaDJVWFpHSm9kamZjRUVJSjJ2NXFtRGFLLVhvem1BZU9nM0dIcndoSlBFT2NJUTc1dUFkanNiUWZXYzFVQTM?oc=5",
+     "source": "Hoodline",
+     "feed": "AI news",
+     "published": "2026-12-19T02:33:18+00:00",
+     "snippet": "Texas Lawmaker Proposes Department of Artificial Intelligence Hoodline"
+    },
+    {
+     "title": "Re The Tech Topic Index: \"Artificial Intelligence\" Falls 37% as \"AI Coding Agents\" Jumps 448% - HackerNoon",
+     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQRHZHVVFOTlZDcVVVZkh3V3dFWEpPeGN3YTNXaGdYdUhpSUNvaDlVSzZtdDBQODhmVWJ4Mk9RaU5jY1JsQ2xpZWdiZW5Xc3ZPTWlwUEhwZHQ1anZlSHFWOUhsbTZ5bTB1bE9HeE42U3MxV2pXLUlVX3M5MEFFMjBVY3ZSbDJDWV82UTlhbXdDY0xpdF94dERHWnNLbFl3WXlVV2RQTWE1YTg5dENzZ05ScXpDQm5CcVBTSW9WR3Q4ZXpTaUx5Q3F4Q1lSc3hIQQ?oc=5",
+     "source": "HackerNoon",
+     "feed": "AI news",
+     "published": "2026-12-19T02:00:49+00:00",
+     "snippet": "Re The Tech Topic Index: \"Artificial Intelligence\" Falls 37% as \"AI Coding Agents\" Jumps 448% HackerNoon"
+    }
+   ]
   },
   "us-markets": {
    "title": "US Markets",
    "blurb": "US stocks, trending tickers, ETFs, mutual funds, and what big funds are buying.",
-   "items": []
+   "items": [
+    {
+     "title": "SEC Scraps Two Legacy US Stock Market Rules to Ease Regulatory Burden - CoinGape",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQQXBDZTJ6Q3dEbkNoZVRteFprMFdqM3VuUXk5OU9mVkpRYV95OEdCWkJSUnQ2SnI0UEF3eHJBNWh4TmU0SW5ScF8wNEY3X2lqUExFckdTa21jOTM0N3F2cXF5a0VDd2JfbzBfc013bkdkakFiNEMzMEZUWHVPMGx4ejllTHRMVTY5RGlUcUNjcVhJVFhWU3c?oc=5",
+     "source": "CoinGape",
+     "feed": "Market news",
+     "published": "2026-12-19T11:38:20+00:00",
+     "snippet": "SEC Scraps Two Legacy US Stock Market Rules to Ease Regulatory Burden CoinGape"
+    },
+    {
+     "title": "Interactive Brokers Group (IBKR) Launches Weekend Trading For US Stocks And ETFs - Yahoo Finance",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNQnJfTzc2ZzdBQ09pcENMRmpxdVJjWl80M0RnQVZ2eDZkZUZNUEgwbUFBVmRydVJDODg5N0ZoM3N6QWhOVkU5TGRwM1R5dmtZeHJjQ1lfLUxMZVhsZXE2QTJKR1d3ZDZJTEI2RU5qamZ1LVZUczBSM1JqMFFkUHk5Ri01NHhxR3Y3enNfbUJfS3ZqVGhrY29mcmt2SDNhSzU1V0h1UVRaOA?oc=5",
+     "source": "Yahoo Finance",
+     "feed": "Market news",
+     "published": "2026-12-19T11:13:40+00:00",
+     "snippet": "Interactive Brokers Group (IBKR) Launches Weekend Trading For US Stocks And ETFs Yahoo Finance"
+    },
+    {
+     "title": "US stock market: Micron Technology dividend explained - Check amount, record date, payment date, eligibility - Livemint",
+     "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOOVIzN0RHTC1tVmJqQ0lqOFJVcTMyMmg1T1ZRM0xLdmhnUjF3aE1iUFc5MmtlVUZNbXhjcko4RWxVYml2YVkzU2NMR29hRXZ0UmdzNURFUnMxUGVwRENyanFsQXo5S1FxWDM1dzl6U2FZR1lNTXJrZ0hvNUlRNTl0M3loSzNPWEx5QjlPc3RwWlFrNEpWeHFOSEVuUW05a2E4eHZlZ2dCN1hTNlZaMGptN0M3cTlLOE82NVgxUlJKbWU5ckx3YVVSTC1iRVM4c0RsTVZJc0NxTXBRU3gzQ0RuaHJCaHhPcXp6MmlUNEFmT2pSLS1YUDZUYTlZVXlWSTByOWfSAYcCQVVfeXFMT0RoSlBySGFWUUFXamNNQy1DYTA5MXBla1oyUnRud2ZPcjR3Z2pvTjQ0N01sam9IUFpBZ3M3TUxHSlk2R3EzLWswUmM3SkExQk9WcTRJckkxWXYySWFBaG5JZHNTNVZWQXdoMTdGZ1ZESlJDRnl5ZTl3eXNqNDhQcWF3dWh3S1gzaFhWd2VzcmpUZUFnWlFyaGhYdFNJRUhRVEt5NnZXVHhEYUE3bFZKSmJZMnB4c2VxaldqTm9YQWR5WVhEOW5wV05vQVJrSGhRbENuNEdENkpfMm50WFJad0h5NWZQclZPMmdZYTdlYjh6aUdjNXlTcjNCTlRTTkhmcDBfVUx3YzA?oc=5",
+     "source": "Livemint",
+     "feed": "Market news",
+     "published": "2026-12-19T10:58:38+00:00",
+     "snippet": "US stock market: Micron Technology dividend explained - Check amount, record date, payment date, eligibility Livemint"
+    },
+    {
+     "title": "Micron shares crash 6% after Q1 results but US stock market rally extends to 3rd day: How Nvidia, AMD performed? - Livemint",
+     "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQQ1pvUjdfLWotdGFUODh6U2dDSW5yLTRWT0VMckNPX2tKVmlIQno0QVI4UWVvZkxmNXpiVzhMenU1ZVg3d0RkMnR2RXp4ZEgyUGRqVExmQm9yLUo2OUc2R185a0VrTW8wbDFoTzd1YldBcHFMQWlLUXh3TFJYN191eUxkcmtsbjNRRmVZZ2xkNWZmNVVnWDlmVUp1ckpjcmhXS2h4Y0lRX0xYQzRqMXJkZmpCSmFFUFhiejl4Zml6eGtXUDNacVZ5SXZad2IxTm8yNEFlNlBtb1hkWEc5SFN2bm9QT3pzRkhmM3VBVmR1UnVmUlV1U3Q0MzB3cE1nVndiQ1NkWThTMTExQdIBjwJBVV95cUxQZFBXTl9oUllsVXNWeUJLZnhMLVkyanJ1QzFYWGUycHhRbGp6dFhmb24yZ2xvbXdjMFpqWG1naWtGanBlWFlOdmhQbnR5alpIa0l4TERJcDhFYmVkd0JFa0pyQWgxMXlqdDg2WlVjZUNHWmVTdWhnZ2xtU2lPMXp4QXIyVGpfYWg5RUlHd0N2Y2xZNFJTdnV3bFEyR3I2anFmdjBNc0tTeWZnZ2JhMmx4dklsMndqUDVTTGYzSUtYbGxzcS1VbHQ2TUEwSzNzbFFNWTFjaklFb3pUVDU3N1pISTdWbE1zNDhjbHZUTHdNSC1fQzEybHNnSmxVdzJzRURmV2gxbzB1YmgwbDNWQTJZ?oc=5",
+     "source": "Livemint",
+     "feed": "Market news",
+     "published": "2026-12-19T09:14:39+00:00",
+     "snippet": "Micron shares crash 6% after Q1 results but US stock market rally extends to 3rd day: How Nvidia, AMD performed? Livemint"
+    },
+    {
+     "title": "All Three Major U.S. Stock Indexes Rise; Nasdaq Gains 1.92%; Anthropic Market Cap Tops $2 Trillion; Memory Stocks Buck the Trend and Plunge - BigGo Finance",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5odEUtaFJTU3l4a1R0TmlkYjlId0VMRVdGSmF2QUdCeGwzeUQ2U2hjYlBwZG40NUFFZTBMUnVWRjFFczNhQkVVUDVLY2lJZHpuYjQ3VHNTaUluTnVGV2pRa2N6SWphZFUwVU1USWR0VVRObVFmUlE?oc=5",
+     "source": "BigGo Finance",
+     "feed": "Market news",
+     "published": "2026-12-19T09:05:00+00:00",
+     "snippet": "All Three Major U.S. Stock Indexes Rise; Nasdaq Gains 1.92%; Anthropic Market Cap Tops $2 Trillion; Memory Stocks Buck the Trend and Plunge BigGo Finance"
+    },
+    {
+     "title": "3 Stocks To Watch After The SEC Rewrote US Trading Rules - Yahoo Finance",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNeWktTF9tM0h2QWhrWmlHYV9sNzN6bGhsNWh6OTdZN3A2T0JBS2htUm9IaGpyNUhKYXEtY2dHSFBkaVZ1MDZ5M1p3cG1hbHZqRHJ2R0NONHJReHJoM2FpRkJPclJxQW96c0dVY2Q5X3pNc1phVEM2TUhmcVZDRzQ1dkM4T3VSNFZHQmFWRUZqUjNZNVYtbGc?oc=5",
+     "source": "Yahoo Finance",
+     "feed": "Market news",
+     "published": "2026-12-19T08:10:21+00:00",
+     "snippet": "3 Stocks To Watch After The SEC Rewrote US Trading Rules Yahoo Finance"
+    },
+    {
+     "title": "TCW Flexible Income ETF Q3 2026 Commentary - Seeking Alpha",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOSmhrb3dSbHFlVzZCMHBlUkp4R21rdFBkekxRQTFnRVB4bmFySnMwanVLalJNR0l6YWZrOHRlVTU2WkRwcnpQMkJyTk1jY1R3S0VYYmVlbnluYXJZSjQ4RnRoQ0txM29rRHdMS1VIRjRtSU9BUENjYWFLNEI2UWdBWGo3b2thUFluUlMw?oc=5",
+     "source": "Seeking Alpha",
+     "feed": "ETFs & funds",
+     "published": "2026-12-19T07:05:00+00:00",
+     "snippet": "TCW Flexible Income ETF Q3 2026 Commentary Seeking Alpha"
+    },
+    {
+     "title": "Prudential Financial Stock And 2 Insurers To Watch As US Rates Stay Higher - Yahoo Finance",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQRXBsTEE0b0Rra195NWdlaUJVVGozMzc3SHpjZkY2Qzg3Tm02TE5CdFhoWEJCcGUyQWpkWndPellVLW5tc1pJUWdYbU9oSGkzbWxpWjdyWVBDcUZnY0FXZ0pmQ296elVXQ3NiSVhsYXNPdlBQOWJla1ZCOC0wM3dteEJHbTluOTdUdFlaaWRRa2YwbEJ0RUg1SENFYURQT05fYk9yNQ?oc=5",
+     "source": "Yahoo Finance",
+     "feed": "Market news",
+     "published": "2026-12-19T06:09:00+00:00",
+     "snippet": "Prudential Financial Stock And 2 Insurers To Watch As US Rates Stay Higher Yahoo Finance"
+    },
+    {
+     "title": "SEC Removes Two US Stock Market Rules, Targets Lower Trading Costs - Coinpedia",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQM3lxRUk3VlYxYTJZcnhTMXh6WUd6UElUSHR2a0Q3THZPMU5ySXh6M0tvS0FTdGdsWjRscGFLUWJDSlZfV0ZXZzc3VTFLUzltbUhNMkhiY3JpRVNtbGRocXNKdGR4djRVUFVMdlVaam0xQlBIZDdEXzE5UGlJU1lfalFlUHAxeWF6dlMybEVJVjBwN254X0MtaNIBngFBVV95cUxPa3lGQnRkS2FEYUJSUTN6cm5CaUVOUHljQXFYUHhHRWY4ZEJlOXp0T1FxOEVFNV94N2JmSm81Wk9rUGhVYXNYYUk4dmtaelRSSkh0Wl9iR0JqSngtajFYZWRCTmJIRUFtdUpVemR2TXY2Z0pVWU51clJKR1d1RE9aMzZNeF9CUFNEczlfVUFaUEpPd3ZZNC1mTzlJUURGZw?oc=5",
+     "source": "Coinpedia",
+     "feed": "Market news",
+     "published": "2026-12-19T02:28:35+00:00",
+     "snippet": "SEC Removes Two US Stock Market Rules, Targets Lower Trading Costs Coinpedia"
+    },
+    {
+     "title": "US Stock Indices End Week Higher Amid Rebound In AI Trade\u2014 ANT, BB, MSFT, NKE In Focus - Yahoo Finance",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPOThLenQ2RWdkNzZfUm1KVWJoRjhwYVpETzN2NUJZYWtmanBwUkcyN09OREtyb1JuNVk4RDNVTVpYckRRU1FWeHlCWlhKaC11N2Z0RzJjdFlvZnFGUVJidkhFdHpPQ2ItdlNTVENJVXByRUlLZ2p0SmxOYkdGb29WV0t2RzhEaUJJVUhOUWh4b05HcXgz?oc=5",
+     "source": "Yahoo Finance",
+     "feed": "Market news",
+     "published": "2026-12-19T01:02:00+00:00",
+     "snippet": "US Stock Indices End Week Higher Amid Rebound In AI Trade\u2014 ANT, BB, MSFT, NKE In Focus Yahoo Finance"
+    },
+    {
+     "title": "Diagonal Therapeutics files for US IPO, adding to wave of biotech listings - Reuters",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPNHRSdUh1MGFTTUtBY2w1OWlWUnVyYm9kLUR3dm5vNW1JekprUFZ4bE1CUzF6RUJjVHY4RlM4QmQ5MUx5aURtMXM1cnVHTHJlSllrYXh4TlBwUTRSaEltQ0hiVlhzSEJhMjIyNXhVUW0ySm9UUnplcG5NcW5hQWV1NGlXOTR6VkZoNjZ1YWdRTjVOelF4Y1lwVEZMMEZEQkF4NlplY0tKX29uOVhjRW5XWHFRamcyblk?oc=5",
+     "source": "Reuters",
+     "feed": "Market news",
+     "published": "2026-12-19T00:02:08+00:00",
+     "snippet": "Diagonal Therapeutics files for US IPO, adding to wave of biotech listings Reuters"
+    },
+    {
+     "title": "[2026 Stock Market Chronicle] March International Edition | Oil Prices Surge 50%\u2026 New York Stocks Fall More Than 5% Despite Fed Hold - www.theconnectmoney.com",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9yZGdIeEtLX2JHblhVSEFrblZoblVoVnN4S1BkUW9OQlJvYlJoYTBwOE1sM003aFl0MEFTN0VvRm5aTWgySGdudF92T3dEbDdRYjd0RVpJdnRwRWVXbEtreg?oc=5",
+     "source": "www.theconnectmoney.com",
+     "feed": "Market news",
+     "published": "2026-12-18T23:15:00+00:00",
+     "snippet": "[2026 Stock Market Chronicle] March International Edition | Oil Prices Surge 50%\u2026 New York Stocks Fall More Than 5% Despite Fed Hold www.theconnectmoney.com"
+    },
+    {
+     "title": "U.S. stocks rally to the finish of their best 3-day stretch since two Aprils ago - Toledo Blade",
+     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNQS1mSHhRS3lESmNHQWZiVGRnZ2JGT18yN1JTTkFoOWEzcHhzYUdnS2tDUjJCbEYzVklpb3lwUldzTkNuQXdRRnlwTDN1QVFIRG5scVJpRXVqSEoyUWZha3ROR3pHS0JkMV9hbEtDQXI0RDQ5QjBudVRYbkpOSGlOSkdmTWFFeEU0SjdTMXBFQWlOanF4WFpLQ3JxTlZhMlgzT1lTa0E1Um9JMWhaR3lWbFlva0s4Y2dYLTZVdlZvOWNGRXFkeHFBaDhBVnZwV05pUDUtYVhjQXBmaUU?oc=5",
+     "source": "Toledo Blade",
+     "feed": "Market news",
+     "published": "2026-12-18T22:49:04+00:00",
+     "snippet": "U.S. stocks rally to the finish of their best 3-day stretch since two Aprils ago Toledo Blade"
+    },
+    {
+     "title": "Wall Street stocks rally rolls on - Yahoo Finance Singapore",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQYXVYeE1ESDl2ZWZoOERRRnBKMU5LMHBFZUZsTG9YMlNSVE5pejRGeFhfdlRELWlqMXBUcU5OQnh6QTF3UDg3NXhkLXNwVWNPS3hVMDhQcXdaMHpWTmpweTJMQzJ1U2RsZEs3b1B2aEZ0RzZIUlV3dnljdDhtN1ZlaW1iVnNWNmhm?oc=5",
+     "source": "Yahoo Finance Singapore",
+     "feed": "Market news",
+     "published": "2026-12-18T22:12:14+00:00",
+     "snippet": "Wall Street stocks rally rolls on Yahoo Finance Singapore"
+    },
+    {
+     "title": "U.S. Stocks Extend Rally Amid Improving Consumer and AI Sentiment - WSJ",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMUxuSE9FMFo1UFZlT0NyNk10WUMtQ0Z1ZjY1RDJObFhLWERWZEc0aFppYUl3eS1UMmJ5aVpwS0hVdDdLMUdaRm9UbExpVlNzLVdud3g5WmhCZWljWFFoejJ0SVpTaGtnTVdpYjZwU2JCQVA1U2FaNXdxQmxidUhEelhPZXo2RDZKcXF1bkxaUTM1R2RCM3ZYbzdwVHc0azZlUEk1U3ZEVHRENUk4?oc=5",
+     "source": "WSJ",
+     "feed": "Market news",
+     "published": "2026-12-18T21:49:00+00:00",
+     "snippet": "U.S. Stocks Extend Rally Amid Improving Consumer and AI Sentiment WSJ"
+    },
+    {
+     "title": "U.S. stocks higher at close of trade; Dow Jones Industrial Average up 1.23% - Investing.com",
+     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOSERfTkFydXpIRl9BV0wzeDZVMnFkeXhmNE9BY0YyLU9DeFdXZ1hEbXdoeWdjY3NjS3hrU0dzX2t3V2pfTExZT1JFZkxpaFk3YlJpamh0TTAzODF5VkJSS09aWnk2UkJZNEN4TXJSVEhBc0lXb190b0EtYnZWaFlKV0VBLXNFRV9oc29Id0pOa1B4dmlhVjRRY2g3S1FiSjdJTHhRMnRDWnFnekRvRjllcnBoWDBOUXFZdUdXRzdfY3ZhZWJWZWc?oc=5",
+     "source": "Investing.com",
+     "feed": "Market news",
+     "published": "2026-12-18T21:41:37+00:00",
+     "snippet": "U.S. stocks higher at close of trade; Dow Jones Industrial Average up 1.23% Investing.com"
+    },
+    {
+     "title": "Dow gains 600 points, Nasdaq rises almost 2% to cap three-day rebound - CNBC",
+     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB4SmlPYVdCTWJ5WHN3RWdPcFNlOTdUTVlCNUp4RnQzc3M3eF9LbVJSWEYwYk94Und2SlZnSHdVMFlwVXVMWkVUeDViYmx0LXdTTDgwMjNBOXctOGtOYjl1eWRXUkx2TXltRUNpVDlZT3BsbVpYRzhZ0gF8QVVfeXFMT0U0U0FlRkZWZEtLNHB5REJpdG9fdnpzN1AtTUJ0N0VpY1pRZnV4ajh6NkJJakgxaThLMWdwcE05UFBUSUtYanVRMlBKb2g1bUdvZmRJdlVrb1VUTjNWQmN2TU9hUXYyV0VKZW5BX0hYUUY2ak5BZjd4cDQwNg?oc=5",
+     "source": "CNBC",
+     "feed": "Market news",
+     "published": "2026-12-18T21:39:00+00:00",
+     "snippet": "Dow gains 600 points, Nasdaq rises almost 2% to cap three-day rebound CNBC Stock Market News Dec. 17, 2026: Nasdaq exits correction territory, Dow and S&P 500 climb as stocks stage best 3-day rally since April 2025 MarketWatch US Stock Rally Fades as Micron Tempers AI Optimism: Markets Wrap..."
+    },
+    {
+     "title": "TSX rises nearly 250 points on third day of gains as U.S. stock markets rally - Yahoo! Finance Canada",
+     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE51bURJcENFMWh2VUVaQnhtMnpXb3pBb202MzlySW9QSEdBTkMtLU4tZWdPNS1OM3Fxc3JaUDdjek1tb2Z1U1dUdXhJS3RYZFN0Z0hSSXpvZXBfMHRScE1icE5JdGdaVm9Cb3VHazdMSTF2VVRLMHhmNGlYMjE3QQ?oc=5",
+     "source": "Yahoo! Finance Canada",
+     "feed": "Market news",
+     "published": "2026-12-18T21:38:08+00:00",
+     "snippet": "TSX rises nearly 250 points on third day of gains as U.S. stock markets rally Yahoo! Finance Canada"
+    },
+    {
+     "title": "The stock market is not the economy. Or is it? - Marketplace.org",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQUktVMXdfQU1BRHBlM2p5eWx3VFE5TFdKOXVwVGlQeXptUHJzSmtfN1NEcG1IdHVTbDhEdlZGM1JQZUN1WWI4MnBIX2czOXVSa05ZTVFpY2dVQmZwR0tzcFlIUU41d3ZKN3FlSmtoTWRBVkd5LUZ6SjVEQnFlTy1XSzBTelZqR2JnU2MwNkhoZExGV2tVOHZfWElYeXRRYi1H?oc=5",
+     "source": "Marketplace.org",
+     "feed": "Market news",
+     "published": "2026-12-18T21:31:00+00:00",
+     "snippet": "The stock market is not the economy. Or is it? Marketplace.org"
+    },
+    {
+     "title": "Stock market today: Dow, S&P 500, Nasdaq extend gains for third day, easing December losses - Yahoo Finance",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQemlnRFB4TE5XcGo1S1ZZa0tYc3Z2RWFCZk4xOWlYZUxuOE9HYVE5ZGtHX1RkWk9qc0FXNHRYN3pObzdzZVhRSzB5TVBOUFp5aG52WkVqQXdpZllkYUFqbkFkMS0zTHg3MzFlT052bU02aGhFenFwTFdWU0JWMUhKdzE3Rmt5dEJUdDdOOE90LUNodG5lbElZR2sxaXdtNlUwdW11ckJjR05uLTNqbFhOU2FkU0RfUEk?oc=5",
+     "source": "Yahoo Finance",
+     "feed": "Market news",
+     "published": "2026-12-18T21:25:13+00:00",
+     "snippet": "Stock market today: Dow, S&P 500, Nasdaq extend gains for third day, easing December losses Yahoo Finance"
+    },
+    {
+     "title": "US stocks rally to the finish of their best 3-day stretch since two Aprils ago - AP News",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQVE51d2NHeHg3Q0lKM0pkdGd0eHBnXzZ0SDlxQi1LMk9nLUVrMVZKUll0OURHNTlRRl96dElNck01WHhYRGY2eHMyV0F5LTVhY0pqem9DTUFwRzRLckZhamgzSldrNEU2TTNTQ3ItNXpfRGpOR21mcVFNMk9uRmJIUjRHWjNiYUp5dDkxZUx1ajJfQlBoVUE?oc=5",
+     "source": "AP News",
+     "feed": "Market news",
+     "published": "2026-12-18T21:17:00+00:00",
+     "snippet": "US stocks rally to the finish of their best 3-day stretch since two Aprils ago AP News"
+    },
+    {
+     "title": "Dow Jones Index - Business Insider",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE13bXMzQ3B2T1d2YVMtbGdSQ1VLdGhCcHg5RjJCLWRrUjBibFlUdWJJXzc4NG41Zm9DaEpyMHVQVl9uclp5Zk15X29FNy1rX2pHODZkaWhBVzlkZktBV0ZXenFYMFR1bzFR?oc=5",
+     "source": "Business Insider",
+     "feed": "Market news",
+     "published": "2026-12-18T21:04:05+00:00",
+     "snippet": "Dow Jones Index Business Insider"
+    },
+    {
+     "title": "US stocks rally to the finish of their best 3-day stretch since two Aprils ago - Yahoo! Finance Canada",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPcngwOG5WNFdUVC1rWVZucGplTVlKRGU5dlhMMUNQUFFpakRPcHAxUGhmWWZEM0NLblRtZm96NC1rNk4xZDJ1dENrQm95b1BESG02UjN3Z1p3VFhuVTI2aVV1Mmp0ZmpQSng2aXh3WjZNZzNKb3VjUTgyUXVOM3pRZGt1eHZBYUE?oc=5",
+     "source": "Yahoo! Finance Canada",
+     "feed": "Market news",
+     "published": "2026-12-18T21:03:35+00:00",
+     "snippet": "US stocks rally to the finish of their best 3-day stretch since two Aprils ago Yahoo! Finance Canada"
+    },
+    {
+     "title": "US Stock Market Today: Dow Jones and Nasdaq Rally Despite Micron\u2019s Earnings Sell-Off - Stocks Down Under",
+     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5XUGNNbGYzM194U2dqLVZ2QlV4ZDg4emVaVnZrXy1QQmVGT09HNTRDNHVqUkJEbW9LQ2EzUF8tTUtNQkYxYVZQUzBfUV9pSFRPNWxfblIzU0lHalZzLU5pTHdxTm5mWUJfSXltNEZLa3dpQlBCVV9fT0MwbE53QQ?oc=5",
+     "source": "Stocks Down Under",
+     "feed": "Market news",
+     "published": "2026-12-18T20:33:56+00:00",
+     "snippet": "US Stock Market Today: Dow Jones and Nasdaq Rally Despite Micron\u2019s Earnings Sell-Off Stocks Down Under"
+    },
+    {
+     "title": "Equities climb in broad rally but Micron warning weighs on semis - Yahoo Finance",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVUpveWwyVUhhVTZSa2ZNdHVLZjVpT3FkYWthUUF1MHUzdEg5Tzh0MEdlc0pGcEdqVFRLSWdCVkkwZmoybVNIYlRUREtpRGhIaHJiM2RBVmZMeERBRm9nbEpTNFBGT3VVRmpTOHA2YjFaR0NGUFRwZTNMa1FvMmxhenhaaC00dGhUOWJyRUtJdDM5d1N3c2RnS3c0UXd6N3c?oc=5",
+     "source": "Yahoo Finance",
+     "feed": "Market news",
+     "published": "2026-12-18T20:00:40+00:00",
+     "snippet": "Equities climb in broad rally but Micron warning weighs on semis Yahoo Finance"
+    }
+   ]
   },
   "india-markets": {
    "title": "India Markets",
    "blurb": "Sensex, Nifty, Indian trending stocks, ETFs and mutual funds.",
-   "items": []
+   "items": [
+    {
+     "title": "Can Nifty 50 climb to new peak amid Santa Claus rally 2026 buzz in Indian stock market? Top 3 factor, 10 stocks to watch - Livemint",
+     "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxOMGxRWVMzWVlLcTVtREU3bkJTcXQzQWZqTS1pTVc5dDBkR0FUUTBRVkxUa3pENlRkQld1WU1wNVpLVEFBdllmUWdDbGo5R0tZS0x0R3dIeEdBTWpQdi1zLVc1VmFReTc3dE03VW8zYldUem45OW1JMkIyRHFDenZTMVFZRDI1X0hwSmEyOU1OLXJQTno4bGxNT0sxYjNJc01hVWx2MUwwaWpWaUVNQm9MQmVuT2hLVFBnZGNabVZkcXRiVWxNR0E5SG81MUMzY3RtTlp4WWs0d0o5THJxWEdDWi1qLXQ0cENpbkZEaU8tLXljZllEeWtqZWtCbVNnXzlIc2pYY0tPd2o2cnRvd3g0YzZrNjQtVnfSAZwCQVVfeXFMT2ZiUmxWX2wxbl9pUmxWa2dvTXlPYkI2SUZlWVY0OWUzVHBJRkxRQkdBd0FVd0hnSFFyc3lvWkIwRVo5eHhPRi1ZV0NmbTNPb1d4SWR0UHpPV2tjRWtkZDhFOUhBUy1TbTlXQlBEZjNvbURfOWVYeVBMN0g2bHI0V211UW9MdVBIbklLUGc2ZjJwMUFpYmFvYmV1Mm1fWkNMMjg1dkFpM3k3eEZIdUI4eHdqVXpjWkRRVVJKY04zb2s4aWh3M2c1MFY3TGxNRjFzRDF6ZUFzNENvc2VoYU15YTM0Umhpak1ad0dtVVNuc1UydjFqMDhpc0RPdUo5QVB1ZndoVDR5Zy1taWYzSWtwVmNSUWNSZ3dkNzk4QVE?oc=5",
+     "source": "Livemint",
+     "feed": "Market news",
+     "published": "2026-12-19T11:23:14+00:00",
+     "snippet": "Can Nifty 50 climb to new peak amid Santa Claus rally 2026 buzz in Indian stock market? Top 3 factor, 10 stocks to watch Livemint"
+    },
+    {
+     "title": "Markets snap two-week winning streak; IT, financial stocks drag - Moneycontrol.com",
+     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOS0FlclBGQUYtNDg2Zjl1dnlJbVl5dEJZVnRfRm84b3FBQ2pVM1VhakpjZkk4RG5mcThocnRSNS1JZktJYjhDTjFMNnBXY205bzJ5aF9kUVhmNVlySmYzM2hmVl9MTzRrS0Z4Nm5pZkZkeFdySXk5TnNVc1RvV3I1UVJPN3BxNkJMN3NScWlydm95VkJOUjJ2c1lQUzNmVjIyZlRua3pOampkbWphaG50YTV1MG50WnhLZTlMbTl4aXVWLVV0dG9IcmNnTlFrQdIB0wFBVV95cUxQbXZxYVNHUzNsTGNOU0c4cXNZbmRhYXJFMy0zRUdDRWxLNi01andqZThjSXozSEJ4dW01WHFPdVUxWU8ybWFDeXp6UTYybHU2RHNwV0owLTNVd3RMQ0FwLUlRQ092T2xIUVBLZ2JWRlE5bFVmbkZ4R1JfeDFxOTJLUW9VRk9rU0JQUWJsa2lSVEZodTBQX25TaHR6enhCZUQ2bnJhenRSR0F4Z1o2cnJiQVE1U2lwT3ZvaGNEX0FSdjRJenRoZlBPRHdVNHpYMFhiaXRV?oc=5",
+     "source": "Moneycontrol.com",
+     "feed": "Market news",
+     "published": "2026-12-19T08:01:59+00:00",
+     "snippet": "Markets snap two-week winning streak; IT, financial stocks drag Moneycontrol.com"
+    },
+    {
+     "title": "8 Best Drone Stocks To Buy In India For December 2026 - Samco",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1GWkNrYml5YmhUSVJ2Y2pDNkFZYmg5dTJwOGxoYjczRGptT2dFeTFzQmczeFNXeXBLNm5OeWkxYjBaaHp6SERLVlg3cXhXS0dkYnJNTkV2M0cyNkxybVBrc283WlBMMlFUSmJlVWhvX2F0UVFu?oc=5",
+     "source": "Samco",
+     "feed": "Trending stocks",
+     "published": "2026-12-19T06:51:38+00:00",
+     "snippet": "8 Best Drone Stocks To Buy In India For December 2026 Samco"
+    },
+    {
+     "title": "Indian Stock Markets End Week Lower; Sensex Sheds 1.12%, Nifty Falls 0.75% - Hindusthan Samachar English",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQWGtaQWNlTDlLRDBmSTZXNHoxVUdKdjctUzhKSmswTG9USUN3NUxKakUwM0JKT3BEVkNYUGd0emc1OHo5elYxaDBlXzJ2WEsyUFVxTmgzelktZjJhaEM3dmhwTG1HZ2dUM0hLdWFRSXhhVG5fakZGTGN0VEh1cG5lVkhTQjFnVzRzdUJsclZGVGU?oc=5",
+     "source": "Hindusthan Samachar English",
+     "feed": "Market news",
+     "published": "2026-12-19T05:27:01+00:00",
+     "snippet": "Indian Stock Markets End Week Lower; Sensex Sheds 1.12%, Nifty Falls 0.75% Hindusthan Samachar English"
+    },
+    {
+     "title": "Stock Market 2026: 6 Events That Shaped Sensex, Nifty - HDFC Sky",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQR2w4SWh3clpBMTJxNlN3V05QWnJLTDQ3VnlnUV9tWm5oYi1JbzNOaUZZTFUxZkxmLW9leVdpQzZvRDJsN1psaGlXT21FR0ZvMnlOcHNkbXI0RzUzR2NPUnlkdUZGMTV2YlVCNjRxczIyZms2aHlxNUVDQktKQzNtUS1TUE00aGduN2FMRlE1SnVnSS00UXM3ZHpB?oc=5",
+     "source": "HDFC Sky",
+     "feed": "Market news",
+     "published": "2026-12-19T04:52:37+00:00",
+     "snippet": "Stock Market 2026: 6 Events That Shaped Sensex, Nifty HDFC Sky"
+    },
+    {
+     "title": "Indices break losing run, but Dalal Street is wary of crude swings - The Economic Times",
+     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPRjY0Y2lOWUF1QTZOeTg5MVZUQ3VCYkxGalh1SGtRWFJ3a3lEc3IwX2U3aXFZejR3QURYSEplb05Tb1hvNWE0NUswT3pFcmtnS0ZsS1lqWnZrN29oM0ZBSVF0OWVFcm83T25hY3E3aDZvWGc2OWRYVmFtank0cGx2VTVxT2FZZUczaV9JMXoyT1l6M1g4MzJ0T2t0eWczdkN6d3lfbVFWR1R4MXg5bmtuLVE0TnkxVm02Wmhac1JBMFl2YVdIZkljYVpVbUY2b3U3Y0lJWGlB0gHbAUFVX3lxTE1KUUNNWlZldHJDZHhXR21uVjRJTTVhQUFhYlFMWEJTUzVyZWhCRzVEeTlKWnU4c2JZZWUyTnd1QXd5MVF1a3BDejY4d0Rjc0Y3NldFekpNemdidDh0YmVjSFRUTG45WkxfWTBjSVFiS1pYbmV6T2hvVzVsb1BxMUZTOU1wb1pjUHRiZzVoWERUWVJCV2VRdWxJN2liaE9pZFlIcG94S09Pc0tRYmt5TU1xT3ZXLVU5dFRHLVI1TmU4YkJaZkZQTWRUWE1WRm1hZmpiNlJiWTExTkdPTQ?oc=5",
+     "source": "The Economic Times",
+     "feed": "Market news",
+     "published": "2026-12-19T03:53:14+00:00",
+     "snippet": "Indices break losing run, but Dalal Street is wary of crude swings The Economic Times"
+    },
+    {
+     "title": "Stock Market Prediction for Monday: Rebound Holds, 21 Dec 2026 - Univest",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBZZTdUQmRkZXZUeDhWQURUY1BDTHI3ZGtCOGdKQ3FwbXAyR19uZ21JYk9OOGRjREs3ZlpxVGJNX0lJQ2w1Y0J6aHg0OFhXVThJLTYtRm9lMEdZOGdlZ052cjgwd3hETDlPSDFaMHhleG5fTmdW?oc=5",
+     "source": "Univest",
+     "feed": "Market news",
+     "published": "2026-12-19T03:17:15+00:00",
+     "snippet": "Stock Market Prediction for Monday: Rebound Holds, 21 Dec 2026 Univest"
+    },
+    {
+     "title": "Sensex Today | Stock Market Live: Nifty around 25,750, Sensex rises 100 pts; BSE, Sun Pharma, Hindal - IndiaIPO",
+     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQQ2lCanRxMVBmTG8yRVdLdE1mU2k1c1UxTUVUVzBkRk04U2tFWHc5MXRRZW5GckUxUGgtVE9TQV9nVFktMEZ1VV9YV3dSTHpMa0twMURLeXRJcnpqWHh0VkNMVUt0RWk4YlZNOWJYUk9KNEZOYVZiOEw1UGhUNDZlbDQzbWx0NG9yX09Ub2F0OElLdTFYd21wQlhKRzR1ZEhLRjFvMkZCUWFxQUtUbnMxZGk1Nk1DcTBuZGh0emxDd0RJUGNfM29N?oc=5",
+     "source": "IndiaIPO",
+     "feed": "Market news",
+     "published": "2026-12-19T01:44:33+00:00",
+     "snippet": "Sensex Today | Stock Market Live: Nifty around 25,750, Sensex rises 100 pts; BSE, Sun Pharma, Hindal IndiaIPO"
+    },
+    {
+     "title": "Stock Market Weekly Round-Up (Dec 14\u201318, 2026) - The Indian Awaaz",
+     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBoZzBjNXRRYmY4enh5ak1CNnRCUDdCREg5Q0hKSXJJNDZvY2xVWGttWGdxZWUtbHFOLW5odlRKdW5Id2JIaUtkelJSSjdMTTZRdmVGTlhGX3hnSkJOdWRlUmVMYTNJeE12LU1UakxQM0NDYmxhZC1MYWJtMA?oc=5",
+     "source": "The Indian Awaaz",
+     "feed": "Market news",
+     "published": "2026-12-18T17:04:40+00:00",
+     "snippet": "Stock Market Weekly Round-Up (Dec 14\u201318, 2026) The Indian Awaaz"
+    },
+    {
+     "title": "Sensex, Nifty Close Slightly Higher Amid Volatile Trading - INDIA New England News",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZGNnYnd2RFpEejVCNmQ3WTc3YUFvLVBpOTM5b2QzajBoSkwyTWdDeWxYS1JfWkxLVEwwZlRvSGV4SlIzQUJVU1hpRW9TSEoxM042LUJoSjZlX0tRNnJLQ1Y0TmhDdGYwWXY0YkFzcDRRendvUk0yYlZCVlU2dnBQMGttQVR3SWQ5S3pidXV3?oc=5",
+     "source": "INDIA New England News",
+     "feed": "Market news",
+     "published": "2026-12-18T15:11:04+00:00",
+     "snippet": "Sensex, Nifty Close Slightly Higher Amid Volatile Trading INDIA New England News"
+    },
+    {
+     "title": "Indian stock market: Sensex, Nifty snap 2-week winning streak as crude prices rise; can 2026 returns turn positive? - Livemint",
+     "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPd19Nb1NzQzRCSGp3c2RMS3VjSTMzNzhQZU5QSHFuXzhBNDVIV0pZUml3M1ljX3FFaThrMGFJeDNQWUJQRmYzWDljdU5rR25NcTJULVVaZHMwSDZ3SDdtQTNlcnFfemN4STJOVjhiUlNFQ2RXMl9VVzYzWEhWX3pTeWFBNUhlMVFNc2puRURBbW5kcG1DckUzdlVKd003ejR3ZGo2d0QyOHpWRnM3MzNzeWV4cXYxNDRPeEdmc2RYRkswbzU5TDRlc0lCY09sV3gyUm8taWhHcHZ3MXpGZHRnU3FKMEpGdFhQVHBDeC1KX3o4ckVHZzMwQ2VhcFdkWEZYNldrdVpueGtNd1JWRkHSAZMCQVVfeXFMTmwtclJINFRUNkNpWG9TaVVlX0FXTzhTaHAySHJHcU1CYVZuUlJWXzd2ZjcwSy11dTV5QngtSWZfbHZwMVFtSjE4aXc5VmY3VnloR2hwWkRWYVJ1YkdrS1kySVAweUhOUEhnN2xnaGVSNkVtN0JuNkxKcDc3R0ktNF8wWWQ1QTVCUnpZSU8zWTRRNV9xeV9KSDF0TDcyd2dmRnIzWWdYbHIzVjdYSnN6aVRzUkJROVpWcnNCUDE5MlE1UkdLTHV2dWNkNmVzTEVFSFJwV2tnYkdSM1RIOTdFbXU4QUVRYXhndWlJWXFPR3JlVW1OT1V2S3hpZUVHcnNUeVZyQXU4cEVxNE1oWlZCSW5ab1E?oc=5",
+     "source": "Livemint",
+     "feed": "Market news",
+     "published": "2026-12-18T14:33:09+00:00",
+     "snippet": "Indian stock market: Sensex, Nifty snap 2-week winning streak as crude prices rise; can 2026 returns turn positive? Livemint"
+    },
+    {
+     "title": "Sensex likely to touch 1,00,000 in 2027, says this brokerage; HUL, Zen Tech, BEML among stocks to watch - Moneycontrol.com",
+     "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOUlpxdG1jUml0dmVSTTBnc3MyeHVYSWNwQXpzUmQ4ZlFqTDZYUzR1YzgxZ2U4bDZfWXhlTTExVVZIN2dQdUNGVmR6dHkyRU9tc0xfM251MWZwd3BuU01FbWJjNTBiUm9tSmUtbEMyOUlQemNKdEc0NXpoYWtBLVYyT0pWak04VVBrRUhQbGVSQlkwX1FCVjMzS1VmTTlzNXd2WVBlazV0c1hmRkxEZ09ucWZLQXlmX2Rwb3Y5cHdoaHBXT3V5dUJldmVUcExhZC00V1Y5eWc1Rm0xZzdSakdQVGVVWjRZRzJ5YkZtQTlKWVA5MTFFczRN0gH8AUFVX3lxTE9kcGl2QnhUSUZ0aWg2QTZOSHVpeXRqRUVoWk1Wc2NSdk9QdnJVLXFEdWxQTkV4S2FwRm5zNWVrampBd2l2T1ZCOGNCWTQtRDR5U2RMc3VzYlpmN29xOTZZMnFueTFwMWcyZzBQVlBydkJ2S01ET2ZGM2lCcUR6OGN6VUhzTFU3eTJhQ3o1cW44aUJaMWI2NGNaV3N5bnFtdnpsRGd6MWdzRXo5a3M2eFA2dE1PQmM4QjJyV0stS3FIanlvZDA3cUdPMXl0WUNxRVZIVDVGb1Jwem9fZ3AyYTRFaVRKYktWWU5oRWY2Rk05Y1lZTTdKVU8tc0JrTA?oc=5",
+     "source": "Moneycontrol.com",
+     "feed": "Market news",
+     "published": "2026-12-18T12:54:45+00:00",
+     "snippet": "Sensex likely to touch 1,00,000 in 2027, says this brokerage; HUL, Zen Tech, BEML among stocks to watch Moneycontrol.com"
+    },
+    {
+     "title": "Sensex, Nifty Witness Sharp Closing Auction Volatility as Sensex Swings 780 Points on 18 December - Kotak Neo",
+     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOcmNrejM1ZER6S19nMV9TMlJnZ2drYXVxV2NBeHRsQl82SncwV3c1N1FMektUUGFfZTRGSkhDVG1hN0RLUjJmUHNCUVlBZktMeTFYSlJtc09tWUxYZ1ZkdExZb2h1UVNTQ1Jub1dpVHdoTEpOZFBQNXJJWERlaFRFeVhybHotczFZZnY2LU1uM3ctSzRhM2Rla3c3eDVVZGJYb040Wklnd0MtWjRXWUxMOGllS2hUNDVNcjVyNmt0T0lIeWlLdFVzXzJ1QTg0LVpUSFZEQlpB?oc=5",
+     "source": "Kotak Neo",
+     "feed": "Market news",
+     "published": "2026-12-18T12:33:09+00:00",
+     "snippet": "Sensex, Nifty Witness Sharp Closing Auction Volatility as Sensex Swings 780 Points on 18 December Kotak Neo"
+    },
+    {
+     "title": "Sensex, Nifty Stage Strong Recovery to End in Positive Territory; Market Capitalisation Rises Rs. 1.36 Lakh Crore - Hindusthan Samachar English",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOeWFOSW5VOXpCUGJXN2xIN3FpblFfaDhxWmplOGRIeWpMQzYyT0lPVUtWV25SR2lJdW1FcXJsenptNXo0SWpHNEFLR185dHZaLVhIb0pOUVlOcVVUSzA2UV9RZ3BvZV9OTnFrN01YbW5jM0lCS3pNUUgxZUR3MTkxUndPeDk5dw?oc=5",
+     "source": "Hindusthan Samachar English",
+     "feed": "Market news",
+     "published": "2026-12-18T11:57:01+00:00",
+     "snippet": "Sensex, Nifty Stage Strong Recovery to End in Positive Territory; Market Capitalisation Rises Rs. 1.36 Lakh Crore Hindusthan Samachar English"
+    },
+    {
+     "title": "PSU Banks and Pharma stocks help markets end higher recovering early losses - The New Indian Express",
+     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNTzFZcHltcWdta2h2VncydklQakUtZGVXTHlSUEpkTWRtemtyMXphT0FkaE1fdVBXSGJfMl9INnhRVUp3VGpsYXY0QXV5Nl8tREVuSlBPV2VUOW1aZ014ejRDR3U5ZUVqenJpY1kzdTVSQWZpMEFvVG5LSHhBUW1nVGFTRUFybWgzaF9GQWVWNlpfY09aMW84Wnp2UEtGMHpRcVJvQUtTQ3V4NTFwWXRUdmxsc01YY1FRaGktMVp5X0FFbWpURWlBT9IB1gFBVV95cUxPak5PbzhXZmNHNWtyRUJ1NEtocUowSzl3MlZ0M2tfNjBSaUNadWtSaUwwQlZ1bG5XUkF6WEtqWnlmdzBuNW9LLXFkMkJGdi13NGQwNDVYRUpXbmVwelI5am5vLXY5TEZKbXRLTnhQR1M5UmJYbGkwNlR1MUUxNkRXRzlSRUFPVnpzcER5M0dmeElBVE5wanBnRUY5UzVmcHBta0lGekN4NFZKdERrS1g5LXJKR2lHR1BGTm1nS0FwWFFta0dsdzJKQTgtNDFKVXFoSDhIU3d3?oc=5",
+     "source": "The New Indian Express",
+     "feed": "Market news",
+     "published": "2026-12-18T11:43:47+00:00",
+     "snippet": "PSU Banks and Pharma stocks help markets end higher recovering early losses The New Indian Express"
+    },
+    {
+     "title": "Stock markets edge higher on buying in PSU banks & healthcare stocks, FII inflows - Deccan Herald",
+     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPUGJwTFZMbnlDT3Y1N3VNbjZGOFdTZldLZmtibjlYeEU1b0lvN2xXc1EwaVBudlVNRmloa3FzTjgtOG9NcVBqX0I1UjFCS0dERkxGcW5EYnRmQ1NtQ0Y0cUdXT3FUNGh4aFRFdDVKWWtTaWlFRU9NVHVEUkRpMHZPejY0NFhmdmEzbmEyYktPS1JJZjZSakZMbHN4am5MY1ZBNkJ6LVdmUW5sc0xudmtzdXdSekZLZEVsRmdXRHJock9DMUxQQmtrVS1Kbno?oc=5",
+     "source": "Deccan Herald",
+     "feed": "Market news",
+     "published": "2026-12-18T11:32:33+00:00",
+     "snippet": "Stock markets edge higher on buying in PSU banks & healthcare stocks, FII inflows Deccan Herald"
+    },
+    {
+     "title": "Indian Stock Markets Edge Higher on PSU Banks, Healthcare, FIIs - Rediff Money",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZkotamF0NjQzZ25tSm1hY3ByaFFQSHBFeGxId2ZteGVRbUhmeEhucFF5OXgwRzFDQ0s2cHByM0ROVGRLNkZSUWpHT29RUlE1ZU1EZEl4MFp4SDh1VXRoT2xTckQ3OW5hOExmbWI1Rk92S0lJVW4zeGlwc1FsZ0VQY204OFRjU2M5aEVwX1AwdTBxOEtMc3ZsTk91a3lvRVdVUEhsYWdmWWxsenJ0RzRhVk56NNIBuAFBVV95cUxPNGZFc1NQT1dvVTJ1WHRXOVFMSWk1cEplQmpEUDJXSU1KcU56U29VUXpWN1JwTm9lekZ2RjBueWdaQXUtNTY4d3lNc3M1cldNNjVBOUJjc2RLbE5mTURSUkc3R1UwNnczSWF3Z29WZjVrdnpBLVhpZjFNYTZFUTFJU1VFUU85Q0NWVmlPb1Q0TG41azZKMFZic01DTlFTS2llcm5ZUTVLeC1UTFNiLVItMHg2eUJ6aHlv?oc=5",
+     "source": "Rediff Money",
+     "feed": "Market news",
+     "published": "2026-12-18T11:21:14+00:00",
+     "snippet": "Indian Stock Markets Edge Higher on PSU Banks, Healthcare, FIIs Rediff Money"
+    },
+    {
+     "title": "Indian Markets Rise: Sensex, Nifty Up on PSU Banks, FIIs - Rediff Money",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQanlJY21ySkhwUzhZMkI4UmRPM1BfaFRWamd5dEVKbzRWT2p5WkJjRU9KOW14ZTFRSU5FTk9keFVxU242VHZmRjgzdW0wbml3Mnd0ZUJfZWNHNE1XUEVsdkk1Nzl5eld4SVJxaGFTc1oyRDhMM1ZNcXN2WVhscER6dVpYRmtSZTdGVkJnWWhYeVF1ODlqcjZkaE5YNWlOQ2pwR2Nmd01wbDjSAa4BQVVfeXFMUHRYRDM3NjJXejJ3dy1zVE9RbjVfNTZBcDlnTVcwQnZaNWlCTlJ4dlo4b2p5UlZjWElwcWJWWm94NG9wa1lOUE9FYl9jMmcwTTZhZVV6N2VnTzlqYkQyM2JaR3R6Y3hYZWhhWXppbGhUdEhsYzMwcW9wSDZFSjQ5RnlKUG5oVXpoeW1BMV8tbGxUWEZyX2tQUjhTWGJwVEVycUMwblpfanpiMTNqOU1n?oc=5",
+     "source": "Rediff Money",
+     "feed": "Market news",
+     "published": "2026-12-18T10:51:06+00:00",
+     "snippet": "Indian Markets Rise: Sensex, Nifty Up on PSU Banks, FIIs Rediff Money"
+    },
+    {
+     "title": "Stock Market Today Updates: Sensex, Nifty close marginally firmer; BSE ends over 9% firmer - BusinessLine",
+     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNVnBZRnlDeDBwWS1TUWVKTEUtUGZQMmdqLTBwMGowWFVxU2RmNnR5Skdpd2M5d19FdkdoejU3S2c4NmV3blZTdzZJVjlSeTdDMFZCZnM5c2JLNHpYZ0tvNHFJbDRuTS00ZC12M0ZLT3JsMGJCQ09pVzhXb3ZDZG9STFFpSUVfSkl6U1VUc3k4aFN5NDNobnJGZHpaeUtWekg4aGdGZEYyZjZrWmd0ZXA2bHl4TEVLZVpEMWk1Z1BjaTJHQU1iTi1B0gHOAUFVX3lxTE0xWFcydE1qVHRzOThVa2F5T3NwM05IXzhsc3l2akhNY0ZNb2Z2RG5fejI0Z2dvUmg4WHBQTTBsMEozcTA5R2c1NTNvdW93dXg0M192eVpFU2Zic29ZUldOR2E4OXdrTzZTd0hucFMzZW5vOUNpWnBSamV0VUsyeFpGX19jNVFZc2NUdEtHRmpXTUhYQWZIT2oySHVXby1vTW9ELWVEaWh1OVZCNFdNbGtJV085NWs5YkVlZ2NjOEZKcEV6MzhpM1c4NkxuaTZB?oc=5",
+     "source": "BusinessLine",
+     "feed": "Market news",
+     "published": "2026-12-18T10:48:30+00:00",
+     "snippet": "Stock Market Today Updates: Sensex, Nifty close marginally firmer; BSE ends over 9% firmer BusinessLine"
+    },
+    {
+     "title": "Stock Market Highlights: Sensex Ends Marginally Higher, Nifty 50 At 25,729; Broader Indices Outperform - NDTV Profit",
+     "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQZUVnMFhpUDlHeGliS3BTMF9hc19mdU5Jb2dWV3pXb19QaUpRZ3VMNFJxYXNacGpsNHVSa05veGdiUnNqWE5UTGdNMFNBVmVCSkl6VUlhdHN4bW9qRHlHVUMwVndjRzY4NmM2ZG9mc1lIMW10TXQtd3pCRHAwRU93TFhaLXQtR2VaUW9rQ2poczNkaXhEc1NXNUZaWWtSai1LUUxMZjkxU2ZfS3RUM3hBS0Q0UmhGSjhBNzVKcmZlTVM1a0wyYmw3SFljWFJPajRqOS1UM0JGQV9IclZkQktoMkdURlZYVGhMMTVDcG9saVNpTEhKckNYTjBxanpsWjZGX2xYRm9FTzNUcTU4NGNmTmZFV3A3VllrSk1sRFhud9IBpwJBVV95cUxNWFJ3SXdZY3N5bzJCRXJIYWRDUnlVSklxd1I1b3czeUp6bXhEZURzdGtXQTR4YWNDODJqVTBJMlFBNnpETVRnUEhFZlR6bDduODBsM1A1NzlMdXh6aVRPaXZaT2hHMlEyenJoYngzQ2VocXJySkhqTndUUGpmdGUtX21sakc3MGFVaHVEYWxveXNveGNweHpyYVhxak9oUFZOcHNGdjJyMEpCQUkxWlRlNDNsa3BVSW5Zc05saURiRmxzVzR1dExDTDZQQm9MaU10QWp1dHRJYVRYUUEtbk9STFVNN25rRlZtNE9CZFNCaGlyY1NoOC1NZ0Z6VVFuVWtYNmdCblU0clFYck16ZUQ2czlnVmUxb3JEV3BVT01JSDZvaEZVX1E0?oc=5",
+     "source": "NDTV Profit",
+     "feed": "Market news",
+     "published": "2026-12-18T10:41:15+00:00",
+     "snippet": "Stock Market Highlights: Sensex Ends Marginally Higher, Nifty 50 At 25,729; Broader Indices Outperform NDTV Profit"
+    },
+    {
+     "title": "Sensex Today Ends 68 Points Higher | Nifty Above 25,700 | BSE Up 9% - Equitymaster",
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOM3ozelVvRzl3VFFtSW5TU19EUjhHYnRuU3BpX21FWG5vWnJQSHlMeFlBa1NzUTNTLXYzd0pNYkVadDJQV2lrVWZaZDRaMmpJajhBVlRlMkowRWc3WmdWLUlsUjVFWFZPLVYwem1ybTdxRU5aLVRKblNjWm55dkJjbWk0LXBMMFRuWkwxOGhMNTZZOTRJX1lHLTlRRTVrTUNnbEFSRlpPdTcxWmZrSUJXWjU2TWFtZUw0SUFXdWY0SXJlUQ?oc=5",
+     "source": "Equitymaster",
+     "feed": "Market news",
+     "published": "2026-12-18T10:37:05+00:00",
+     "snippet": "Sensex Today Ends 68 Points Higher | Nifty Above 25,700 | BSE Up 9% Equitymaster"
+    },
+    {
+     "title": "CAS chaos: Sensex briefly tumbles 780 points from closing levels, Nifty slips up to 25,500. What lies ahea - The Economic Times",
+     "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPa1VpU3Ntd1RRLU9Sd2lNeHpselpnTkRGM1cxd0pBd3YyWGZodm5zaG1DN2lVODRTVFd0WUJHTGdKUjRSN0xvVzhkS0FhbHc2Y3BoWmVLQkJjNzBpQTFKeFVPb1VFY2c2NHRTRDFKSjJKY1FnUXBpRU80TWlrS1VxbFlEWHZKdHp0ODIwaFd1RWxVeGJwUGcyVmlJNUQwZXZFS2ZzTmFTSk9ocG8zWE9FdE9xUkVxMlpFTjFvMGl6bXg2RDZYMlNNU25zVk9aTFFXTl9sZkZTeFVTX3RnNG5PNF9xV0NwdkRLZkllUWZacTBwNkpyRzQ1LW5nSHkzT3dYRDRodjBYVWXSAY4CQVVfeXFMTkwzUTFyaDNHOFY3cXlvVXJ2Tnl4eGhOS3hJZVFRNUxRV285dDFzMlFtTWpELWZpNTNyQnBKMHVGQlFmZGV6RVRSVTRTU2w1NVV1cGxWd2xITEpqTU9OZXJuXzBoUm9wcmN3b3Q2dzVXYTRTa1pBWUdXXzVZc2NvQmJ3cVhxSnNUT0ZUREc4NUpJdmgtUW5QWUJuLUJudHEyTnk4OHZhZXZpcG80dndjZDhJcTB3dVYxaktNaURlYlZaSEtFZGpNbWJLY3p4N2NLNk8yaG13bjdCdDg3Ujl1VGZtaW5UT3M1NkpkWVhwWk5RUjVGLUUzQXBPemRveFhBcWJpNWdwcXkwdzVBM1F3?oc=5",
+     "source": "The Economic Times",
+     "feed": "Market news",
+     "published": "2026-12-18T10:34:50+00:00",
+     "snippet": "CAS chaos: Sensex briefly tumbles 780 points from closing levels, Nifty slips up to 25,500. What lies ahea The Economic Times"
+    },
+    {
+     "title": "Sensex, Nifty end marginally higher; PSU bank, pharma stocks lead sectoral gains - ANI News",
+     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOeXBvNTk5cW02MFpfNDdHNzV6d3B1WTgtTVN6MXNvbDlWTk1CVzMwLUVnWTc1QUJKV0lRd1Q1cXVpSkNJQzhzMldHZWdxdl91MkFSd2duZFlqN0RTRkY2dmh3dTVGWkl0WlE5QmlGU19CR1NhcFpKZHNmY1RKZGpBUUo1azNQTlB1S2dQTHQ2QWYzZmJpYXlIZVBNYm05a1lBaFZTZ29WVmJKQXFHQjlDanFIVjNNamgxcVZ4QktDMDZQUEpoMVY2SQ?oc=5",
+     "source": "ANI News",
+     "feed": "Market news",
+     "published": "2026-12-18T10:33:00+00:00",
+     "snippet": "Sensex, Nifty end marginally higher; PSU bank, pharma stocks lead sectoral gains ANI News"
+    },
+    {
+     "title": "Sensex Today | Stock Market Highlights: Nifty reclaims 25,700; BSE surges 9%, PSU banks rally - CNBC TV18",
+     "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxObkVPUlB4UVd1MFlIeTN2MDdGeDZMOHFFS0Y0T0s0MW5aWm8zN0pvcVBDY05BYmRKNGp1NER0U1hyblhmUmIxMjZfaDZYU2RjZ3ZBdHpaUE1CN3FqNHBCSV9uMzZuMWhtSXVTUUUtVkVoVlQ5ejAtQUZtbElXT0txV2ZBTjhYdW5HUC1PVDJRZmhfMDhtX3l2VjlZOWxJZ1ZFU2E4dEg4Tm1raENrdGVfUUtYWnBCX0pqMURlUnB4Tl9xb3JrcEJzLVpCSW5ocE5QOU81RE1NdjBEY3hUa0RnNjRLbmRCVnhGNzRld0dKaXNvMkhqSGVKUmRTZXbSAYICQVVfeXFMUGt0aGdzZFZUTXZKV3dYekJMVWZtZGF5WEJaaDZVTmEwR3NPUzZMeUF2Ym53YjF4M0tJVktvNWZvMzRZSkdkMk8tNHFmWm83eFNpLXR2X0xFZjNTVGJrWVBBT2gwZUZyWGYzWVdTb3ZaMlNLVlRFQVlIYVRwNUxkLXBTbENkWVJ6Z3FLVnBmUTJ4MTl6Q0hMR1JfX2hVUUEwZkhISm9hNkdSdk5YZzdpMkdTT19lTGpMd01DbTJldDdjVXFGSzFmZmZsMkdXa21yLXd2TXNjdEM1YUk2ZUZ3cUxHbl94akVzbEZSTWdXYklZaElhb2hVdUJwbUN0LV92Ukxn?oc=5",
+     "source": "CNBC TV18",
+     "feed": "Market news",
+     "published": "2026-12-18T10:26:17+00:00",
+     "snippet": "Sensex Today | Stock Market Highlights: Nifty reclaims 25,700; BSE surges 9%, PSU banks rally CNBC TV18"
+    },
+    {
+     "title": "Market wrap, Dec 18: NIFTY50 snaps 3-day losing streak, SENSEX ends higher; BSE, Cipla lead pack of gainers - Upstox",
+     "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPMUw2WUNOSV9GaFUwLXZldzNJQzBFbnJlckhUYkhCODIzazU1SDJNcDVLUk1CdnNTYnJjQ1hpOXJ5MXctclFJOXh2a3BpendaYWVQdGhnengwbmR3U0NVRHNibUE5bGZYdVRpMDljVWx0TndLR01YWUJDMHRPU0drMW1rUVRNWTluaE5CUTg2elU3SHZHem5vTEZweWRfOUNPZ2hYSnNRNVM0V2x1VzRfd0VMSmR0UUxjMldrdkF4QV9QZVk5blJZZ2IzUDBURXZQeTVTblhHME9KbnByZFVGQjVXUmFXZV9KMmdxdktKb3NvTUVG?oc=5",
+     "source": "Upstox",
+     "feed": "Market news",
+     "published": "2026-12-18T10:20:04+00:00",
+     "snippet": "Market wrap, Dec 18: NIFTY50 snaps 3-day losing streak, SENSEX ends higher; BSE, Cipla lead pack of gainers Upstox"
+    }
+   ]
   },
   "fidelity": {
    "title": "Fidelity",
    "blurb": "Fidelity Investments \u2014 company news, funds, 401(k) and retirement.",
-   "items": []
+   "items": [
+    {
+     "title": "Fidelity's Ebeling on the Active ETF Boom - ETF.com",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBHUXZwRm80S2g2Y1hQUVc5cUFHUUpiQUxhWER0bExkNW9aV3VDeWd4amhlb1pncThBRVQ4Ty15RTRIY3RITDdmRGpwby1xMXFUREVzNWlpOHQ4Q1BnQ2N1OHN2WVNNSEdJeUtDU0RHZ2I2RVpjdnhBNGhYeVR2X0U?oc=5",
+     "source": "ETF.com",
+     "feed": "Fidelity news",
+     "published": "2026-12-18T19:30:29+00:00",
+     "snippet": "Fidelity's Ebeling on the Active ETF Boom ETF.com"
+    },
+    {
+     "title": "Fidelity Freedom 2055 Fund Q3 2026 Commentary (FDEEX) - Seeking Alpha",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQeER0RTdjTjRncXVYaG5SMVpSdzNKelVpTlhZVENvbmNsSFNRLVhKUEFXdl9nX2FWRDkxMVduSmx2SW1tdTBjWU9Bb1hEU0hjNGZqaXN1T3ZmNzNmdHl1WkxWRTJLSTlmQmZTN3dQNzFtVFNoNGc5LWNudmRnclNsUGt5b21LeHdBcm1yWFlyUQ?oc=5",
+     "source": "Seeking Alpha",
+     "feed": "Fidelity news",
+     "published": "2026-12-18T17:47:00+00:00",
+     "snippet": "Fidelity Freedom 2055 Fund Q3 2026 Commentary (FDEEX) Seeking Alpha"
+    },
+    {
+     "title": "Sell Bonds, Buy Bitcoin? Fidelity\u2019s Timmer Weighs In - TradingView",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPNzlLOHZraXpfbXNMYmJKa2lrNWg2VW05c082QXZhVFZpakRBblFoVHZVdkhpVjdXX0hJQUxjb3dHSEdJTlNBWnUtZE5TV2k0Zm43X0JyVERuYVBKVDlWY1Nrakg2MHMxUUV1cmNmSHZWbm02VzJUYzhfZ3N6WmNsTDlPd1JSOVdCYUtpLTQ3ZU0yMDY3NkN5S1FyVGxSd3ZDWTg0ZG85dEJQaFlQ?oc=5",
+     "source": "TradingView",
+     "feed": "Fidelity news",
+     "published": "2026-12-18T05:44:00+00:00",
+     "snippet": "Sell Bonds, Buy Bitcoin? Fidelity\u2019s Timmer Weighs In TradingView"
+    },
+    {
+     "title": "Fidelity's Timmer Says Bitcoin and Bonds Swapped Places in 3-Month Returns - TradingView",
+     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNQ1pyaWN6LXdJT2kySTZRZG1jWkZtdkhKR1NkZ2MxQnlYREhraFNCNlpBbGEyRDFhZFhsbk5KT3ppX0Y5dWNBNE9hNmtmMERidURvQWlvMW5pUU5DWUxUUk1kUzhLTE5oNlF3Q2RlYlpfMnM4VmNnWkZxR0Y1TVk5OU1BVC03SzhKdHhwSW0ydTZkUVNhZ2ZEV1NFYkFCc0lWcWw3Tm5BeGRWWF8yM2N4OWRuMFM4ZzBjZmxUWjJjbi1GWXlSeXY1SW5KNWtSdTJreWxB?oc=5",
+     "source": "TradingView",
+     "feed": "Fidelity news",
+     "published": "2026-12-18T05:07:00+00:00",
+     "snippet": "Fidelity's Timmer Says Bitcoin and Bonds Swapped Places in 3-Month Returns TradingView"
+    },
+    {
+     "title": "Fidelity's Timmer Says Bitcoin and Bonds Have Swapped Places in 3-Month Returns - Yahoo Finance",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVGxza2kyelRQTUl2aTI4cGZ1Y3Itek5XZUZWTVlxWFJzTFdUM0paaDM1azktRmpkUjAtMXVzcVpKZ0kyLXJDUHJMQW5acTVveFJ3dWFvRUJVS1NqRTFLamJ4a21mSDdEUnp0ZGdHSlFSaVFhTEc4VjZRX2FRa3VjSnhqdXBiLXFNYW5rQlZ4SFp6UlhNVk9rLUpGblBPZEhQSXc?oc=5",
+     "source": "Yahoo Finance",
+     "feed": "Fidelity news",
+     "published": "2026-12-18T05:00:00+00:00",
+     "snippet": "Fidelity's Timmer Says Bitcoin and Bonds Have Swapped Places in 3-Month Returns Yahoo Finance"
+    },
+    {
+     "title": "Fidelity finds one money issue is overwhelming more than half of Americans - TheStreet",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOc0VYaDl0RUZoRXQ2UnpocHRETmEzZ3VjYlRwcnVFTUh0eFh1cG5XN3UyNFBFaDloSHNPd2NpUVJnWDRkdExuRTlwUmdEYUxLeng4cTZXdlppWm9ZWGZjdC1pZWJGS1habkZaRjBMdV9WbVlWcW9vcU5BN2hjWnZOTHpmazlYMF9pTi12ZzdqT3UwVllCNHFSUE1SSmUxNF9SRVFVeVZ3ZGcyMDY1?oc=5",
+     "source": "TheStreet",
+     "feed": "Fidelity news",
+     "published": "2026-12-17T19:17:00+00:00",
+     "snippet": "Fidelity finds one money issue is overwhelming more than half of Americans TheStreet"
+    },
+    {
+     "title": "Fidelity Freedom 2025 Fund Q3 2026 Commentary (FFTWX) - Seeking Alpha",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPVnY5bHlqX2NkaTYzSHRrUnh3WkxBRnNtY3I5aHdBZ2ZHS1QwNE9QS1JGektfSkNHeHNPSjZyRkNaRlhZRXVCcXlrM2FPNWJoRTl1cFNYQTNEVW43VHpkQndjcG1xbmtITE1ncm5aVS1YeVdvUUYzejhkQ08zMS1teWx1Y24tZ2dLSXRKSnc1NA?oc=5",
+     "source": "Seeking Alpha",
+     "feed": "Fidelity news",
+     "published": "2026-12-17T02:15:00+00:00",
+     "snippet": "Fidelity Freedom 2025 Fund Q3 2026 Commentary (FFTWX) Seeking Alpha"
+    },
+    {
+     "title": "Fidelity referral change may end RIA growth 'heyday,' recruiter says - InvestmentNews",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNY29FQ1hoQTB4dXZnaW9RQnkyQUZWTjlUY3Q1MXBmbnJRTWVlQTJJbmRvV2tIcEgtN1NkM1lEeFRrSHQyUlVXdnNfeEpmR3NXYXAwZUlRdGFCckJteVdvUHRCTGZ3cEVJOVFiZWVZWHNRd1d3MW1rYlpmWjdTWDVGallITDd1UlRfckdHbndhU2NndEZMb3luc2JrSTRtRDdXcDBSTmZmZFIwWF9iaWVfSGF3?oc=5",
+     "source": "InvestmentNews",
+     "feed": "Fidelity news",
+     "published": "2026-12-17T01:40:36+00:00",
+     "snippet": "Fidelity referral change may end RIA growth 'heyday,' recruiter says InvestmentNews"
+    },
+    {
+     "title": "The Family Money Talk with Fidelity Investments - Eyewitness News (WEHT/WTVW)",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPeUZQSVl1ZUJ4UURZY0g1WnZHOVZUOExSWXdHaHFuOHliUzBSel9zYWR3d0IwSVhiY2dOVlRpaV9YWXVxLVZITXFoTXdndENLWDRuQTVCTUExMUZhLUpCcDhDWnBXZ1lzQVB2aXRUb0lUX3VCTDg2OEU5X0hfOHJoTkp6VlZzYkp5T1REWDBtd2c1Z9IBlwFBVV95cUxPZ0hqcS14dlA0UnNhNkFlVEFNWGtsV2NLNEtPRkJnU1NVSzJaeWhEb0NiUzlRVHR4XzdpMFBfX2o5V1FqT21qT2FYdkhXQ0dJYVp2OHpxV0tUYmJmQW04X2p6dGptMmpDR0pTM2R3c0pteFZ6cTlLaWRmc0N6UkdBLW9nRHV4QlNhZm9rWXRNQ2V1ZmZ4VUFB?oc=5",
+     "source": "Eyewitness News (WEHT/WTVW)",
+     "feed": "Fidelity news",
+     "published": "2026-12-15T21:45:20+00:00",
+     "snippet": "The Family Money Talk with Fidelity Investments Eyewitness News (WEHT/WTVW)"
+    },
+    {
+     "title": "Family Money talk with Fidelity Investments (12/15/2026) - Eyewitness News (WEHT/WTVW)",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNaS1XSVZxZFVsYzZXWDVhZ01oT3MtMzVnYk9HazlvZzU0T2d0cmY3Q0lGV3hEZzJHVnpxNnFzdXZ6WkZ2dVEtOXZwLXRNNDVDTmloQ05Qd2NkVFM2d2ZuZ2dmeUl1cjFxelo0VVp2b1hmQ3FfOERXandfdEkzX1dGUVhzNmNuam5keFA5SThsUnE4R0VUc010bDFOWU1WZml1SzdFbWNBeDAxQQ?oc=5",
+     "source": "Eyewitness News (WEHT/WTVW)",
+     "feed": "Fidelity news",
+     "published": "2026-12-15T21:38:38+00:00",
+     "snippet": "Family Money talk with Fidelity Investments (12/15/2026) Eyewitness News (WEHT/WTVW)"
+    },
+    {
+     "title": "Should investors be bullish in 2027? - Fidelity Investments",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNWU9CZjFkY2lvelZKVklFZnloUVNydGN5NHN5bnVKM3Y0N2R2cGtPNzFQaWdfODRoaHB1SEw1eDVCLWtQX2ZiZ0VWVkU0R281N0QyUXF1Qkl4eEQ3RHdnNEtLNmFJeUpMMzZOOUdnYmtyTDZQTWVsU0xHenlKNWVNSl9ZQ3AtTS05ckdkYXNOSHZoVGczS3Nvc1ZWekZjcDdyZmFXREp3?oc=5",
+     "source": "Fidelity Investments",
+     "feed": "Fidelity news",
+     "published": "2026-12-15T15:04:28+00:00",
+     "snippet": "Should investors be bullish in 2027? Fidelity Investments"
+    },
+    {
+     "title": "Bitcoin Lands At Bottom Of 3-Month Asset Rankings As Bonds Rally \u2014 Fidelity\u2019s Timmer Sees Liquidity Headwinds - TradingView",
+     "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNNUItX0dUc18xWnJnMkZBR1paSWY0S1FHUjlzcFo4c2xWSGkzMTg4Sl9mZlJlWWdWSEJ1bU9oSXdqZ0Z2QWl2MmZEajE4ZFpVcC11YVpxSTZFbzhrY2FfWWZJVTJpajlEWnhVbC1YeDRBLS1wMEhJR3pJeU12Tl9pWVpKN05NQ3NtTnY0NWN1aGpDOWlDdGo0b3B6MDIyM1lJRjFDNlZfTWNRNUY2NVAtbWNPaGgxWjJua0ctbUl0RE5HMU1HSWdZRmFvRGEwakdsclJaMGVTSkFaYlhJZjYzTlBmMGhyWFY0UXVVSGZDNXIxSUNoUi1xbldxYmc?oc=5",
+     "source": "TradingView",
+     "feed": "Fidelity news",
+     "published": "2026-12-15T09:29:37+00:00",
+     "snippet": "Bitcoin Lands At Bottom Of 3-Month Asset Rankings As Bonds Rally \u2014 Fidelity\u2019s Timmer Sees Liquidity Headwinds TradingView"
+    },
+    {
+     "title": "Principal Financial cyberattack aftermath drags into second week - Cybersecurity Dive",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQWDhuWmJlcHZEMnh3SzVBN3p3LXNxMXpiY2owMW1mSXNiNzljOHViMDNXczJYaExIWXNZWkIwZ2ljaFk2akREWDQzZ2o5dUZKZjBaSmFEdGlGOVd2UjZRaTBKSGQ3cVBuLWExRk5GRkdEdG12SnVsaDJiaVV5Y0trdEhoQ2lHN2FNeElScE5MVW8xSnpNbzZyeXZNQQ?oc=5",
+     "source": "Cybersecurity Dive",
+     "feed": "Funds & retirement",
+     "published": "2026-12-14T16:46:24+00:00",
+     "snippet": "Principal Financial cyberattack aftermath drags into second week Cybersecurity Dive"
+    },
+    {
+     "title": "Principal's outage has blocked 401(k) access and prompted a lawsuit - qz.com",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOeFptTVE1MnJqUlRPWFVoOEsyUUtoTTZ3N3NmOHN1ckxKaUJPLXVBc1hOR2dueHEyRHBTMmlMQTk3eVE3d3R2MzdHZG9CT2pHcDBJeU9iM0lMUlZVS3Q0T3daSHlKd3pBQ0xHU3MxNUh3TlFmS01OalZkeS1OT0o5WDljVjJxMGtEV2VvSTU2bzRPdWxYMjY1Ng?oc=5",
+     "source": "qz.com",
+     "feed": "Funds & retirement",
+     "published": "2026-12-14T15:50:12+00:00",
+     "snippet": "Principal's outage has blocked 401(k) access and prompted a lawsuit qz.com"
+    },
+    {
+     "title": "Fidelity Mid Cap Index Fund Q3 2026 Commentary (FSMDX) - Seeking Alpha",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQNzBEbTRrSDluNUc2Y3A2X3lJdmc0UkFYMmVhSjV0Ui0yblBEdkJGZ0ozT2x1MUxJRjR1SGpueEVKdjRsb2VHQm9fZWVpZUMyT2RROW1zY1dUUlJaTkRYay1nclVKTExHVnN6TTFuZ3RjUjFtRFVid2lDYnNyU1NQS0JpQ3JxMGREcERUcTJsd2s?oc=5",
+     "source": "Seeking Alpha",
+     "feed": "Fidelity news",
+     "published": "2026-12-14T00:25:00+00:00",
+     "snippet": "Fidelity Mid Cap Index Fund Q3 2026 Commentary (FSMDX) Seeking Alpha"
+    },
+    {
+     "title": "Billionaire Abigail Johnson\u2019s Fidelity Reported a $2.3 Trillion 13F Portfolio, and Nvidia Alone Is 9.2% of It - Yahoo Finance",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMExWZGZZbm45SFVRZEJXbWxNOEVuT013RmowRDZzSExsczBzOWthVFk1bGtjSFkxTW1hbk5JRzNUUjdwTTVqODhSTjlPR1VlUHd1SXpoUDlLcFRLOS1OdVl5bVZuNzVvVnQwZ0cyeTQ3STNXMW1IbGU3MVFDS25rSnZSMkh6bG05YUFTLThBdEVWUU96SUtwTGNaNm5wcW1aYndmRUVDUS1vR3c4N2VZ?oc=5",
+     "source": "Yahoo Finance",
+     "feed": "Fidelity news",
+     "published": "2026-12-12T21:33:11+00:00",
+     "snippet": "Billionaire Abigail Johnson\u2019s Fidelity Reported a $2.3 Trillion 13F Portfolio, and Nvidia Alone Is 9.2% of It Yahoo Finance"
+    },
+    {
+     "title": "How Many US Families Have $1 Million or More in Retirement Savings? - Investopedia",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPOTNKa2pPVm1lZ2hzS0FIOHFEZng5cDRtS0Y5eTQtR0lzdHJhZlZfNHJWbUxIZllBdkxTMmlUOHVNMk1uRjkzME1GUjJkU3lxWXVqRmYwN1l1SzM4V2NiWTk3NTJmQkVMQUlVaVBPVXJwZFNVbmFmdWRTbnBRRmozYmZtOTV0UzRuTTZpWFE0LUJ6dERTSDlOMG5kWlNGenZUMENSRmdB?oc=5",
+     "source": "Investopedia",
+     "feed": "Funds & retirement",
+     "published": "2026-12-12T10:05:00+00:00",
+     "snippet": "How Many US Families Have $1 Million or More in Retirement Savings? Investopedia"
+    },
+    {
+     "title": "American Express, McCormick, Casey's, Fidelity and US employers impose 401(k) blackouts - Beinsure",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQLVdJU0w4YUZXTHlTbzgydkpWb0pja0hXV0V1N1lhVW8zVkQzbk5lOEFHblRNTFlfWXNYY1VKUFR5dVEtQkE4WVR4QlpzWW5OaHd1eFpqaGNxZ25VLWhwRThyWTFsX3BLaUhDaGFXUzNpMU5fZ1hMRkhET2xsbkgwUg?oc=5",
+     "source": "Beinsure",
+     "feed": "Funds & retirement",
+     "published": "2026-12-11T16:35:04+00:00",
+     "snippet": "American Express, McCormick, Casey's, Fidelity and US employers impose 401(k) blackouts Beinsure"
+    },
+    {
+     "title": "Fidelity sends strong signal on sobering 401(k), IRA risk - TheStreet",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPUE1GSzYxc1ZUQVA2VHpvV1VweXlPRTZnay1LYXU4SEVhMU5yeTNLYmp1NU1fMXpsRldUT0Mzb1F0cmEzMVF1RkRISC1qV2pFLUphdTQ2bUY0MEQ3VHl1bE93Q29MZUEwcEdham1nTzNQcjAtN19GQkdodWVIZlp3bEUwNXFyZ0Vjbl9iejF3RF9QUjNmOWc?oc=5",
+     "source": "TheStreet",
+     "feed": "Funds & retirement",
+     "published": "2026-12-09T08:00:00+00:00",
+     "snippet": "Fidelity sends strong signal on sobering 401(k), IRA risk TheStreet"
+    },
+    {
+     "title": "Dr. Joseph L. Fink III Honored With 2026 NFF Faculty Salute Presented by Fidelity Investments - ukathletics.com",
+     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNanFHaGFJNTVTVHhLeHV3VmR5UzlMN3JHM0hpaUJGRDhVSVVVWDVQWlVreF9ZQ0J6bzhjZi15blk2N3NjbDR2Z0pUaXgwU2tnWUM5dVZkRHZOV1h1blRILXlsQzc5UHZPS3JoX3lpUGhfTFFudFpxYjg0V2tFZjhBMi1YLURUbUFsNlFNRHl0VmZsRVZ3R0xtUE9GTERkQ0FJSVUtdWdFMkZjYXRBM0VQbWNlN1JaWjBuYU5LZlg1TGtoR3Bmc1pqemhYcHo?oc=5",
+     "source": "ukathletics.com",
+     "feed": "Fidelity news",
+     "published": "2026-12-07T20:25:38+00:00",
+     "snippet": "Dr. Joseph L. Fink III Honored With 2026 NFF Faculty Salute Presented by Fidelity Investments ukathletics.com"
+    },
+    {
+     "title": "Fidelity survey finds investors more engaged despite market uncertainty - InvestmentNews",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNZkVPNEt2VGdCYVZKbUNscG0ydUN6bmFkbU9pRlJ2Zjh3ZXlhN295c3plOEFjc2hIellfd1pCYkE2RlRNU291TEZLYlVialc3a25YN2Q4WmsxZUM3X3kyVUJVQnZKdHltbURJLTF2bGFsZFRXRDFjRGZVNGlraVA0a2FjRFpuR0JyZEJzTUVaVlI0TFdaOXZ6Nm9ISldGb3NyVkFEYU8xV0xRR0NwdXJKMFIxZVJvS3FWMmc?oc=5",
+     "source": "InvestmentNews",
+     "feed": "Fidelity news",
+     "published": "2026-12-07T08:00:00+00:00",
+     "snippet": "Fidelity survey finds investors more engaged despite market uncertainty InvestmentNews"
+    },
+    {
+     "title": "Fidelity hits a nerve for every retiree afraid of going broke - TheStreet",
+     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNQnVjNkpZN3JIeGl1NmR6TW1fUFBfbFFNNUszb0Y5WEM0VHJzNVk0MGlvNnFVMGJ1ekZHS1djUVJsX2xXYUpqZlFlaW1IcUd5clhzNUgyN195U093eGdLOGhaVzNJQXJ6R1dQakVzMm9idDVreEFWTm55TzA2UUc3RXNR?oc=5",
+     "source": "TheStreet",
+     "feed": "Fidelity news",
+     "published": "2026-12-06T08:00:00+00:00",
+     "snippet": "Fidelity hits a nerve for every retiree afraid of going broke TheStreet"
+    },
+    {
+     "title": "Fidelity Investments in Massachusetts U.S. Congress - OpenSecrets",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNQVQzRnhvRGR2eDR6S0N1cXNsODRKVThUenZRQXV6MlA2cmVPVmU1c0RBNHk1amZxUmE5NHFJbk5KeGJJWGF0emthelQxUnRqQlFURUs2RE5BUkprUVB3NDRkdkVQRGpLb2JVNTBBV2xZU1dOQWMySTltY0Q0WlV2TVBKOE1iR0dkOGU5Zlk4dFA4Q2c1SG9TVVNvcDIxRUZKeDhYczFUVVFJUExiQ0VHUmg2UWY3YmVOZ3U4cQ?oc=5",
+     "source": "OpenSecrets",
+     "feed": "Fidelity news",
+     "published": "2026-12-05T17:30:45+00:00",
+     "snippet": "Fidelity Investments in Massachusetts U.S. Congress OpenSecrets"
+    },
+    {
+     "title": "Fidelity Research Shows: 3 Reasons Why 2027 Could Be a Good Year for the Stock Market - Yahoo Finance",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQlJhdmppNF9INUh0X0EwYmJUZ2hqMFZzRkpkVTJTSFJyaUJCVXN3VkdKUFFfWElJdy11NmZ0LUtzNVF2R3ZuczVNY1hOMTJQOGU4Z01HR2duem50NWFQMHZIVHpwQXI3WlMwQThPZ3V3YUtyREZ5WU82eG1TRlpXclRWYTB4aHdiWlA1VXJEXzlVWGlGOTFrQllldHhCc2c?oc=5",
+     "source": "Yahoo Finance",
+     "feed": "Fidelity news",
+     "published": "2026-12-05T08:00:00+00:00",
+     "snippet": "Fidelity Research Shows: 3 Reasons Why 2027 Could Be a Good Year for the Stock Market Yahoo Finance"
+    },
+    {
+     "title": "7 Best Fidelity ETFs to Buy Now | Investing - US News Money",
+     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9haHhtUnNYTGI2NGVGZjBnclVVbkFuVUs2TmZiWTA3Vnowd0FldmtYMXRJc05jWDFXQkRyU29lXzhZeWI4MGViNXMyQWZPdHVLeFcxUXBRMjlOUVNkTDI4enZkMGY0UHp0a1VvTThNZmxZQ21vdzlueA?oc=5",
+     "source": "US News Money",
+     "feed": "Fidelity news",
+     "published": "2026-12-04T08:00:00+00:00",
+     "snippet": "7 Best Fidelity ETFs to Buy Now | Investing US News Money"
+    }
+   ]
   },
   "us-news": {
    "title": "US Headlines",
    "blurb": "Top US national headlines.",
-   "items": []
+   "items": [
+    {
+     "title": "Secret Supreme Court Memo Shows Battle With Justice Dept. Over Dobbs Leak Inquiry - The New York Times",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNN2xtOWpKekNWbFhKcGVGXzNhZ0V2a3dPMzdMTVV4dVJ6TGdWcDRVVFB0VlFMejhMSjM0eGFHYU5QVC1jbS1falNiX0xCUmlaT3RNX0hncTdqNnkzT1ZBTXFteUdvcWF1OHZYRzhzUDk4emxEbm16WkNVSnhzUktGVVpmNGtDNGJmamZTMzVR?oc=5",
+     "source": "The New York Times",
+     "feed": "Headlines",
+     "published": "2026-12-19T10:00:59+00:00",
+     "snippet": "Secret Supreme Court Memo Shows Battle With Justice Dept. Over Dobbs Leak Inquiry The New York Times"
+    },
+    {
+     "title": "Trump threatens to pull US troops from South Korea over trade deficit - Al Jazeera",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPN2FnU2JNTEZGSFJWM2NTSGoxUlRsSHpMUGxsa2dPdFdwdENTV2VqZjNGclNHalFSWG44M3BnY05tRzJKMW1CU2ZkeElNLUlGTzYyQ0dZeUtJTHlKUFROa1Rzb09aYmF5ZUVsU3FwYlFRTFpqVl84LTh3QXJ6TFZ3aWthNkd6TXN2Q1BKYmdJdTY2ODlIdy14SERiQk9XeUIzNy10N1A2LUtsYk9YWFZNdtIBtgFBVV95cUxPM0RwOWxxTkVjYkJuTnYwYzZSQm9XU0JPakJjWGVRSEttUm1rQVVXQjlZaGZOTjl4T0tqSjBFNTJzQV9POUQwYm5TOXRzQ2gwZGFYa2oxVWJKUHhvQ3VhUWhpVFBaYjRNY2NZUXlXcV9WQklUZzdaLWlULTRtMFVZMmxtTWRPQXBwX3M0Smp4NS0yTlBkQ1gwMUJ6T0I0U2VCWUtRanJHR1JFcjBxS0ZVZEp0Qm9uQQ?oc=5",
+     "source": "Al Jazeera",
+     "feed": "Headlines",
+     "published": "2026-12-19T09:00:25+00:00",
+     "snippet": "Trump threatens to pull US troops from South Korea over trade deficit Al Jazeera Trump says he'll meet next year with Kim Jong Un while threatening to pull troops from South Korea AP News Trump tells South Korean president US troops will be pulled unless trade deficit reduced The Guardian Trump..."
+    },
+    {
+     "title": "At Mangione\u2019s Federal Sentencing, Two Families \u2018Destroyed\u2019 by a Killing - The New York Times",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOVzdzdGV0dXUxTWFQQmg4cUgzc3Z4SGJuNGhTT3pZZ0M3WUVLSnJza3l6anJBNTRPbklUQ3FXWXE4RFgtbmJWZ2EwU3BZRHlLTHBEekpXRndlMDBueVNhSEhBcnFjd0NkTXVFQlZ1T1VPYnNyOEZ5SWo0NmNfdmRSZUpEUUZERTdyTDRZUDM5Z21BcGk4T2ZZUkpNc2xJTWlrSU5jU0gyTlJDMXhvRlhjNmJGNHRwRXc?oc=5",
+     "source": "The New York Times",
+     "feed": "Headlines",
+     "published": "2026-12-19T08:00:07+00:00",
+     "snippet": "At Mangione\u2019s Federal Sentencing, Two Families \u2018Destroyed\u2019 by a Killing The New York Times Luigi Mangione was sentenced to just over 35 years. Here\u2019s what that may mean for his state murder case CNN Luigi Mangione gets more than 35 years in prison in the killing of UnitedHealthcare's Brian Thompson..."
+    },
+    {
+     "title": "Judge demands DOJ explain special Dec. 31 meeting on Trump\u2019s projects - The Washington Post",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPM01OWGExM1o1NHotSFhTc2NZRzFLQzlIdHQxLWMxenZUbjctNmozdlRKLVlJTDdDSi1tc25hVlVMVGRuQ2VyUDM4VVUydHFVZ2ZCc0xTNE1ROFVKLWhRbHhFRmdXSEJwMzRkc0FibTJld090RkNPbFVuTjAteHg5Q0tqUVBmbkRDUkhjM0V2UDhrcGltMjBuR1cwM0RoVHJ5cDNaOUltNVRwU3FUUkMzbW1HUm02NDg?oc=5",
+     "source": "The Washington Post",
+     "feed": "Headlines",
+     "published": "2026-12-19T06:15:36+00:00",
+     "snippet": "Judge demands DOJ explain special Dec. 31 meeting on Trump\u2019s projects The Washington Post Judge dubious of timing of Dec. 31 commission hearing on Trump\u2019s DC projects AP News Trump Uses Misleading Arguments to Push His D.C. Construction Projects The New York Times DC sues to block commission's..."
+    },
+    {
+     "title": "Florida officials to revisit decision not to file charges in death of camper - The Washington Post",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNY1hkVkJ6ZThzQW5PVmJZdGlmUVp6RlpyZjRHUzlua29FYVY5VTZ4eUVkSzRyMWR0dnlXblJkeDFJX0dqS1JBSVlIWHZfUEZLOU5ZX0tqSWhCbExocUFMUURmUE1HWE0xWWhaV0JhUzVsejJiRlVQRXNQTUZBSDJwQ2dQNDZHRWZ4Q1hLVkt4RE1YMm5DRWlhNXUzdFU3X09XWUwxNmlSODdaU0t1LW5JMF9FSWc?oc=5",
+     "source": "The Washington Post",
+     "feed": "Headlines",
+     "published": "2026-12-19T06:01:21+00:00",
+     "snippet": "Florida officials to revisit decision not to file charges in death of camper The Washington Post 3 arrested in deadly Florida campsite shooting days after officials said no charges would be filed CBS News 4 charged in fatal shooting of Florida politician\u2019s son, authorities say NewsNation 3 Arrested..."
+    },
+    {
+     "title": "Judge Orders Trump Administration to Restore Billions in Grants to Blue States - The New York Times",
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOS2M0UmtEcmgtaHYtRk1COUVBZHFUZXViUEI3dWFCZ05yeWVXY1E1Q2JKWlJyNHJuT3BVRWdMMUY4MDJQSFVEeFVtRTh3Z0pVbGpPalhjNzd3XzNYc0RnWWdURGFBSHQ4SWxSbVJrUllzTXZTaWhTZFR4N21VRzRETnZ3MA?oc=5",
+     "source": "The New York Times",
+     "feed": "Headlines",
+     "published": "2026-12-19T05:26:16+00:00",
+     "snippet": "Judge Orders Trump Administration to Restore Billions in Grants to Blue States The New York Times See more headlines & perspectives on Google News"
+    },
+    {
+     "title": "SFPD releases new details in off-duty federal officer\u2019s fatal shooting of Olivia Kim Quinn - San Francisco Chronicle",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE16cUljTHdibVZhSnRUTDR2SlhPb0djekpDWWtTNE92aGpBcjFENkx1VG9rX2plT2J3bXpOalZ0T1VDUlB2cTdESThPRnYxN1JlVGdHU2s0LU1PREp1RDlESGlNd05WQUU1aUZWU0FVdGZxblBq?oc=5",
+     "source": "San Francisco Chronicle",
+     "feed": "Headlines",
+     "published": "2026-12-19T04:33:05+00:00",
+     "snippet": "SFPD releases new details in off-duty federal officer\u2019s fatal shooting of Olivia Kim Quinn San Francisco Chronicle San Francisco Police Say Slain Driver May Have Had 5 Prior Road Disputes The New York Times How the Olivia Kim Quinn shooting unfolded, second by second San Francisco Chronicle Driver..."
+    },
+    {
+     "title": "State Dept. Moves to Deport Thousands of Somali Refugees, Calling Them a Threat - The New York Times",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQMEhUNnNSRVBBTkg5TTE0RmVMemw0T2dLYXBMVXgyN0VmUVBQNDhtU1RLUklvTGVMTWtSQlF0TE85NS1ibUtkNlVNWV9ldVh6V1FIX0JTRGhNbkhna19iV3JYejlhWTJiSVRoUFFhVHhBcDdKQzZieXE1TzAyUmRMdk8xcFI?oc=5",
+     "source": "The New York Times",
+     "feed": "Headlines",
+     "published": "2026-12-19T03:50:39+00:00",
+     "snippet": "State Dept. Moves to Deport Thousands of Somali Refugees, Calling Them a Threat The New York Times Statement from Assistant Secretary Dylan Johnson on the Trump Administration\u2019s Actions to Protect Public Safety and the National Interests of the United States U.S. Department of State (.gov) Somali..."
+    },
+    {
+     "title": "Ethics panel refers Rep. Cory Mills to DOJ over mysterious payments after inquiry - The Washington Post",
+     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQSUFaV1ZsWHJMOWxRbTNWVXptemVCOWFXdFEycjB0QTNtbjNuRlI3VUhYanJ5NnhxRkNhQmc5T3c1aDBsZHNMNEstZVcxSUxwQUVRRDg5WDBrMC0wT1RKcjZVUF83X011bDFITXhhTUotSWk1OVpvWlRxWk9veUhGYldVc2JnVWNsajVqS244dTE0SXgzMHI3SzRheUNwb2RjZ2RkdDFEZkd0T3FwNVFVQzNldW01Mk45cUJoQUVNLTZicVF0XzR3Qg?oc=5",
+     "source": "The Washington Post",
+     "feed": "Headlines",
+     "published": "2026-12-19T02:56:23+00:00",
+     "snippet": "Ethics panel refers Rep. Cory Mills to DOJ over mysterious payments after inquiry The Washington Post House ethics panel refers Rep. Cory Mills for criminal investigation NPR House ethics panel refers GOP Rep. Cory Mills to Justice Department for criminal investigation CNN Cory Mills referred to..."
+    },
+    {
+     "title": "3 Kentucky inmates on work detail rescue family from burning home - CBS News",
+     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE55cUE4SlNRUkpMYjY1LUczbWpPVzlPS0xPZzBzeHQzenZyeXpVZlBfbG9hMDVBeXJfRV9yOFV5ZkJkbV9NYTVvQXkzVUUxaU91RlJlcXllUUFFWUN4WjNQZEdJZDRkZk1QdWZUZTBDQkttRUVmZW5fQ1BtTVQxUQ?oc=5",
+     "source": "CBS News",
+     "feed": "Headlines",
+     "published": "2026-12-19T02:14:32+00:00",
+     "snippet": "3 Kentucky inmates on work detail rescue family from burning home CBS News Recycling crew comes to family's aid after spotting house fire Franklin Favorite Three inmates help rescue children, woman from burning Kentucky home WLWT Kentucky inmates rescue children, woman from burning home while on..."
+    },
+    {
+     "title": "Richard Glossip says he was called the 'cat man' of death row after avoiding execution 9 times - AP News",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOSll0X3ZxdHdhR0p4THpPUHFabEV4YmxROERYLWp1U2h0c21OSjEzY1V6REdOZ3JkWEZ1Z1JxMUtYbDg3UzFtNFdaODlnc1ZOTFJCa09URTdrak55ZlktTlZORm1FeUxSb29sZWtGVjBVOXVHcFlPUW4tUUNXZHBkY2NDenJ2TE9GWDNQOU5iZzhsdk1nWHoyRE51SkNQUmtXc2xZMU1Bdw?oc=5",
+     "source": "AP News",
+     "feed": "Headlines",
+     "published": "2026-12-19T01:44:00+00:00",
+     "snippet": "Richard Glossip says he was called the 'cat man' of death row after avoiding execution 9 times AP News Richard Glossip had faced nine execution dates on death row before finally walking free from court BBC Former death row prisoner, now free on bond, says US must get rid of death penalty The..."
+    },
+    {
+     "title": "Judge slams prosecutor over handling of James Comey case that fizzled - Politico",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOMlpLSFBGMjhVb3c0aFl5b2J5S3pmcTZWamRsSHhEcWFOLTkzNFhLXzVsN29fc0ZUNEhXbEZJQnBuWHhtZ3hEclVveWFGRXp2UnlESmU2bWI4MUVJVVZtYmtyOVo2S010MXB2bnBZc042NE5RVzBJNmVWOGl6SGF4VWlXN2tVWGU2U1A5V2s3d0dzbXc?oc=5",
+     "source": "Politico",
+     "feed": "Headlines",
+     "published": "2026-12-19T01:38:00+00:00",
+     "snippet": "Judge slams prosecutor over handling of James Comey case that fizzled Politico Judge Scolds Justice Dept. for Delaying Admission of Failure to Indict Comey The New York Times Judge bristles at DOJ explanation for Comey grand jury \u2018irregularities\u2019 The Hill Judge chides prosecutor for delay in..."
+    },
+    {
+     "title": "US soldier convicted of wire fraud over Polymarket bets on Maduro's ouster - Reuters",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNNFh3Mkl5Wk1ZeWhYcGZEcFdNYVoxeTctSTZ0U2NPMXlOa3h6UU04MUt5NHY1TXVCY01PQXYzWTRTRk94X2VhVVBwMkZwNDNHNTRFM0FsMzJqaW5IWWloTXJoUHN3M25GZkdQdTNGR3RkenQ5RGtXMG9ORTQ0dmpiZlpzNHAxamlFR3pSblk5R2FDVlQ5aVN1a1d0LWhPb3BIWHdrTV9oenp3V0E1QVhXbE5jdFNDZw?oc=5",
+     "source": "Reuters",
+     "feed": "Headlines",
+     "published": "2026-12-19T01:20:26+00:00",
+     "snippet": "US soldier convicted of wire fraud over Polymarket bets on Maduro's ouster Reuters US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster BBC US soldier who made Polymarket bets on Maduro\u2019s capture is convicted of wire fraud but acquitted of misusing classified info CNN U.S...."
+    },
+    {
+     "title": "Who is the Brooklyn judge who released a 15-year-old suspect in the Jacky Liang murder case? - Fox News",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQYmtHeFcwcndlM1lGVVh0dG1oMTNiX2VzcnBWNVNTbGEyVDJPZmtkSy1MQzRhOVNYclBGTEtUMVhVLTVtbldJLWI4NHdQcFc0SWN4YWhOemZTamJ2eE9vLXZTMVpwaTR3SUhxODhqMkVUejBSNl9zc1J5MjZ4N1V6VWFNMURha053YWZpdTkwM1pPZHJ5djNULUpEZWduSURTVUFoMdIBqgFBVV95cUxQeUJubm9XTmVjRXNySHU5ckgxLV8xV0hhRlhlZ1hmSENuci1TQjZPdzJ5V24wVTg0cG53dWI3TUxsR0RIRlFGbXZZdHptQ19QaTRyV003djdlYU93eGxVcGxvZEdiYTlaanN1bExBZFFnRGdxampQcHRzUTkxNEQycUp5UFpZOHBhMXJsNFpVLVNWUFB0dkhXS2FnU2toOEFUY2FQZWVUc0NxUQ?oc=5",
+     "source": "Fox News",
+     "feed": "Headlines",
+     "published": "2026-12-19T01:13:29+00:00",
+     "snippet": "Who is the Brooklyn judge who released a 15-year-old suspect in the Jacky Liang murder case? Fox News The Moments Leading Up to Jacky Liang\u2019s Fatal Encounter on the NYC Subway The New York Times Judge releases the 15-year-old girl arrested after the subway beating that killed Liang Jie Cai Spectrum..."
+    },
+    {
+     "title": "Arkansas Supreme Court chief justice challenges suspension amid bar exam scandal - AP News",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOSUoyeTBySkJEY2ZDeHR3bENwUUhfOFdKU1EtVkJ2YlBZcWZ5UmVyekFaQTdzTFQ0RzRISFVRQ2VnTXV3VWhsQTZTcnBpTExsWXZKXzVFWGZvWklrQzNvUGx6S0ZvUXBYMzBBaExteEN6UmlJcWVoaC1TUjJrQXF5NFFaSExFd2twQm9RTWgwZllwRGxnd3UtUk0wQzc5SnhnMHRQVjhkbw?oc=5",
+     "source": "AP News",
+     "feed": "Headlines",
+     "published": "2026-12-19T01:05:00+00:00",
+     "snippet": "Arkansas Supreme Court chief justice challenges suspension amid bar exam scandal AP News See more headlines & perspectives on Google News"
+    },
+    {
+     "title": "U.S. Sending Marines to Guantanamo Bay as Trump Hangs Military Threat Over Havana - WSJ",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQOXp2R2RqTEh4dld4MEhxUnVGX3p6Z0RDOEt4T3d6QVlmRlJJTnBacThfMFQ2RC1Vc3FiVWZRQlpQeEJoU3VsTjFXRHpURW0yc3hDQTZhRTAzVlppdzlnT3hidl9nei0xTnRaZmFqVURrMmRtRWQ0OTN3d0RUaGlKNFd5d24ycG9KVTJOVDdB?oc=5",
+     "source": "WSJ",
+     "feed": "Headlines",
+     "published": "2026-12-19T01:00:00+00:00",
+     "snippet": "U.S. Sending Marines to Guantanamo Bay as Trump Hangs Military Threat Over Havana WSJ Pentagon ramps up military planning for potential operation targeting Cuba: US officials ABC News - Breaking News, Latest News and Videos Mike Waltz says if U.S. decides to intervene in Cuba, its people \"will be..."
+    },
+    {
+     "title": "\u2018Skinny NDAA\u2019 gains traction, but key senators demand vote on full $1.15T defense bill - The Hill",
+     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBLNTQxYjh1VkdsSFJOYUtNUGRFZVRZSXRHTkxqUWpqYi1YT2RNbi1fMDcyV3FEa2VtSE1xcjVXbGxwXzFNMFBXS09jR3ctR1RtdlpreDZMNW1oOC10a1FIY3N0MTFhQ3dkOW9UVWRFTmV6WXo1UEFFaXJGdEzSAYIBQVVfeXFMTjVZY0NKQ2lSZE5JWWxPUlBBNVFSX2RWVDNpVVZPS0FnZzdSblNObkZDNTZYc0Iwc2ptU0pLQm9wLVNwcVZLYnZGaVBfanVQMm9LRzFES1N5Q3pCbzhObXlwR3hONDJyRGZKYXUzc052V3UyTnByTGZBVEdEa3BQSkRydw?oc=5",
+     "source": "The Hill",
+     "feed": "Headlines",
+     "published": "2026-12-19T00:46:00+00:00",
+     "snippet": "\u2018Skinny NDAA\u2019 gains traction, but key senators demand vote on full $1.15T defense bill The Hill Iran stand-off threatens to derail US defence bill for first time in 65 years Financial Times Congress could break a 65-year streak of passing the annual Pentagon bill MS NOW House Rejects Defense Bill..."
+    },
+    {
+     "title": "\u2018Bibles, babies, borders and bullets\u2019: Pete Hegseth sums up worldview in bizarre Turning Point speech - The Guardian",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVFZ1dGdadEsxeUt5T2p2WlJTcUl0WnNOT1F6X3l2VTZxSDBXN1JaZlpVTUhBZmtVekdUTjRuNW5GWElQbDZmX2Jjb2VEM3hWM3ZoZDhSMzJiNjh0Unl0MGpXM3doMHlHd3VzVW5wSElwdVBySE5qZDZPaXpNS3FuS1NYeGdyN1No?oc=5",
+     "source": "The Guardian",
+     "feed": "Headlines",
+     "published": "2026-12-19T00:44:00+00:00",
+     "snippet": "\u2018Bibles, babies, borders and bullets\u2019: Pete Hegseth sums up worldview in bizarre Turning Point speech The Guardian \u2018Bibles, babies, borders and bullets': Hegseth\u2019s campaign-style speech at AmericaFest AP News Pete Hegseth, Erika Kirk encourage AmericaFest crowd to have babies azcentral.com and The..."
+    },
+    {
+     "title": "Rochester, Monroe County sue over Trump's renaming of Lake Ontario - 13WHAM-TV",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObEM2TzFDUWxVdVhyOWhVbnhLWU5oZThOZ0pET1M4S29BSS1pb3g2MjcycFlUd01kb2pDTzZubUdOcHY1ZmpmVkswQTlBc2hMSlpaZlVUUkZfTVNLOUlaQjdLOUdmX0xBcDdoNTlFcGNDREtnX2RCZFZDR19LZUphS3NMM1lWZ2NzSTlRblNhX1BzRmZfYzItQXB0RUQtWFdIZlZDQVdn?oc=5",
+     "source": "13WHAM-TV",
+     "feed": "Headlines",
+     "published": "2026-12-19T00:06:51+00:00",
+     "snippet": "Rochester, Monroe County sue over Trump's renaming of Lake Ontario 13WHAM-TV Rochester, N.Y., Sues Trump Over Renaming of Lake Ontario The New York Times Lawsuit seeks to undo Trump name change of Lake Ontario to 'Lake America' CNBC Monroe County, Rochester sue Trump administration over \u2018Lake..."
+    },
+    {
+     "title": "Bessent seethes and makes a Mar-a-Lago visit after Lutnick blames him in Nvidia scandal - CNN",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1uUmd0VllNa0hxT014cDVhVFJ4SFdkQ3BLMzNtdEZFeHR3WVFCM2lWSDhFZkVRMkNwaGlUVXRmcGZFU2d0Ty00R01ZVVpTR3dQMHRlM1N2NkpJR3dTdkhIRU5MTWNVMEZFMC1vdjNST21wQ3pIMWNoZV9qeEFES3c?oc=5",
+     "source": "CNN",
+     "feed": "Headlines",
+     "published": "2026-12-18T23:33:58+00:00",
+     "snippet": "Bessent seethes and makes a Mar-a-Lago visit after Lutnick blames him in Nvidia scandal CNN Trump Brings Bessent, Lutnick In for \u2018Unity\u2019 Meeting Amid Feud Yahoo Finance Donald Trump holds meeting with feuding cabinet members Howard Lutnick and Scott Bessent Financial Times Trump says Bessent,..."
+    },
+    {
+     "title": "What we know about a storm system brewing ahead of Christmas - The Washington Post",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTXRZMlFyc19KaHdmM296VEpKRTFZaFgzUFVtb3dTX1J1LWUxeVc1QmJ1em5yMDNVdTJIZEFBV1hIV0FBQ1lSM3JnYkwwMnJWdnE4d0ZpdFZrbXV6dDdiVUUzdHZHVXl2TTRLSy1Ya2h3VGd3ZC1lWklxbGxNY1p3cUYxNDJBNU43R0FnUndta2VoRUNUQndxVWNnR01nU0Z5OGFGS25xd2lXUQ?oc=5",
+     "source": "The Washington Post",
+     "feed": "Headlines",
+     "published": "2026-12-18T23:31:05+00:00",
+     "snippet": "What we know about a storm system brewing ahead of Christmas The Washington Post Powerful Christmas week storm threatens holiday travel for millions with snow, severe storms and flooding FOX Weather \u2018Increasing confidence\u2019 in winter storm impacting Minnesota before Christmas Bring Me The News The..."
+    },
+    {
+     "title": "Ferguson\u2019s budget proposes no new taxes, but cuts prompt anger - The Seattle Times",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNczQwLWU2WUVYTHpwaXAxUWR4V04wcWJrVEFTTVpBWjM1M0NCekQxaWNuUllhUzlVZTN1SFhYakxubXdNZmhOWTdxN0FiMU9jRlZEOEhfLUdUQ01ieml4Qmg1TnhrZDgwVWVDdWdqRTlhcGZwSnc1T1BQQ2ljd1U2LUtDYmRWSHJyQVpxdzJCM1o4SkZXZUZZaU9xa25WVFdScklsajZrSmdqcHlrTmowR2hyXzhvWGFI?oc=5",
+     "source": "The Seattle Times",
+     "feed": "Headlines",
+     "published": "2026-12-18T23:06:43+00:00",
+     "snippet": "Ferguson\u2019s budget proposes no new taxes, but cuts prompt anger The Seattle Times Gov. Ferguson pitches no new taxes budget, $1.7b in cuts KOMO Ferguson pitches $1.3B to build more housing Washington State Standard Governor Ferguson announces Capital Budget proposal with historic $1.1 billion..."
+    },
+    {
+     "title": "Ohio mom charged with killing 2 girls in fight with daughter is accused of firing at one who was running away - NBC News",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPNEFma1BIamlpSkNlNDh2SkJKM0NLVENyS3ZTdzMzaHJKWE9BdmJFZEMyRHR2b2ZjcnZZbWhzeUNYeEUtc0VqenRCV0pPclZNOFN3a3VCWUY1LW5sT19EZjdFbV9CdE1UNThnTlR0bTBOVTJLeTFOVXhxZVQzR2gtek5RQ0lvd1Z1V3lxc20wMktRbWR4LUx0QlB2NzRvRlhKX2JodW9RSnVsVGVQamwtY1M5d1N5ZE9UWUE?oc=5",
+     "source": "NBC News",
+     "feed": "Headlines",
+     "published": "2026-12-18T23:02:40+00:00",
+     "snippet": "Ohio mom charged with killing 2 girls in fight with daughter is accused of firing at one who was running away NBC News Ohio woman accused in fatal shootings of 2 girls fired at 1 victim who was fleeing, prosecutor says CNN Mom pleads not guilty to murder in fatal shooting of 2 girls outside Ohio..."
+    },
+    {
+     "title": "Chinese chef who was fatally beaten in NYC subway mourned as family man striving for American dream - AP News",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOcXNYbFBwRVpmaUtlcVRoaWNwNzhnaFdTMzdBdFpWRkc5eFNjR25ZTXVMdjNVNE1HY2hKNFZZRWRKZTBtZWVZcVVIbEZTbU9FM0psUVNMNkxYbnNEb0dBNEJlbjBWOU1IX1BsUUFMR2RaTndXNFRHTVVETFJSVzFndmJmQk9jRkZNUnlHWjlwMDZINHpWSFptaE8yVkpNZw?oc=5",
+     "source": "AP News",
+     "feed": "Headlines",
+     "published": "2026-12-18T22:56:00+00:00",
+     "snippet": "Chinese chef who was fatally beaten in NYC subway mourned as family man striving for American dream AP News 'We loved you back\u2019: Large crowd turns out for slain Chinese chef who family says loved NYC Gothamist \u2018It Just Exploded\u2019: Big Turnout in Liang Jiecai Protests Stuns Activists The New York..."
+    },
+    {
+     "title": "Winter Storm Warning for Cascades issued as storm takes aim at Oregon: What to know - KOIN.com",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPZG9kd2hFQVFmX0JrY0hkTXhha1VCenNHQUZXQ093aUZhaGtZNjFCU0xGQlJlZlI3THo2ak9pVTNpVFg2UEtKWWVzbUV3VTVIeGVveVB6XzdnMmlhT0RTVnJwNEVBb2hUcVN4LVRNOGo0eTZ1ZWlkcFZNcllKR2tEWXJHYW0tUW1TMU0xdmpxbXQzbkxRMTdyNlY5VW8xcGdwdER5NnNpeTlJRkxxU25TLXppMVdhdW5MVnFoMXVn0gHDAUFVX3lxTE1FMi1NRkZYdEpOQlpjYkNSSnBCWWYwb0dyRGU3SXhZQnhQSFBwcVA1Q19DMENMSmt6dGpqancweEI5ajg3SG55SEZRMlhtS3ZPLS1MYnhsU1FsN0JmYkNNd1NEcnNJNlJHMURheUVuRkdQYXB2Y0o2NXRta09hWl9ZSG5ONVIwY3lWVFZCUnBDNTFQMEx5QjNWV29hZTRtVW9xcU83bXhYS2xYRzJBT2hrU0NEZ0MtOUZNSHBiRF9LdDFwbw?oc=5",
+     "source": "KOIN.com",
+     "feed": "Headlines",
+     "published": "2026-12-18T22:46:08+00:00",
+     "snippet": "Winter Storm Warning for Cascades issued as storm takes aim at Oregon: What to know KOIN.com Seattle weather: A glimpse of snow this weekend is possible The Seattle Times Atmospheric river to drench western Oregon this weekend OregonLive.com Heavy rain, snow to hit Pacific Northwest this weekend..."
+    }
+   ]
   },
   "india-news": {
    "title": "India Headlines",
@@ -39,22 +1245,826 @@
   "kerala": {
    "title": "Kerala",
    "blurb": "Kerala, Kochi, Haripad, Kollam and Alappuzha headlines.",
-   "items": []
+   "items": [
+    {
+     "title": "PSC coaching by renowned mentor stops abruptly, Kerala man wins Rs 23,000 payout - The Indian Express",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTHZhS1ltc0lTZVh1N2txNVBEMmNKT0VacWROa1lDQnZtY2xjSjNkXzF1WmVlRWs0RS1OYmFfYXNwdVFsdGlfYTk0WWxSZDdTQmlDU1JYTU9PcHlST1BLbWh2a2VoZkM0RjZhV091VDN2cElDbDhWajBYYmhyRXJ5MGlDRWo1Vm96bzd5cGVhRXYzVC1xTkxYWW01ek85aUpSYjV2UkR5OGNvelBmZnhhU3h5X1LSAbsBQVVfeXFMTkFoZ1RPei1aNVBWT0M1TVJpbExMQ294bkJURzIySG5JYkkwMHBja19Oc2pBSjJnbXdsRFF0S2JmQnB2YmhTQ3RSVGo4LXBnVzBPa1M5Sk1QakVqSFJlMVZmWl9jWmhhX2NDb1RoSTRFMC1YMFRGMmF0bGtfbDlrNERtYV9ab2lmdGtyN2ZFZEVWRFJnTzZYU3VLN0tCNnZHNFgtRTVaQkwwX1ptZ2JmN2I5T08ta1VXVTBDQQ?oc=5",
+     "source": "The Indian Express",
+     "feed": "Kerala",
+     "published": "2026-12-19T12:15:30+00:00",
+     "snippet": "PSC coaching by renowned mentor stops abruptly, Kerala man wins Rs 23,000 payout The Indian Express"
+    },
+    {
+     "title": "Panel constituted for formulating Keralam\u2019s new water policy - The Hindu",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQUmk0U09PblYxNmdiYW5WMzlPbkluakYtREFONEVXbi1qNUZCQ1RsWjdKbkFVU2dJVFppT0JnV2tibVJRdXA1T2p6VDlsY0dtZG1lRnZ2U3IwVHAxWmRGUGlEY2kyT0hTeHpESC1Fc2l1dnNCOTFfb0F1TFg0OV9vc3hwY2NuN3RtempRRXVkY3F5ZURpMDduS1lRZVBONndPR1RjZ01QYURiRFo2OHQ0SUFMSHhfUnpGOWRwNWFJZHpNOXfSAcoBQVVfeXFMTXFhTEw4RjZIVmhXQlROT0ktbUg1bVgxb3hBWkZ1NmY5eGFyM21jR0NlemtLem1QUVhPd3VOa1NQN182dWVRQUJ2TFFPYXQ3RHBJN2tNNGNGNDNycWZsN0hmNS1YdHNwNnNKQWdTTDF3M09ZeksxMzlSN1dLNHlkUzRtOEo0MXhGWUp0RmV5MUFrWTMzNWhQaGlUb3pQVmRNVFgxTU9DUmhBbDE2MFluT3llc2xMVU9MVTRNVk95UFFHd0RFcHVtaXVIQQ?oc=5",
+     "source": "The Hindu",
+     "feed": "Kerala",
+     "published": "2026-12-19T12:05:29+00:00",
+     "snippet": "Panel constituted for formulating Keralam\u2019s new water policy The Hindu"
+    },
+    {
+     "title": "Shattered floor tiles pose danger to visitors at Kottayam General Hospital - Onmanorama",
+     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQMzMwN1MxOUx0SUJpRzl4Vk01MmFGVENFYk5aZmU1QjhpSkFBTFJWYlh4V21HYVlYYzNPNU1GbEZIY0prUzlGd3VUNkN2R1pHRDllcVJmRmdOMmZJbkJ0azRYLWtoSmkzQVN2TzJaNFdnVzNuUlVoeHpYN3VHRkNnaVRiM0JMS0Z4ZV8zZTl3c1Nid21neG8wZ0dKbTZYX09SVW5lSDJQRFN5ZXFTbWFsMHZCRVc5cUYxUFRYc1o5dktDMzR1YlI4?oc=5",
+     "source": "Onmanorama",
+     "feed": "Kerala",
+     "published": "2026-12-19T12:03:29+00:00",
+     "snippet": "Shattered floor tiles pose danger to visitors at Kottayam General Hospital Onmanorama"
+    },
+    {
+     "title": "Alappuzha's Jayalakshmi powers India to South Asian basketball championship victory - Onmanorama",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQSVhfV3ZZdXJZNzl0OUxFUzMyV2ZMd1FaZ1FaYnJtSUQ3NG5yQk93NGJJYnh1T0tWamhRTzc1T2xfX0x2Z25oSDRuTUN0X1ZleW91MEdvQXpfQWxZNlNkRnJLTjZVT3ctdm9zcGNqcWFtX2s2Tm9IUEM0VVl6UDF0RThYbk5yOTJCOVdoblJhVHNsN2tMM1pCLXhveUpXWGRhcDR1NHR2VkRrYU1iYWt4U1gyMGNXak5USEZFVEhldm0wdGc?oc=5",
+     "source": "Onmanorama",
+     "feed": "Kerala",
+     "published": "2026-12-19T11:53:20+00:00",
+     "snippet": "Alappuzha's Jayalakshmi powers India to South Asian basketball championship victory Onmanorama"
+    },
+    {
+     "title": "Kerala mulls AI to fight fake news, says Satheesan - Mathrubhumi English",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQR0JibnNWOHNReUc3ZERSR2dYX3BhZWR0X0xhRVJXcnBDdG5iWTFmT3VoeUxDRU42LTE0TFBXSjl4cWNmemhzenMxZGlhLUhDQkFraWtieGxwMUtha0dKM0lMT0xHMnlpRTFMQWJyNGp0dG1QSWhFTUE5NVJCV2NyQ20xcmxHXzhOSXIwczUtd21UWm5rblA2cFNjNXZXNU1MOWFvcklXVHbSAa4BQVVfeXFMTkFKM1dwSDBPZzBZWlp2ZmRqbTY5SzJ4Q2k5eUxDVTZnUGNsQTF6VFVBWk9YMERpTlpNcTRXc253UkNLZGpEWk1VQ3NQVktydnc3YjhiM095bXU5RXBkdzNzNThvUUZMVzRfTnBkMmhuLXkwaUJQZ1BLWGpCLV9sTDRNbFFmR3dKQ3dObkVDUGd5YXZWZXhWYjdndElScVpIS1FyRlhWN3JTVmpmc0R3?oc=5",
+     "source": "Mathrubhumi English",
+     "feed": "Kerala",
+     "published": "2026-12-19T11:51:13+00:00",
+     "snippet": "Kerala mulls AI to fight fake news, says Satheesan Mathrubhumi English"
+    },
+    {
+     "title": "Kerala Lottery results Karunya KR-780 weekly lottery Saturday (December 19, 2026) winner list and how to claim prizes - The Week",
+     "link": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxPMmJxTUxNYUNzWEZtRkg3M1hmSzBaZlNxZm5VSTdFRGF1SHhDTDk0d1Z1SndqdFV1YXJuTGdPVXoxWkVNdkNVajF6T0VSN0JtdV8xdFA2bnZ2Q3pJa01QOHM5azFHX3pCM1FVRnVpa1lwNGZjWmZJUzh6aWtzRldxRjVxaHQtMkcxaEJtVTgxN295VEpKRThPd19NQmsxLTBsa3V3X0lnLUgtbHhFMkxQSzZuUnRWTEdmSXNWeHpRMjdpYU9mNWlvR3FHV3ZoX0tBS0VZa1IzeXJ4OUhkcVIzSHVuSUxZSmt6dWFpUzZpZHowclBPbjA5SkFGVWY4RXRBV2FZRHNVcUxxb2FoZFBycEpZRU43VWNQV0Z1SzlYcTdaSzhKMUliaF85YVRKejdtRjY0NEZrTm5xeWx1SjBiZjc1RDUxUE9n0gHOAkFVX3lxTE95UGxhMVl2QWZlaWRjTU1Lb19vMGwzOWJxUzVJcmNXcnFoNEMtMmUtSGxybWRReXVHVllJUlhSS3hlTVE2SUVkNEVVUmMwYkJKSGEzMzJqSEVGNmlSLVR4b3pieksyeXhPMmJUNXlPWjNvMUx6LUJpWGowcjBWYUQwVEltS1JJTWNjbHU2dzBWRHJQQlptTmZBZnZLNXRranN3TVhpWkFyakVWRDdnRll2bkVjcnRKZjVRanVHUThueDJBbno2SlR0dkFrd292M3lHVTl3WUJ0dWl1Zl9ieEdaVm1rTVI1SHNveTA0M0FBWGtHU2RRSWR1RmVaZzZBa0FXMlRHVEhfemRjeTNuQWQ0YkZmRDl4QTN4QVFUaXdqOXMxeXBxZVhQRW55S0ZTREVkYVhOSHE4S2VpSklVVVVDQ1dSU3RxWUZ4ZkwtU2c?oc=5",
+     "source": "The Week",
+     "feed": "Kerala",
+     "published": "2026-12-19T11:34:53+00:00",
+     "snippet": "Kerala Lottery results Karunya KR-780 weekly lottery Saturday (December 19, 2026) winner list and how to claim prizes The Week"
+    },
+    {
+     "title": "Kerala HC chauffeurs move plea against \u2019inhumane' working conditions - The Hindu",
+     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPeU9LMXN3MHA4Slh6UGoybG5LU05wclJPczVETDNaVWlMUzZVMkx6OTB5ektteTJiazd5enpEb2Y2YThzdmswLUF0ODJ5bFFMQlJPdkJmVWxrLUNYaXF6eUt1SlV2ZFkzcHBvRG1kaGNqbnRTOEMxcU5qMnZSek42ZVNsekRoQm5xZWxxVjExZ3ZtQTRQeTlCdzNCZk13MzlDTjI3S1RXbnkza1JZVkRvR3p4b08xNHdpYWZzdFhCYXhaeW9jN2NIN3ZPc0fSAdMBQVVfeXFMTklTZ1NrUDJ4V05OVUFzN0kxcXA4d2UyZjJENzNTbU9XenU4cUdvbjNTbXRhRVVielVZeWZrUHZaWXJQY2JOQ2VCRUx2c0ViRUFmQW4ycTVvQWs1VU94RW50dkZmX2tZTXp6QnVTcWJ4d1ZwZHJWVWhicFZBOURmdi13UnF1WHR6NDlmbnZCaDI2aEtORVFXcWE2dEJqZTlnWWRsVEVlRXp6bFFscEpQX2VhUTl6UXMtc29JSFI5ZXk0dzZoUTBLUzY1ZHlfZEtqLXlnMA?oc=5",
+     "source": "The Hindu",
+     "feed": "Kerala",
+     "published": "2026-12-19T11:23:00+00:00",
+     "snippet": "Kerala HC chauffeurs move plea against \u2019inhumane' working conditions The Hindu"
+    },
+    {
+     "title": "How did Sanju Samson help Kerala teenager Athul TM sprint to Khelo India gold? - Mathrubhumi English",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPaGhCNEUxcnNiRDBYbEl2bnBNWWxhLVB6NmtnTU04ZTBlR1c1LWtlVndCUEV2bV9SRmhic0xqaW5VMWNtR0RycXR1ajE0V2J1aFl0dy14REdZdmFSREM3TXRDTjRWNWkzZk8xSUNKcW11M3NUaEZWT1J2eGVEUVUyZWZPd2RyWHBLc1NjLS1zdHg2UVVaU2lqZGd2OEY1WHJncjFrZXBFeVRXOVXSAbABQVVfeXFMTW5ienM1cmgwdy1zTnNBNzdFWVFUNnFjQ1VrLXhYeDBZb2kxNkw4aGJSUFFsN1VYMDZ1MjVrNzJBMkRHM21HNElldl9rQ09vb0ZHWXVKWGxUbDRLRV9lQTZmUDdOcDNiRHZ1YzlBZXhFb3RZM2VmMmZTMGZGdVgwb2Y1N2U2eEtzZTZYOGUtaU9FTlV0THNDTG4xNkVNTk5nT3AzNG9HU2d6THpLRVlORWM?oc=5",
+     "source": "Mathrubhumi English",
+     "feed": "Kerala",
+     "published": "2026-12-19T11:17:06+00:00",
+     "snippet": "How did Sanju Samson help Kerala teenager Athul TM sprint to Khelo India gold? Mathrubhumi English"
+    },
+    {
+     "title": "ED showed lock-up, forced to sign statement against Riyas, Ex-minister\u2019s friend tells Kerala HC - Onmanorama",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPRnplRmxvdVBLS1FDb0R6MTJ5UFdGbWlFZjVZdTJ2WVFmU1dFRHR6Qk15dFJPZW5JVGJhaGNvQWVEN2ljMUNfOWtFTjNIb0tLb1JsTnYzcFVPMEFTU0w3VTg1M3MxUHIxeXJDRlRVODhEUnZCVWxIZEdUWlFvMFl6OEFYb1dMS3hLaHlxZnEtVkpTVFQ2Z0xSeWFab1hneFdwcWtVdnNTcUZCZw?oc=5",
+     "source": "Onmanorama",
+     "feed": "Kerala",
+     "published": "2026-12-19T11:05:56+00:00",
+     "snippet": "ED showed lock-up, forced to sign statement against Riyas, Ex-minister\u2019s friend tells Kerala HC Onmanorama"
+    },
+    {
+     "title": "Calicut Flower Show opens at Kozhikode Beach - Onmanorama",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQNUFmWmFILXBXdHMzWU9oR1NoRm1sOE1iUzN2ZVhxSEZ3WjBGTFoyREFQbnhhRFhsdHhjblZVUnVHV1NYRmY1Y19neEU0NHVJTUVVTlpXU19DUWp5alN3RzdfcGhLZGFqUER0dnh1Z1VQS211cjdkOW1yMGtfVkVKUjRiUERhX2d4dnJvUFNXQ2dyRDVqT211TmhFVWFPQ29K?oc=5",
+     "source": "Onmanorama",
+     "feed": "Kerala",
+     "published": "2026-12-19T10:41:08+00:00",
+     "snippet": "Calicut Flower Show opens at Kozhikode Beach Onmanorama"
+    },
+    {
+     "title": "Kerala Lottery Result Today Live Saturday 19-12-2026 For Karunya KR 780 Lucky Draw: Full Winners List Here - Goodreturns",
+     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPUGdmR2xWZHFGcm8td1VkYmRoY0g1SC1BY2ZXbXpGUk93bEF4QlBjQlh4dElfTm5vX0paUmU5Tk1feC05LU1UTEY3dlRqNjltWVo4TWRrMThYcnN4QkFOWHlWWXlPcGgxaGlxWHplcEMtSmxtWlFXMU96UlFtcUtKSVgzWnJXNHZUVHQ5Y2podVRKQXZ2LU4tS3BhTGNBeGRPOXVGMUZubUk3MzlBeVNWZjZhLUJvWjBqNENEX3l4WlZXUHdIblV4ckwzRHViRTAzZjNtNmszY2U3VEpvN1E?oc=5",
+     "source": "Goodreturns",
+     "feed": "Kerala",
+     "published": "2026-12-19T10:36:09+00:00",
+     "snippet": "Kerala Lottery Result Today Live Saturday 19-12-2026 For Karunya KR 780 Lucky Draw: Full Winners List Here Goodreturns"
+    },
+    {
+     "title": "Petroglyphs unearthed in Keralam\u2019s Attappady, offer clues to prehistoric life in the tribal hills - The Hindu",
+     "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOMFhmdG14cklnZjVnT3BzQUlzR040bllQY29ZV2V6LWRLcmJCNTVtcFh0WVlWd1JrUGxtYWlZSW42MTZrVnh1Z0JnWUs5T25BdXV2b0FtUFVwNVh5TXJIR1lyVXpwRDA1T0RMbXU5MU0zbWtrVEd3VXZTVlZZOUlXY3laR3N3YmlGTHhiMDdPc29hQTU1bUNtVFl0Nk12bEpHUjRyRUhMdWVINlBvSHdmeWV3Y09hWnptcEdtRUxSM0FqMFZkUXp4OXdTS2FKcnJqSW5Qd3l1RElVRGRrVGg5REh2Q3AyUExvUm5hMXRMWmctc0XSAfoBQVVfeXFMTWVfMWNvSktkRDdZLWNKMUdiQVRsRFZKeEZBNkRvbGZvM2ljNml6bGZYWmw1QUNuVnpBdWFVeHhTRGpJX2oxSzF6MWNHYW9nM2JvN2hBOU1ONlZINVUtcHFuVS04R25Kb2pwNl9tSFFuWVNCRVd3RGNRT09nNEc4X0FTUTVhMXdvVG1CbFFDazg1a2UxcHpwWjZjQjF3Z1pFRDVuQUo3b29NTUFLOGtZd3pmT3JHM0ZLNVExc3RMa3RMZi1Yd09Qem82aklUZWlhQTBxeElyR211cmFYam1fN28ydUNiZ3pJbGlWZWgwR0VaNlNvUVVyT2E1UQ?oc=5",
+     "source": "The Hindu",
+     "feed": "Kerala",
+     "published": "2026-12-19T10:26:31+00:00",
+     "snippet": "Petroglyphs unearthed in Keralam\u2019s Attappady, offer clues to prehistoric life in the tribal hills The Hindu"
+    },
+    {
+     "title": "Kerala Congress leader arrested over alleged sexual assault attempt on minor boy - The Pioneer",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPdVdzZ2E2WFktWFNUOVBpX1F0QnMtZ3VOOG1HVTltamVKaEJGUGhXZlU4YW12ZTE1NUpUWWh6aTNkWDRva1BMcTI5LVJnSHpBSEN3aXRYZ1hRS01HWGQ1MHRzMzNjckhqLTNpN0FYV0xWUEt0VGRYaG4zQmJZQWZ6MElNUElZSVM5ZWdqVjZyRlVvRlNBR0U1ejhfTVVVTlQxMVRCdEI1MUNEM1NFRHM2VdIBvgFBVV95cUxPRGJqU3pMZ0xaQmxnc2VNbGZpMkJURHltWVdSZjNZNm80N3lRR0Y1bzBPY29mN2szRktPZEo0TS10RlppeW9mLWg5eXhjRkRkN1NscEVoV1V2U0tOQzBhWFNQLUVEeHJPYm9tOE5SNnRxZVo4VFY3S3RIRmxsTXR1N3FnT2FjQU16NDBoV04yVUxCSzVlY05CbmJpSVlqbFYzVFZYWmhpd2xYR1RqbmdGTk1xeW5lX3RlYjBYaXR3?oc=5",
+     "source": "The Pioneer",
+     "feed": "Kerala",
+     "published": "2026-12-19T10:18:41+00:00",
+     "snippet": "Kerala Congress leader arrested over alleged sexual assault attempt on minor boy The Pioneer"
+    },
+    {
+     "title": "How Sanju Samson\u2019s support helped Kerala fisherman\u2019s son Athul TM become KIYG champion - Olympics",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQR1diNW54NUdyRU9xejNJbEZvZ1Z3Y3F2MVd1OFJraTN3NGdMOUdvcENTM3MyekJfVm5nVzRqN0M4M2o1OUQ2ZVprNnFlN1pUcmVVUnlNSy16cm9GX0UzQWhLc0VWYWswRDZoTVRjWkFuOVJORXkyeVJ3dTVLZVduWGlzQ1lUbWh5SmVyY2wzVHJmVnI4cHphYVZINllxd21GQlE0?oc=5",
+     "source": "Olympics",
+     "feed": "Kerala",
+     "published": "2026-12-19T10:09:00+00:00",
+     "snippet": "How Sanju Samson\u2019s support helped Kerala fisherman\u2019s son Athul TM become KIYG champion Olympics"
+    },
+    {
+     "title": "Coffee season begins in South India with bitter blend of falling prices, labour crunch - Onmanorama",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZHdpY0lxNnNmdjFYZVFybnlTdVdkTERZbWhtTWpUOHpnTzJDVFcyVE0xdVo1b3N6YUtzNHVySkd5M1FrYnoxblg2RlF0WjNUUm1SU1JaSnB2Q3VEY3c3QjNsbzljWElMQ2FOR2NyVU1vNTZfMW0yOEJpb044TUFocHEwYk1zVDJoLVNsVFZublpERUJJeE1GMjNLb1FuanBpZE1RWllJSWtsUnF1NFBMMThR?oc=5",
+     "source": "Onmanorama",
+     "feed": "Kerala",
+     "published": "2026-12-19T09:59:25+00:00",
+     "snippet": "Coffee season begins in South India with bitter blend of falling prices, labour crunch Onmanorama"
+    },
+    {
+     "title": "Amid controversies, Kerala State Electricity Board turns to influencers to boost PR, fight \u2018disinformation\u2019 - The Hindu",
+     "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQTmxTOFMzZFYycE4zZ3RVTnpKUXBIWUppVlVmS0xyQjZLZ1pEZGJ2YVJ5RzFOcTE5cnVXZm1PMWc3S0FSWmloX2VnYUdad0hWRzR4ZVBuM1Q5NTVsLXkxWHRJRXlCcmYzc0I3SnZDcjRkdzRtbnBRV1c4QmVPaXNnOEQ3cHY0a1Qycm9sOGxxczR2bFY1QVM3R1NvQmRlMExWQmtRMWNqeGIxZ3ZfajktS1FlbFBlajBmU3lzcUowbzBEckxra1FZQUJ4N2lOUk5zSG16TVZqcC1xSUpoYVl1bG91QnZuWXNIX2hZek1zbTU1amkxQjZFaURXX2JPUQ?oc=5",
+     "source": "The Hindu",
+     "feed": "Kerala",
+     "published": "2026-12-19T09:58:30+00:00",
+     "snippet": "Amid controversies, Kerala State Electricity Board turns to influencers to boost PR, fight \u2018disinformation\u2019 The Hindu"
+    },
+    {
+     "title": "Anali: Midhun Manuel Thomas\u2019 Malayalam web series gets Kerala High Court clearance after legal battle - The Times of India",
+     "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQb2xTQ2xVdjJlVXZhR2k2Z0hBT1NpeXpnc2p5SUM2LTViZE1FNDNRbG56UlR3ZzdocVV6OWRpOFlFTHlybnc2enFVeC1nZ0FLQy1wZ3g5QnpfcFJjOUxXU3kzZkdYbDNNajIzNFg2NFBybkVFZFAzZG9aaFZib3VVY2lMR19Sc1o0ajFnMVIweXFEOExvWVhhX0NSb093V0MwZ0JRR3V3VHdOYzk5MlhkeGNXSzg1WEhreld1NHJTVXpKVmlhNGNjckN6WHZRQ0hZNTBfQ1R3QnMwSXkxRXdlY2FBRGxSQ0gwb25kLVA2RnFLX1ZsZlhIblNlUUVjLW1hUFJveHRBSEk5Vzh2aUNGSVBWZnhBUQ?oc=5",
+     "source": "The Times of India",
+     "feed": "Kerala",
+     "published": "2026-12-19T09:50:00+00:00",
+     "snippet": "Anali: Midhun Manuel Thomas\u2019 Malayalam web series gets Kerala High Court clearance after legal battle The Times of India"
+    },
+    {
+     "title": "Kerala lottery Karunya KR-780 result today 19/12/2026: \u20b91 cr first prize for KM 426339 | Check complete list - Onmanorama",
+     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPdElLSnJvUUZMNW9PdUktYW5pZUJFUVRhX0xhZFJ3UW1DSTJLRnBBTmo0TE4ySm5rM0l0N0hfNmJVSjlVdjQzWGtiSGJQbXBkd0lEd1BFdW01dG85Q05uTGlTelpCNzFKYm0taGZHWERGWGh0djZpQ3k0VTVfdFI2UU5oTkJBMVBaWUR1N3BPYnpBMEtOdy1pMWFZRHNFYV9oaGtIRFJBNHZvVlFJQVZJVi1pb3A2MEJDZEtIWEFPM084R2IwczRJNnpn?oc=5",
+     "source": "Onmanorama",
+     "feed": "Kerala",
+     "published": "2026-12-19T09:40:27+00:00",
+     "snippet": "Kerala lottery Karunya KR-780 result today 19/12/2026: \u20b91 cr first prize for KM 426339 | Check complete list Onmanorama"
+    },
+    {
+     "title": "Kerala lottery result today (19.12.2026): Check Karunya KR-780 winning numbers - Mathrubhumi English",
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPd1gwVEN4Q2ZXSGx6YkdwZVdrU2NYTFhRV3Z3RDVybkpLNU12cl9mQ2lBS0ZRbHkwNHN0WWtFNlRFeVJINEktdHl6NGpNb1psWHdxakpSUks2Tkw2eHZoQkRUNGhWc2htZEMxeXFhbEpNNFpsOFR4QlkwNC1QQVpFTlpnNXI1VzJkUVh6NzRQNU9SUGl3cXpsdVhVMUNKay1QWk0zQkUwNlZfaTdGSWlrb0dJbmF4bm9EQXFNSHNNcVpHZHpC?oc=5",
+     "source": "Mathrubhumi English",
+     "feed": "Kerala",
+     "published": "2026-12-19T09:37:08+00:00",
+     "snippet": "Kerala lottery result today (19.12.2026): Check Karunya KR-780 winning numbers Mathrubhumi English"
+    },
+    {
+     "title": "Suspected in Kerala man\u2019s death, a fish toxin you can\u2019t smell, taste or destroy by cooking - The Indian Express",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPdXlkYjgwbl8tSEt2MjNhZ2xQbm8xM1JaZ0Y4aWxDOGhOQU1wbTJJTzVETHN3a3IwNWFfMGJZSWw4QnFuN2l2R3VLeG55ZGc3UHNTcGM1dnp5b1RZd2ttRnBjNXQtVVp0Y05ydWhqQXA4ZmpsREozTHdNZTBpbnlFNms4YmxwOFhMWVdfLXlxVXdaam9lT1MyeWcyRFJ4alJGTDhfZ21uelBxbldJcmxOTNIBtwFBVV95cUxOVFBvTkVlcjRiNmZNdVlnVFpFUVNFeERtNWZXOElBVE9DQlJQSk1fSmJ1c1pvVm5HdTR1RXZMZHNtMkFDbzdGbm5FclNUUHRFSzJlbEt0b3A3QldPSFdWOHp5M0lBZjNfMFM0TzA0Zm1QbGpObE03YnZyU1Q1a1ZlYVFacHR5TldWVkFYcnJKMmZrZFBVMWV0aHU5MFgzTlBkc2Eta0o1d1VFdlJhbC1pU0tTNmFSZnM?oc=5",
+     "source": "The Indian Express",
+     "feed": "Kerala",
+     "published": "2026-12-19T09:36:23+00:00",
+     "snippet": "Suspected in Kerala man\u2019s death, a fish toxin you can\u2019t smell, taste or destroy by cooking The Indian Express"
+    },
+    {
+     "title": "Kerala Literature Festival: Werner Herzog and Booker winner Richard Flanagan to headline 2027 event - Deccan Herald",
+     "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQdFNMVDEyRU1HcHNzaTVtQjFBMVBQUjgtRU9rOHRVa19EZno4RWRJdGpsdVl6czFXaHBDMm1PZjRvOW5tZ3BFa2xCZnFaWTY1TGZRUDlkZERXQUdKUzNXdmpmRXo0Y0pzdzN5cFBrWlA5dlk3dDJhYjkzNHhYdXVDWDAzWWQzTS0tTjdrRlBXaDdNU2hHTnhTbGNXcllkckhZcXFKeFNLYlVSV1o0LVNkcTZKMF9VNGg5b19SMHBsLTgwWHAzd1Bhdy1sYUFBX1pfUldqZEVQWUtPaWYySUxaQmlvOA?oc=5",
+     "source": "Deccan Herald",
+     "feed": "Kerala",
+     "published": "2026-12-19T09:36:05+00:00",
+     "snippet": "Kerala Literature Festival: Werner Herzog and Booker winner Richard Flanagan to headline 2027 event Deccan Herald"
+    },
+    {
+     "title": "Police seize modified luxury cars after reckless stunts near college in Kollam - Onmanorama",
+     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOeEd3MWRXVjBwVEk5d2lYMmJOc0tDMno0T0wtT2h2V1FZbTF0V0hWLVMyOTN4b2FlNzJNQS1FSW1PYjU4X1RfWC1UbDJIblhnbUt0d2RHcEVGVnlFYUhNYk15VkZlNENDeTRId091UTd2UmU0emNBTjZYT3dvNDBNRjh2S0t4dTBHblJNVDBTSkh1TjhpMFFRVXF0dGpBWFpjVGJWSlQyOEUxck0zaU1jRWRXYmFDaWppazQwaUNQM1Y?oc=5",
+     "source": "Onmanorama",
+     "feed": "Kerala",
+     "published": "2026-12-19T09:28:33+00:00",
+     "snippet": "Police seize modified luxury cars after reckless stunts near college in Kollam Onmanorama"
+    },
+    {
+     "title": "West Bengal lifts Santosh Trophy by defeating Kerala 1-0 - News On AIR",
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQT0puOFZOTWk0Q0FuZHdDMU5SVWZuNU5zTnhzVzB0eVdDSFlIQ0JBVDQzaEMtblV1bnk5V25MLWVFX1dWRnNiWnlrMkhUNS1uTFFpbnV1blcxLU81dWdSNTNKeWhGOFpzN0VBckVGVUFXb3NjbVRpbnNWWDNEQS0wSnR1SlY4ak5kSkE?oc=5",
+     "source": "News On AIR",
+     "feed": "Kerala",
+     "published": "2026-12-19T09:22:40+00:00",
+     "snippet": "West Bengal lifts Santosh Trophy by defeating Kerala 1-0 News On AIR"
+    },
+    {
+     "title": "Police rotation affects pace of climbing 'Pathinettampadi' at Sabarimala - Onmanorama",
+     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOcHItNUdkTEt6ZGVQQ2xoVzlvLThiMGlqX1dTd3JueHhLbjR4alJCQ1RGMWdHVWwzUHZvXzA3dWU2UGt0ODF0SlhHUl9WRGRzNHhKQU5CalRPT0pxTHZLa1VLanBBR095MmtYQXljOE5UZWhVdGJyUkk4OGxNaHhTM1BVdlRtOWRPdzR0QzdMeHA1NkxQUkZGcXRBS3p6SWp4c19ZcjZmMk4yb3NJcmRiUjRQN2ktTV9ObHlKa0V5OFBoNkhQcXk2Sg?oc=5",
+     "source": "Onmanorama",
+     "feed": "Kerala",
+     "published": "2026-12-19T09:04:00+00:00",
+     "snippet": "Police rotation affects pace of climbing 'Pathinettampadi' at Sabarimala Onmanorama"
+    },
+    {
+     "title": "Kerala Lottery Result Today 19/12/2026: Karunya KR-780 Winning Numbers Out, Check Rs 1 Crore Winner - Asianet Newsable",
+     "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNcjd2alRnYnRiOTZkOEFNMHNPZ3ZCakRyNWE3NkswazMxWVVDZ3BkSVNHbUhXcU0yUU9pb1VhcUhmWmlMWW9ZdmRYblRKZlVIYXowRDR1eEVoM2pNNlJELV9DYm1jd2FhX0xwOUZJRFRUVUJyWThfNDU3M1lTcjFZX3JSTnRjVnk3YXg3cHBoNUlFSmlGaFlsTjdOUi1SVGx1dk5wSk5PU2RTVEpJZk5ISnRXUzladkk4cDFUaXgyem5xcnJvdTM3bmtET1NYNHlDSkFTLVEwaEloRkJTWFJ1MEhoYXkwOC0ycWg3bTg3QWNpTVFs0gH6AUFVX3lxTFB5TGlvMXFuaHRYLWFzY0pQSTE1cGh0V3dvdXMtMzZ5Rk05eU9NWUVFWU1FUXpNekZXTVpSSW14cC1hQVdtalJRcFJMbmp3RzVwNXpGbGw5MEhFTnNNVlJoV0pmRHJETDVJUkxHSFBsZml0TjNwR3JGQ21hY1NBNDhkeEJLdnNsOTVVZmJ3bVAxel9RN3NhRkxHTjEtalR3X2NyRFpkWnp1Sm5HR0tSSkpFRlN6Q3BrcFFOeVlRMmF4ZUt4Zy0zYnlyNmpXX0ZabDVmMUNVNE5KRFlSUUdmbC1DS3BXSjdQRWt0OFI2S2pmRzV5Y3BieENsY0E?oc=5",
+     "source": "Asianet Newsable",
+     "feed": "Kerala",
+     "published": "2026-12-19T09:00:00+00:00",
+     "snippet": "Kerala Lottery Result Today 19/12/2026: Karunya KR-780 Winning Numbers Out, Check Rs 1 Crore Winner Asianet Newsable"
+    }
+   ]
   },
   "bangalore": {
    "title": "Bangalore",
    "blurb": "Bengaluru headlines \u2014 plus North Bengaluru real estate and development.",
-   "items": []
+   "items": [
+    {
+     "title": "\u2018Punctured tyres, smashed windshield\u2019: How a Bengaluru auto driver, once an IAS aspirant, beat hostility to train women - Livemint",
+     "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPaUQzVGtUZ1FSZDg2MTBzXzhtZGpfdkZZRGViX1gwZktWZTJqQVdKVHRaMDNQT2tsYmZEUkpIdWVoNDVWRERaRjRYWXVyYlR1Mkxfc2RVckljM3l2VEVCdkJuSEpxUDZmMy1UZ2VLNy13Q2VYTEFybTZSNk1EUHFsTkVldEFyZFJzYUY2Wm1yS3lqTllJRHdWejREZmtTUjNUREtVYWZZVnZra1FxWGtCa0loZWRmSUhpeWFVR0x2OU5FUjhWU3JTSWVPZEprTnFaYmFkVUdubnVHRW9VdUNWNW5obmdiODFoblFKNjVZN3VLNUw5dmFZeEIwWXRYcGfSAYQCQVVfeXFMTXQ2T01iVi1KbEh2clFneF9zMm9VQnRUNGRRRHVyejZZaW5ZRTVOdFlhcnN4bkFOb195T2ZCVnJwQlg1ZTczWXFyMU11bWl2bnVSVHpfX2J6ZVZleG90ZlFwVlI0UWhfTkZaMFZfaTZ3VS0teWVnaGl0dHBSdVp2RG5TdWxVdnJNM3N5MVAwTlVzNmFQRVlyX2tYaHV5dTdoc0phSjZnMUNDNWtZMDhJZ21pZmZSX3Z1SEFDRWhjVWZXaTRNUWFTVFc0cEM2QlVSR2wxLThBT1BzZ2RFcTNJMmh5RzhvWVJ6ZlFIay1qdFljb2pKblFlckRqUEpqMjFvV0F5YXU?oc=5",
+     "source": "Livemint",
+     "feed": "Bangalore",
+     "published": "2026-12-19T11:41:13+00:00",
+     "snippet": "\u2018Punctured tyres, smashed windshield\u2019: How a Bengaluru auto driver, once an IAS aspirant, beat hostility to train women Livemint"
+    },
+    {
+     "title": "7 International Trips From Bengaluru That Won't Burn A Hole In Your Pocket - News18",
+     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNZ3RpUWNNX3Y0eEkwUDU2alotR1FkemVvU1ZsMnR1UzVrTEUyOFZ3Sk1Nc1E0VjVNcXd6ZGMyMnpTblIxM1lHa1AyeFBmSjRKdlJmZjdkUXRudVhZclJhTHJwSjl0U3NUd0NueEtzU0dXcVBSUnFpMERsNlBnY0plUHNIN2J2bzByR2pGdl9jRFlzdEdPSVVRSl80dXU3THZ0SzFLSnk3cFlyTmZXYlB1N0FXSi02ZDh1WXdKQ1Vtdk93NGQ4R0ZUWWZfNnNMQ2xCQU50WVVQNXhrX2pJTUHSAeMBQVVfeXFMUFZiMjY4UnpsX0tWQUlCT1dSUzkwUVFfcGdjbDU1bkJKYnpLSmdYcFk5ekllUHRiZUR0NnZIcnR3OTdkeUpaQWpNSG0teDM1VG1yQTFaeVFXc08zNGQwbDBYYVZublc3WEJBTEpQbGRlNGJSdkE4Tk9JdGpzRlF2TXc0NUMwSTBzLUs4dlBkUm5MblU5b1Y2VDB1aWtSYm9tbnAtcF9oY0RiMUxTMHRzYVhZRVlhNlpqREFhS3d6OW5Gd1BfX0Nnc2VKUWlUS3FoNTNDTUROZ1pkVXQ2UlZ1UkJJRVE?oc=5",
+     "source": "News18",
+     "feed": "Bangalore",
+     "published": "2026-12-19T11:30:21+00:00",
+     "snippet": "7 International Trips From Bengaluru That Won't Burn A Hole In Your Pocket News18"
+    },
+    {
+     "title": "North Bengaluru Phone-In Receives 40 Grievances - NammaWard",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNX3dNb2VDWWhQZlRueFNGZFdRdlJ1eGZUemlHMW5NbDB6R2ZQcWN4UmJrUWowNWpmYnJjazhCMWt3ZzduRzE4R0hLZmhKT0xTM2pBcVpoZGdMbE1KbHNhNVJwbUh2X2w0UjlJOHRkSnRaM0dFSWc4LS1sX2xFMXJ3SHM1OF8?oc=5",
+     "source": "NammaWard",
+     "feed": "Bangalore",
+     "published": "2026-12-19T11:30:00+00:00",
+     "snippet": "North Bengaluru Phone-In Receives 40 Grievances NammaWard"
+    },
+    {
+     "title": "'She is 10 weeks pregnant': Bengaluru man questions wife's sudden layoff, internet reacts - Moneycontrol.com",
+     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNV0RVaXlsUWpJNU9qb2FHWmNwamdtOVVoTWpVaEVNTHpLSnEyNWM4MERlZUQxMW9CLUlVSDV1NUw3ZWpNQTVJMi1Fb0E2aWl2M2xDa2tKWmFCNkhzME1rd0ZrQ0haRWJtWFN0bXhvbmprQXVadlBNOEoxMUI3QzZqVEdIckcwRTROeUVGYUpVOFR2Rlg1SExtVERtNEl2MUNfU0Nxb0VoemI2bUNFanM3aXRnN25kMmJ4UWd0YmkzcFVUekJ3THZVUDE5d2NWZGhiNU56VUtZY9IB3AFBVV95cUxQZ0dvZUp1T2pjNkh6ZE01TG8xbktlU2QtZVhsUWJYOW9BN3MwNFoteWdaTlFoMlRwcm9USEFndFJpZ25EbE5oQW9wRU9aQkFzZXk5ZFgyUVRUbVRfSmxfaEFNNGFPQk5MdUFORkpjVHh5RFIxLVZrZUhxaXhqUGZSaHItQTFIcVBlV3dIeEdBWEZQWHpWNG1BS0M4WGwtUzVzWktJTElCWkw2Y1FtdTc2M2NyTFdORl9RNUh1Y2RWQk9SRHQySVl5VlhkTHo5cjZlUVlWMDJKMUVWQVBT?oc=5",
+     "source": "Moneycontrol.com",
+     "feed": "Bangalore",
+     "published": "2026-12-19T09:19:10+00:00",
+     "snippet": "'She is 10 weeks pregnant': Bengaluru man questions wife's sudden layoff, internet reacts Moneycontrol.com"
+    },
+    {
+     "title": "Bengaluru New Year 2027: BBMP Issues Strict Pub, Hotel and Party Guidelines | Bengaluru New Year 2027 | New Year Celebrations Bengaluru | Bengaluru New Year Guidelines | BBMP New Year Guidelines | Bengaluru Pubs New Year Rules | Advance Boo - Howl.link",
+     "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFA1RWhQWTI0Y3k3cklCcWxTVjJPZG5vR1JWTDg3Z0E3WXlHS3BIWURGVUdVcWF4ZHZCUDhJ?oc=5",
+     "source": "Howl.link",
+     "feed": "Bangalore",
+     "published": "2026-12-19T07:42:47+00:00",
+     "snippet": "Bengaluru New Year 2027: BBMP Issues Strict Pub, Hotel and Party Guidelines | Bengaluru New Year 2027 | New Year Celebrations Bengaluru | Bengaluru New Year Guidelines | BBMP New Year Guidelines | Bengaluru Pubs New Year Rules | Advance Boo Howl.link"
+    },
+    {
+     "title": "Bengaluru Church Turns Discarded Sarees into 25-Foot Christmas Tree - Catholic Connect",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOejQ3VHVuODB2UDJlSmpqaFViWTZiSDdnRGZfZy03Ykc3ekFyWkZEeThxNXdqT3U5Y2hDdS1WU2NnNS1JZmtzWWhmMXJGMmYyNFlzTGU5Qnl6UGxnVGE1cVF4eHVXdHp4UXE3aGhQZ1VJWXNGVXJKNmNfMTB2UmE2MEp0U2tHUUZsSXVNcEdYMEJvS3VDazMzY2s1cWVGeUE3?oc=5",
+     "source": "Catholic Connect",
+     "feed": "Bangalore",
+     "published": "2026-12-19T07:42:01+00:00",
+     "snippet": "Bengaluru Church Turns Discarded Sarees into 25-Foot Christmas Tree Catholic Connect"
+    },
+    {
+     "title": "Bengaluru Couple Reveals How They Spent Rs 1.63 Lakh In November, Shares Detailed Expense Breakdown | Watch - News18",
+     "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQVVM2TWJNd0J6ZW4ybnV4Q2dTVkN5S0xFZE1xUXFPaDdPN2gyb29tOC1tejNzR3IzSFJlSm5lUzZrbmFKZXI5Vk9wajBoUjEtTXR5TzJmQlhhZzlsN2pxYnlkRmZVT0hzZFV4aS1XcXg2MnFZZEpYRVBVXzZtS2FFbHZLYXZfNHE4ZnM0UXJxaGo1NzBzVUw0UE5mOTFxMm9lbWo0OXRkU3VzcjdEc1FobVJ1NVk2Q2VVOUszRHRyQWVkWE1wVl9FZDZ1TXRPRlRUR0owYUlNWklhVG9mcG0zdjZ5bjNMb0Vv0gHuAUFVX3lxTE1rcVVSY1NVdFVObXhiQm1zWE1aT1l4UDR0N1BhRW0zSHhvRExtekthc3lnd01fTnBUMjFGWHNtN3VmbG9xTTdmQlh2VXI3UlpGY3V0bUctU2JQRDdJcF9KR2NsNmlGVU1YT2hkZDNkZC04X1lnaklSTkJBaE5pamNxSmVsck9iWnU1VGNqbnY5V0pSS0dnMVFxUXZmS1VQLXFCQXBpOHlwT0U5SHk0VGRVZEx3ek5zWExLVUM1NnAyZk00LXIwU3MxYlBEV25fRW12STUyd0tBckxIS1UzUTJRYmJYRVlJUmJwbTFsY3c?oc=5",
+     "source": "News18",
+     "feed": "Bangalore",
+     "published": "2026-12-19T06:49:40+00:00",
+     "snippet": "Bengaluru Couple Reveals How They Spent Rs 1.63 Lakh In November, Shares Detailed Expense Breakdown | Watch News18"
+    },
+    {
+     "title": "Sunil Gavaskar takes dig at Gambhir with viral pocket gesture: Fuels fresh row days after coach's Christchu... - Bhaskar English",
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOUmZSMDl5MHE3TjVFTkxpM0tTTlkxdG5yZ0lJd3RMWHI3azVUc3I3RkwtVXM4SF9lU08yNl9oblBEaUVEQm1nOGc3TlZ0Snk1bWI2bzVWOGpoRWpFaUJhS3lYZ3RkQXZYZk9sY0ZsaGRJa2pTVXNna2Zrd09sbHBFWWdDUjFhVFFHQXBGOTlaTTRkMFUxck5Kdzk0MFl1dm9kQ1l0OHUxUE9QY3U1c1FQbXMyXzNxY25DOG5hOGQ0NGItQdIBxwFBVV95cUxQQ19CT1Q2d0xqTm1qR0FOR1FvN2dXYnFkQURDaU9pWFBEX1Z1TzNLRTRJb1BBUktIRkliMnJUcnNieFA2VXFCcUR4eFViYWd0Z3hHNFd5X1FId0o4dGN6bFROVDlmRV80WDZrYUVpeEtKNVR5Znp4ZXoxNTVVT2VUZk0zVERLbWY3Slp1a2taOGpKajJQX1RpeDBYdGV2cTdlXzZKb1dQOTY2c2tMWFFKN0ZLMGFLMERJS3ZOVzR3ZmRWZjRTamIw?oc=5",
+     "source": "Bhaskar English",
+     "feed": "Bangalore",
+     "published": "2026-12-19T06:44:50+00:00",
+     "snippet": "Sunil Gavaskar takes dig at Gambhir with viral pocket gesture: Fuels fresh row days after coach's Christchu... Bhaskar English"
+    },
+    {
+     "title": "'Kachra As A Service': Bengaluru Startup Launches App For Doorstep Garbage Pickup, Internet Questions Its N - News18",
+     "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPSnc1QmJCQzE4ZG9NUEd5MHVYcHhnZHdJNE0xSmJBSGE0TlZmMTFMT2lqYmtFVEY5c2ZXWk9haGRjOFFNcklFdk9hS1FZUmdZRm1YQVkwMV8xR2tKN3p1bTJMU1FPZmI5RWxWa1p1YV9Jb3dLLURPSUxfZzlJV3ZyYXc5QmJoM01BNHh1Z3RPUk4yLUlUTExrOEF0SXVZZ1MwLTFFQmZtY3RnajZzbkxDcnNFNXdvVFZfOWhNeGF6TE1HUW1ROXZoZGhwbGVySFRGeGRVRzJPbkdrTlJQV3hwTXFiVktNcEUzdUwwZWxFONIB7wFBVV95cUxPSnc1QmJCQzE4ZG9NUEd5MHVYcHhnZHdJNE0xSmJBSGE0TlZmMTFMT2lqYmtFVEY5c2ZXWk9haGRjOFFNcklFdk9hS1FZUmdZRm1YQVkwMV8xR2tKN3p1bTJMU1FPZmI5RWxWa1p1YV9Jb3dLLURPSUxfZzlJV3ZyYXc5QmJoM01BNHh1Z3RPUk4yLUlUTExrOEF0SXVZZ1MwLTFFQmZtY3RnajZzbkxDcnNFNXdvVFZfOWhNeGF6TE1HUW1ROXZoZGhwbGVySFRGeGRVRzJPbkdrTlJQV3hwTXFiVktNcEUzdUwwZWxFOA?oc=5",
+     "source": "News18",
+     "feed": "Bangalore",
+     "published": "2026-12-19T06:30:04+00:00",
+     "snippet": "'Kachra As A Service': Bengaluru Startup Launches App For Doorstep Garbage Pickup, Internet Questions Its N News18"
+    },
+    {
+     "title": "Lakshmi Venu\u2019s HUF claim faces hurdle in TVS family partition suit | Bengaluru - Hindustan Times",
+     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQYUlHNFdXNEQ5NU0yR2ZMZWY0OTNfTVBRbGhISlVWRzYyWTYzVmpuQlJMdkNMZU9aa3RyNTdyRTVtN1JNODYxSXpYbmlyYmpDV0NXbWI5bU5FOWc5Q2tjajBvWVpPN0dQS0dfOEdiUlAwanJtSENremRGeF9VU3ZjMzJxNHdkME9qNnBGR3d6ZjhVUks3b2hQNlhkS28xU3lxWDl0ZTBzVks0X3ZZdTQxY1lsbHdnVEc1OVNUMjVsZnZmVWFrRWlkamswT1dnMEdIVE14VmFOTdIB3AFBVV95cUxNazFzeFlBMXZreUNEdmF2Q2ZOYjFDV1BDTGFERnhpT3FXbFd0VVhGdDQtZ3R1NWVHQnBoSWRIUFJ4bXZaaFIwX21LSjlVc2NFTVlsTlo2REpReDF5UUZmXzZ2eVlLZmNlOTFSUVRXZFhVUEdhTW8zV3BkeWR6QXdsaTc0Y1BtRTRyTmpvZUVLdWNkdVpiOF9PTENQOGtER3d1UV9MaUR5ZHR1azFWTEd6N1dEN2FTVHpFU2VwMEg5anBlZGJmSXdzNWpKakJUSTVEUnBYRE90UEhBT0pN?oc=5",
+     "source": "Hindustan Times",
+     "feed": "Bangalore",
+     "published": "2026-12-19T06:10:36+00:00",
+     "snippet": "Lakshmi Venu\u2019s HUF claim faces hurdle in TVS family partition suit | Bengaluru Hindustan Times"
+    },
+    {
+     "title": "Bengaluru Inner Ring Metro Gets Fresh Push as BMRCL Considers DPR, \u20b950,000 Cr Cost a Challenge - Metro Rail News",
+     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9RMXVSa21QTlA5bmZ1ZkV6NGVJSkJZbUhwZFltMWRkTEhFZUg4MEF3SUNWS2hKSHJRQWRXY0VaYlVScEZTeGV2QzczeVh4SkZDTUpGNmVmWHVGU25VT2w0cmFjdVYzN3NCbmRxcnRwWThKVXhjOV9v?oc=5",
+     "source": "Metro Rail News",
+     "feed": "Bangalore",
+     "published": "2026-12-19T05:54:01+00:00",
+     "snippet": "Bengaluru Inner Ring Metro Gets Fresh Push as BMRCL Considers DPR, \u20b950,000 Cr Cost a Challenge Metro Rail News"
+    },
+    {
+     "title": "Woman With Mental Health Issues Slaps Cop, Creates Ruckus In Bengaluru - NDTV",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPaWR1QjFENTlBRXROc1UxMzVZOVQ5djNsbGlGRjFGUTRyenBxVkFTSFAzZ290ZGJyX291SGpabDNjdjJLSzY2V2JMNnhlX2RuWmhaQWY3bTZSRUpHUXF4ZFg4dnljek1EQ3ZJdjA5MzB3WG9WWTI3QlpBcTBfdjBpT3hLV1lGbzdNM3RJSWRGVkMyNHUyYjhUOVVSX0xONzdqdWhkMUlFdlZmdks1MmRTV21fYTRuXzcxaVRlczdR0gHGAUFVX3lxTE5JZzRwYjViT1Mxc2VmVWpDNXBiUTVMekRKTGd6Z25fZkR2TV9VeWpxRXNyM2FsQ0tqUGR2elFtMHpQWjdxTUFveEhLOFZBVU1rNmlLUzE1amJmZWd0eFJ4aVhDa3FkUHBzcjlkNU00VUUzOXVMZWZnZlNKanRvNjB1MzBVbDdLRERxWGJoc1NJS2Y0MzFySWI5TDh6OTh0bURxYVFiM0wtYWxNNXlaQUR5dnVZT0NtUDBCN1RPQV8xQnBHaXdqQQ?oc=5",
+     "source": "NDTV",
+     "feed": "Bangalore",
+     "published": "2026-12-19T05:35:43+00:00",
+     "snippet": "Woman With Mental Health Issues Slaps Cop, Creates Ruckus In Bengaluru NDTV"
+    },
+    {
+     "title": "Tusker that killed 4 in Karnataka\u2019s Kodagu captured in Nagarahole - The Indian Express",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNY2JYRDdWZ2dIejFrNU9XZmQ1OXFPbkhETXM0U01qWEUwZ0cwN1UxZHlLRVhfcnY3c2R1YUM0cTF4UUdFTWtHTzNIeW4zSDJXbzFIaExPV3p2SXZ5S2ZBc1gySXBaVWdfLUtQX2Vwbjd1WktCWGZXSndvTVhCOUphQ0M3N1didm9jMXJ0MmFoUk1aNXlaeHpZV0RWX1VUSjB2RkRuSldZSmJlN2RNMG5jRm9xNDhSNjM2ODVTVHZvWUh1ZmPSAcoBQVVfeXFMTU9LdXBuVUV3LS1GQkhQV04tOTh4Vmpialk4elV6dWFpZldDalozeUloeE1qQWt6TmVtbEh0SmRnLWctNy1YR1paVm1GT3JhZk01U2dTX3c3bnRCWWJkcExJLWp5anRNN3RKS2lfN3VuLXREUXhOMmtYMXBUQ2o0TUpuWUdJMmFKMG9Ja1dxWThRMHRpWnhSVzlSRU9OSl93QUhadmRRMWx2N1BhcFdDT0d3LXJCTVBTY2N6ZFhNcUdUTzQ0bnBqeDd3QQ?oc=5",
+     "source": "The Indian Express",
+     "feed": "Bangalore",
+     "published": "2026-12-19T04:22:33+00:00",
+     "snippet": "Tusker that killed 4 in Karnataka\u2019s Kodagu captured in Nagarahole The Indian Express"
+    },
+    {
+     "title": "Australian bank, United Way Bengaluru to rejuvenate four lakes - The Hindu",
+     "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxORTVxbkQ0YnpsNC1kZ1JNQVpFTDBwYmtOY3BPS0dPQzRVZmdJa3JncWF4YmI2WDUyX1Zrem01SmRjYk51eTE5eXZQbm9tX0ZCc3JiTnRPeVlDRVhtaWVaQ08xZTRWdTl5TFlFWFdjZ3RBVVl0eThJMkRlQ1FiU1h2THNyU1F0VmJDOTdqTlVWMU1MQnZ2TmswTVJjVEdwSDBubzNTcTlnSWxpN1JaeHpDS3pwelJ0Q3doZDgyUGl4SnhCeEhlWlU2TWFkOTZEOW5XUi1KZEdyS0VTcFJzU1BKMEJwSnNKcUEtS1HSAfABQVVfeXFMTVhTOVZjTEJhVUdGc1NoX2pKUlRtRzJPc1YyY1ctYl81RVFfUFY5emhXUmphX3NrR0xuYWJrdWduaUlDQWcxZmhfZGJSdldsS2t4SElvbjRFQXlKLUJ3S05Vc3U2dm82bUtTdm9YWTluUktweDVDTVdYMkk0d1BvN3I5Z3l1VVhCZkJ4TFN4T3RoRlFSVHJmdXZ6MkI3MVlQZlpTODhHX0F1WmpnbDJTZEw2SndQTWZCdTBWalEyb2VvVUYwUjlOcnJOZnp5TWhkMm9HbzdMLTcxOGxjN1llTUV1UDBIMzVaT2lUclRKTWxt?oc=5",
+     "source": "The Hindu",
+     "feed": "Bangalore",
+     "published": "2026-12-19T03:54:51+00:00",
+     "snippet": "Australian bank, United Way Bengaluru to rejuvenate four lakes The Hindu"
+    },
+    {
+     "title": "Bengaluru's IZee Business School Announces Three New Institutions at Graduation Ceremony Attended by Former .. - ET Education",
+     "link": "https://news.google.com/rss/articles/CBMivwJBVV95cUxQNTR3aGpsSjgyX3h2dWZYSGxjT29hekp3NE5IUVI0R000VXRsbDlraWRxZVgzeFVVRExlSDYwemRwVmdIdWdZS0pZb1BwTTJ0THV4UVlZeW5NUU0zVGZOZEhGYk0tbFVDdmdHUEhvVEMySDhuSVQ1SmxkN0ZIY1NldGVGWHNjVWtidnA0NUZXZ3hidUEwdTdVRDJQdElmZEtmems2MXZFUEFKaFhyYVI4amtyeThVekhSaWlWU1FTTzJSdVlTTHNOS3BMdFdQTUlGV1J0d2xmMXl3NS0tTVVTZHpLS1NLUHZkdE0xamRzM05VLV9KQXM1NmNSUS15X252VlBXOUVmOWNSV2loTmVNNVVFb3A1eTJPSjlCbjJaRDROTlNiWWhyVUFqZmJPTVVQN3RaNTlWMkY2bnR4VDJV0gHEAkFVX3lxTFBzNVRuYjBVaVoxN2VMZWhzRXBVN0pYczVLQVBxQ01iT2FJaFk4RjJ4dktCWkQ4QXpzR1FoUmJlbWZWX09uZmxRVzY2Xy1CYmVYZUpLNG5EVHVSUkZsRVZtb2FTQ3A0SDlVR0NtV2duZEJ6ME5qOHkzUFVsOXpXSlZGT2o2WUluUFZXNzZtZWNoZmZBUjFyOFV0aDJpWjluRmdiYk1tM2NFZmNFYlc3WUlKTlk1V0JkOXlPWGg2c0tmZkNDZkY5STZwbVlSbnc2dzB5QUlnamNtNVVDUEdoSklqN2lHcVlHZWFFRkh5d3ZxOXlCdjhMM1JMSUlRWHFhVVNVNG9IWWdrWEpYN2cyMWlsaExmSTJnTG1HaUl3Y3owd0hRR01WaWJnT25KR1I5aHNRREluaHkxWUpfOXRUZS1wOGhkVA?oc=5",
+     "source": "ET Education",
+     "feed": "Bangalore",
+     "published": "2026-12-19T03:22:30+00:00",
+     "snippet": "Bengaluru's IZee Business School Announces Three New Institutions at Graduation Ceremony Attended by Former .. ET Education"
+    },
+    {
+     "title": "Insurance and Road tax Rs 59,000, Rs 50,000 on travel: Bengaluru couple spends Rs 1.63 lakh in November - Moneycontrol.com",
+     "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPaUFWcmw3MmlhTXItLTl2a2ptQU1RQ2Q4UFVVbkRvX2FwNXd0MHNWckVlXzgwYjVtM1dNNmh4N1NWUThORmRlVXN3VjNaWW1VSTlkNnZ5WnRsLWhWMGxEdWRqc1F0NmtqRDZ3ZkJQdFMyVFdqRHhUSXNwUmd1aHJLVGdRTXFxOEZJbjlTWGlPLXFJZmVGY3dxNVRpMFlIdFNtTEt1azNGMWN2TENGVi1YMGU5V200ZmZTblZaMW1hM01QV2VnazdQNU1kdUhGcWR3Z3JSbmo5U1lxcXNiM05GM2tUY0JkRVhjWXBST9IB8gFBVV95cUxQWUpoWGFzbXlzdTBIcTZfNHV1dS1qejBnOG83TkVJemxTNHQ5SEhPdWhmXzRlZHlDNGVZOHNOcnRxS3l3YnZ5ZFg2WEZtV202cVlZRzF5NnBYbzNGNlB5VGtoRWpHYWhpQlZkTTV2VWVVdzN3NzdHb3dTcTBuTG1sWjBQWjhnZlY0ems1TkNRY2NKY05waXlQVGZmS2g2UHItdnBETFpOUWxrSFBXeGZhRWtqd2lqR2ttWk1GOGNFY2tacWxXNlRWU0VBWUExalRZalZYN3l6SC1BMFJ2MV9vbmVBY2xpN1JCd0FXd1VxOHBkdw?oc=5",
+     "source": "Moneycontrol.com",
+     "feed": "Bangalore",
+     "published": "2026-12-19T03:11:39+00:00",
+     "snippet": "Insurance and Road tax Rs 59,000, Rs 50,000 on travel: Bengaluru couple spends Rs 1.63 lakh in November Moneycontrol.com"
+    },
+    {
+     "title": "Husband\u2019s debts Harassed by moneylenders, woman ends life in Bengaluru - The New Indian Express",
+     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNazNwdW5mZk4tZTJDOXBqOV9hSFpHcHZsWlBaWDJuQ3BoakpKYXBLenh6eXpqUE50RXhqRC1UUW40VUx4WUs2RzRVMWxjRWdBb0ZHaFNmNTZ3dDYxSGZWN2piMkdzSEljbVdFYXREY1pESW4yNmRCVkVIVlItLWJFNlhJNmJyZ3R2WmpGOVc4V1pFeVc1MkF6SDZrMWlzWmtHZVdMOF9FUWZ3M0QyWWRyOU93MEpYTEhtUV92a2VybzdzQ1k4bFBDRnhn0gHXAUFVX3lxTFB1cW9YRnlOTy10ZHpiZnpZb0ZnMVktbXBRM3hWZnduTGxqenh3QVI3cnVsLTZ1QmpCd05SYkM1bWM5bGNSVmhsa19DcWxRNEh0WlZPeGNEOVlnT25WN3Fibkl3ZXRhdFNIckc2NzVlMlZjLXB2UnQ5WWtIU3RWVmR5R1VyVU5UekdfUVlRcEJ6SExVOWJlMXUyM3hmc2M3S2djS0tvbHN6a3BvU0s4ZzZ1QXBUbDRkMk9TZVJWWXBlV3BGVy1tdUFsaWc5V1B0WDUwY3NtRDNB?oc=5",
+     "source": "The New Indian Express",
+     "feed": "Bangalore",
+     "published": "2026-12-19T02:30:54+00:00",
+     "snippet": "Husband\u2019s debts Harassed by moneylenders, woman ends life in Bengaluru The New Indian Express"
+    },
+    {
+     "title": "Truecaller to acquire Bengaluru AI startup TaskGenie; Blume Ventures closes Fund V at Rs 2,400 Cr - YourStory.com",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPNW5sVVR6UHF6LUk2c1RtQnFpNFpKWC1IVklEbmhVZEY0QzJYTWdKZ2twcG5Uak01WGlxbXRKNXlxNmRPbFdqUVZxWW9talFTdUJlV25BWGNIVE5fUDdHTndmNzJxTlZNMDZPY1BCdkZwV3RneWI4MW53aW5ndWx5QmVkNnIxX2Z6Sm1yNU5BMVZLOUNKanRIR2t5bUdqTU5mWUcxWjgtNA?oc=5",
+     "source": "YourStory.com",
+     "feed": "Bangalore",
+     "published": "2026-12-19T02:21:09+00:00",
+     "snippet": "Truecaller to acquire Bengaluru AI startup TaskGenie; Blume Ventures closes Fund V at Rs 2,400 Cr YourStory.com"
+    },
+    {
+     "title": "Bloodstains expose Bengaluru techie's murder plot disguised as fire accident - The Times of India",
+     "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxON21aVjRIQ1pXWGZVVksyRGtQOGJDZHRsSkwzWE5LcGZlMXRWX2o5aVhqV2RMeDdCTXE4Tjk5Vi10bnhCalh3bWFLcUg4MTg3TzZEUVVYVUhqUDVzdW5TMVhEaHB2UUZkdTZIX01rLU1MSEpuWDZJWkRDTC02d1BYelpXMWJmbXR0a3AxYmE3VXF6VGZZVjZZd0ptNzFHOUl6dGI5UmNyMDhmLTM5dzhCY1QzUzMyM0pvMmo5SlVNM0o3ZGtwQy1GOWlDUmhoLWZSLVh2RlFvbzlIQ1Z2YThpOWY5Q1dhcEpCS2ZkYzJUUURhU25NX2taSTI1d1JlMXFQbjhaN1NTb2xUNDBYMFhFOTdLZkZCOXozdXfSAZ8CQVVfeXFMUEYtZnUtTUc0THNfdFhxVkppanctUWpyT2pLRUNJS1VDU2dGenFvTnFPcXNJZnBhdWZyc3p5YVFUSUxhUl94cWJCb0dYRkpZdW5hNjlaNzkyMzBSTWxFVHNjeE9feTVXZE9WcmZ2V3M0R1R0cTVLa01najhEVkpVaHR5Ynd2S1hjM29HaThjc3dEdWVkSnNDYWlkd3IzN1UzSHNZMUlfXzdjdk9Oa0psZ1JZQmlXU0c3dW8xX0lWbldyT0tvSWZkOHVHOWRfUGNFSXp0Vzk4M01jVDlXcTBEWVJmWThCSnZBbi1DcUlEWnUyQ1kzbVB4YkNpVE1aZlpreGF2RWpxaWVOSzc2VURVSmcydllGcDF3c0FoQmRjY28?oc=5",
+     "source": "The Times of India",
+     "feed": "Bangalore",
+     "published": "2026-12-19T02:20:00+00:00",
+     "snippet": "Bloodstains expose Bengaluru techie's murder plot disguised as fire accident The Times of India"
+    },
+    {
+     "title": "Bust Fake News With Bangalore Mirror: Holiday scams debunked: Fake bank alerts, toll messages can steal - Bangalore Mirror",
+     "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxNOS1VZ2g1SnBFUFZ2ZzI2OXoza09wNEs2cGVVbjFGNC0tOGdraGhjYlZMZ1pFNWJWcTlFSXU5STVkdm1lRE5SdlZkeWpvSHBHaUhpYWoyRnJtcGY4Nzl5MEpZdi1oUk1YQVduVzdpRl9kVVlPZ0xPblBURV9WUkpsRndEaDFnM3ZSU0Z1VmtfX0VuNDVKcUZWX1E4M1ZlZV9qNWI2cEVmaEFVV041T2ZFUFpNdUstUHFCUmd5bzMwcjV0Y0hBR1lXcko4bU1sTTJjU2hhaUJQWE1XeDhTUVBCeExxZWppMm9tOHRCb2hWM3p2ZXA4a2pSV0E3TkFPcmpETEJZbkl6cGNRRUJsdHZTTkF0a0lUbTBjQlVGVmZB0gGjAkFVX3lxTE54Z09hSFBoR2YwOUlKcmo0WnNkS2tFNlRSNGJmWHpyYXpZTjB0X0VDcktEUmtQMUFrZ0t4cmM1V2pGOEZKTlNPZ3IzQlJqa0NYWW1ON0dZYnpscmZuVkxTYk1zMnFYMkZlMXE4REcyMUhPR2dKaGkzV1VDMjVXYVk3WDRzc2gzMXkwZ3h6NDRrdDRqWmVHQldZUHRPdVhBcHNVVWY4b3JncTJnOTNaTExITjAwNG1obk1iaFJrOEU1V2Mxc2FNYWtDbkZWOU5UVUxUMElabjVISE9OT2FBYUMzX3lCSnItalpvR2VKUWp1MWwyZENNZmVrQWtfZk1SamtmMWdsYWVTejN0RzJkSlRzdmt5SVE4aEFHb2ZqRVI0X2VzWQ?oc=5",
+     "source": "Bangalore Mirror",
+     "feed": "Bangalore",
+     "published": "2026-12-19T00:36:00+00:00",
+     "snippet": "Bust Fake News With Bangalore Mirror: Holiday scams debunked: Fake bank alerts, toll messages can steal Bangalore Mirror"
+    },
+    {
+     "title": "Five police commissionerates mark major shift in Bengaluru\u2019s policing amid rising crime in 2026 - The Hindu",
+     "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQWHUxZWZuNE4yUTFwVVFtUzlaRzdoLVBtdjBlUGhZVVNZMU92d2NYWG1ZeFVBY29jVndyM0tmWDFEWHVKWVJUMmgwcUFIdFpEMkJVM3FPdm9YaVk1OUxHb1JtOWptdm1rTGxfdVBYMm0yeVoweE03b1FWSkdfQjdETjZRYXN4blEzUHFNZWNwSGNqTklaaWR1amZfb3pJLTJqVlYzTVBvcjZFODVQYUlPcEwtV1hJRTZNOEVEUXctTzNoRGV5VDVFYTNNcDFwa19yb1Q2Rl85Y0FhaDRocWdmdEt0TDkwNXJ6Mm1CbHkyWVBDZUcwY1HSAfwBQVVfeXFMTV9CQTFuTWVLc0d6NDMtUy1sRjMzQ2ZPWmRmQlRnN0hhWlo3OTd2eHpwRk9hQ2FMeW55R1BlYlFlQVJUZEZGY1A4TmllS2xIWUxFb3Vfd1AyMFRGc0ROa0lPb0xVU1h3Sm9pbWlsRTBnSlVrQUEza1lDY0hKVFIwZm91c3RhcjVOWndXTFpTanhxUjBqd0RwRi1MUzhnbm5leUFwbUFIQk9wRkJKVUI2SEZMRm5uUndCOVRhZll6azNPb1lNb2VsazlFaHc5NDM3R1dhcU8tUG5XR1JLbldfTlJIbDN2NTdZbHdtQTVNb3YyRnU3RGVPNk9GQl9B?oc=5",
+     "source": "The Hindu",
+     "feed": "Bangalore",
+     "published": "2026-12-19T00:31:00+00:00",
+     "snippet": "Five police commissionerates mark major shift in Bengaluru\u2019s policing amid rising crime in 2026 The Hindu"
+    },
+    {
+     "title": "Rain or shine, drive safe Bengaluru - Bangalore Mirror",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOa2pFUjVtcEN1bjQxbEZ2WTRMRnpGX1I4TEhrUnlCc1NOR3RkcTlpeFktZnNkSFduM2drUzJCTDdVN1JNaFg4SzVUcW9sMDcwVzFqNl9SaDk2eE9BandtbHRsd3JLM0wyS21Kano1NjVIa0lIc1Z3djFZMzRDdzBMQUQxRUlYRG1pU2h6cjNpV2FDcUZuS0V4NVZMM2F5ZmVZOE4zNVRfNWJNY3RkZ0FmZEZGYlBCY2xNSUtsYTBR0gHDAUFVX3lxTFBwdUhXV25EaTZuZFV0QmVaSHBVSWQ1MXFydGl3cVV4eXByZG1pU0FZMFVDN0wyRUtJck1va0N1VlFZSmZSUjhDRWxOZzRtSmZyaVlORnF4VjdNcmpTSU83ZjdzU3NzZnZPakZYOElJV291dzdBSzFrWS1OU1JEWUhDR0dMdjkzNVpNeXdMYzIwMl9MeFFfNTJjQ0dpemNTUzktdG15V1RycWFSdUhlenAwaVRHcFhsdjFleW5EZVd4QUlUbw?oc=5",
+     "source": "Bangalore Mirror",
+     "feed": "Bangalore",
+     "published": "2026-12-19T00:30:00+00:00",
+     "snippet": "Rain or shine, drive safe Bengaluru Bangalore Mirror"
+    },
+    {
+     "title": "Bengaluru lake drive hits snag over encroaching schools - Bangalore Mirror",
+     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQZktCM01tQUJfN3dtQS0wU2VROUgtaUJzNFdISUg0V29tdkY4LW9pZEVhRkxZYU9hbFdYY0xLcG5KekVMNXREOU9XQWhydGtjbWJIYWs0eVpqWjg5clplUHRfNDJCSkRLc3ljNG1OSUVwNmEyOWRSZmtJVDhTaE1neUo3eEgtRVpiXzBxUHlsZGd4RUVWanl6STdsQk9lSV9TTHVlTUdMS0l3T3lrZjFyZUZseHdMZHBDaUZPcG1nY0FSYXF5bW0yLTR2Z01meEZzb2fSAdcBQVVfeXFMUDh0d0dOWjNPU0dlem1RUWh6SU5FVXZxQ2REcmpnOUd3UXEzMkpOaEdwakJTUVVZSWowbjh6YmYtdjNXeHFhYklEXzlvSW1nMjhZYUpLNS1FcnJ5ZGlnTlZWSkpVeVFoOHIySzY5bGpmZXFfNFc4UnU5MThXOWNQNUllZUFZdzJ6dDFIRVpTV2ZSODlJdXAxcWJ1ekllQmRBaFNXWDBKbjB2MXF4U1lCSHFVUXM0Q3dObzlXTjZYVzlaeFZMYWFGQVNiXzNXOHpSUFNZX1g3WFU?oc=5",
+     "source": "Bangalore Mirror",
+     "feed": "Bangalore",
+     "published": "2026-12-19T00:30:00+00:00",
+     "snippet": "Bengaluru lake drive hits snag over encroaching schools Bangalore Mirror"
+    },
+    {
+     "title": "Six years later, what finally puts civic elections back on track? - Bangalore Mirror",
+     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxORWVXRk1iSi1USjVOcGNuSkM3aHA3TFBoc3I1RllPaHc3N3doTk1JU3kzUmgwTkpsRDR1cV9NRnZwNkVrYmVYUTdmOFlZUkx2RGVzNnNYeEoyVmdNTmpqZFhzOU5GcmYySnM5T3hINlIwU3d1cTlaVFktVFNJc3FQVEkyZi1lNEFlZXVUcmdLWmprVzg0V1BVUFItZGY1TzNRcUxIQ2hzQ3hVOVdHNEdYdFozVUVjUHp0TUFtS3VZOTFuZGFjOXhkamowMTNEM1k2MHFGdVA4TWQwblBw0gHiAUFVX3lxTFBncHNTek1ibUEwR08zV3ZiM3AxRWN4d1pmNnUxdW4tQWVQc0ZCa2VoLTBtQU1zZWthYU1MalhBWFdjeGtzaEw3VUlEa2RKQzBnYzRscndPNndXRlRiSXNud3ptNFlCWno0aWtQNENnYWFfTGpMd0dTby11cXg5US13MWNhTi15aUp0OGZ6aTBlNHMzZnNzMWxVS2cxT09LNXMtMHd6VWJHbHRZS2dqMHplOUpPQVNHMHU2UWJTckUySmdwNmVnSzgteUhWTmdBcGZDcTNTcTJsODNYU2lIQW5hUFE?oc=5",
+     "source": "Bangalore Mirror",
+     "feed": "Bangalore",
+     "published": "2026-12-19T00:30:00+00:00",
+     "snippet": "Six years later, what finally puts civic elections back on track? Bangalore Mirror"
+    },
+    {
+     "title": "CLAT 2027: 3 Karnataka toppers are from Bengaluru - The Times of India",
+     "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxObnNhd3JIb0V6aTZQRlRNUTFIS25lQXVYaTVJR0Q5cDJpTFFtemlmbE1ZeGpTb1hPbkk4MDRDbFljcWpZdms1WllyU2ZoN0U2M20xZFp3U3luQVFGTm1sQnQ5U01ValJPQkJTTmJRSktJazB6R0hybk1aWWZIY3Bwa0FFLVF4NjdTal9hT3N0REhHcWVVNkhjamhmU0ZZN0Y1NmtpOVFwLWhhZ1BkaTFBbXhZOUFWeWdwWWFYZnFHMlJnendoNC1hbURxaGlTeHRhYkRNYVJQckdoRTdXYzQ0OXpSalc3Sml6dS1taHdkczRZZW5pdHRSSllRN05Uc055Rl9Pd1J3Y3RxemxfSFdBcVNIMNIByAFBVV95cUxOcldxYmZBSFdQVUtwTnNjUVUwSl9WMzJNVE1qNHZsVE8yRXUxdUMwaXhGTGdWQUdGVWV0b1dubllFb2p6Q191RWk5dGlqbzI2YzlUWTBoNU5mR19XYi12S3pRNU95SjJodVl6aGRtWmdjU00yNlJ3LXBjckxLclZid0t0VzJIbmVvSjlDaDdxOXhzckRPa3JWNWVLcWg1Z2I5UVRTVEh6Q09SMzhGdGR5bDRuSWx0TW1XU3JPTnphakJOSW5LX1lfUQ?oc=5",
+     "source": "The Times of India",
+     "feed": "Bangalore",
+     "published": "2026-12-19T00:21:00+00:00",
+     "snippet": "CLAT 2027: 3 Karnataka toppers are from Bengaluru The Times of India"
+    }
+   ]
   },
   "airlines": {
    "title": "Airline News",
    "blurb": "Airlines, fares, routes and aviation industry news.",
-   "items": []
+   "items": [
+    {
+     "title": "Thai AirAsia launches Bangkok-Laos flight and coach tickets from 2,500 baht - Thaiger",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNUW1tVkNHc2RZU0ZIcWF5QnNiNV9CektzdWxBMDZGaXExcTRXYUdZNGtCUE1nQVJQcFh0bHZZc3ZrcXVyaHlfR2o0M0dUNE1NbVFnWmxrSnFOUmF3VWdLMDhIaWxEV3JuenBJbm5oRkpQcXBCbks3QnhSSGs3Vk04SVRWNkNYOEw4RkVGWFRfbHlkM2Ni?oc=5",
+     "source": "Thaiger",
+     "feed": "Aviation",
+     "published": "2026-12-19T08:37:30+00:00",
+     "snippet": "Thai AirAsia launches Bangkok-Laos flight and coach tickets from 2,500 baht Thaiger"
+    },
+    {
+     "title": "FAA Whistleblower Warns AI Traffic System Threatens Flight Safety - Limapagi",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1hNEJ4TG9ucXdRQVRpV0ljdWxfMDJyUTBFTkpjdnJnV2VjNE43MldDOFhaZ3d1SDZOendNT3N4RXA5ZVEzeEVNR0VqYzE3QnM2QjhoTXVadC1iRkFFNXV2MkRLaw?oc=5",
+     "source": "Limapagi",
+     "feed": "Aviation",
+     "published": "2026-12-19T05:50:47+00:00",
+     "snippet": "FAA Whistleblower Warns AI Traffic System Threatens Flight Safety Limapagi"
+    },
+    {
+     "title": "Philippine Airlines returns to India with new routes - TravelMole",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9mdUw3X2x0NWJtNDNTV3FGTkFiWGZuS3djMlVHc2ZBNmFkN09kUFpqbzNWRnZFWDRWT3JtdWpvTF91T2dRbWdHSVB6VV9CemJ5MzJEYk1LTkNtYzZIa1dhNGhwX2t3QzZkNnU4Ng?oc=5",
+     "source": "TravelMole",
+     "feed": "Aviation",
+     "published": "2026-12-19T04:40:39+00:00",
+     "snippet": "Philippine Airlines returns to India with new routes TravelMole"
+    },
+    {
+     "title": "SriLankan Aviation College launches \u2018Airline Readiness\u2019 Programme to strengthen the future of Sri Lanka\u2019s aviation industry - Island.lk",
+     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNdGRxZjZMNnFSMEg5WUE4aGdpNzhkY3NFQVNTbHlkSGZPZnV3V0p6S3hYbkw3b2RDYmI3bkVtUGRCYkdUTnRSMFZlYWc3dzNCYkMwaGU3UXFNQktjUWdYRlNHbXFnQ3dzQWJmMkppR0pod2JXRlU2VV9qVFdGb2ZKbmRMS29UOHBaLUpadnZwX3lmUjRRMW9zSk5SMDRnR21taGtFTjJ4cU5kQmhFSVBNVk8xTS1kQlh4bEJEdmttNUtxLVFkb0NNcnp3WUp4bTE3cnZpcVZn?oc=5",
+     "source": "Island.lk",
+     "feed": "Airlines",
+     "published": "2026-12-19T00:03:29+00:00",
+     "snippet": "SriLankan Aviation College launches \u2018Airline Readiness\u2019 Programme to strengthen the future of Sri Lanka\u2019s aviation industry Island.lk"
+    },
+    {
+     "title": "FAA whistleblower: AI air traffic management system endangers public - upi",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPRlNCdGJEdE9hU01aWTE5ZHBneGtjWFBMNG54bEw1eThISVMwcWo2S0tTQzlSV3BwUHdkQWxkQV9DcnVSN1lmbDU3ZkIxUEpXWmZldVVlUHVNdmVINTN5cklpS21EU0M4RVVpRHViRWVoUWJfQV9XZW5WUnd3dGZaYW90X1I3SFduemd3Rjljai1Xa0HSAZgBQVVfeXFMTzB4V1IweHV1NXpRQzJfTlcwaXlneW5LTXJLckhwZ1BfSXc0ODNHT2hMSkl5WEUxS1VwempwSjVVc3hXZFR1OXBzTTZXS0tWdkdzNDBiN2xYVHVUdHpJbzd5UXVyN1RMY0t0cXE5Wi14MjFOYmMzcGRPSXJZZFhhZXhEZzZDV0toZEVuZGVlSWdGMnFxenRNRHo?oc=5",
+     "source": "upi",
+     "feed": "Aviation",
+     "published": "2026-12-18T23:10:02+00:00",
+     "snippet": "FAA whistleblower: AI air traffic management system endangers public upi"
+    },
+    {
+     "title": "United to debut premium-heavy A321neo Coastliner for transcontinental routes - FlightGlobal",
+     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPM2diU3h5UFBkcHFEb2NKbVdxbkZfa0NmOFE4N0R3WUF1cndlMktlWEsySkVDS0IwT2NrREU3R3JXTTRvRkhGVGdhUlRXak1xR2I3WlROMGlfR0JLUk9IUkx2Q0ttUTNzUzNZdlZJWU94MjdQeWlienFLTHhoN1FkNE9xWE1qdTM1Z3RJQlRxZndFOGRKRUctclpVa2RTQmdQMDJ5RGxGZ28wNEc4UVQ5U05uMTF4clROQ1pIZmJ4UWU?oc=5",
+     "source": "FlightGlobal",
+     "feed": "Aviation",
+     "published": "2026-12-18T21:02:46+00:00",
+     "snippet": "United to debut premium-heavy A321neo Coastliner for transcontinental routes FlightGlobal"
+    },
+    {
+     "title": "FAA Whistleblower Warns AI Traffic System Threatens Flight Safety - Peradaban.id",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBZQjU3TTNyekdudE5iLVk4YzVSS2RVZWNiZEczWHE2WHNSSFhldld5eENqbDl2V2FzYjdlRlRtN1pKVFJyM3Q1Y3FUTERmeU9wUDdWOTFkazY0cGsyQWdyZg?oc=5",
+     "source": "Peradaban.id",
+     "feed": "Aviation",
+     "published": "2026-12-18T20:47:00+00:00",
+     "snippet": "FAA Whistleblower Warns AI Traffic System Threatens Flight Safety Peradaban.id"
+    },
+    {
+     "title": "FAA Whistleblower Alleges AI Routing Rollout Threatens Flight Safety - Unite.AI",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPcWNUZk9Yc3haZHBKMWdMTzNSTXEzOTU5UTNPNWFpSE9rc18tQ19JbUI1STdkeFpkcGdJT1JRUDZlX1NJMTc4RGlLZXdpYk83UE03OFVnUUVjSUl1YkhnWUhMeGkxcEY5M0xJekN1enFmaXM1a2pzN0VETkc2XzJKaDltOExvckdrZzRKS0RPVXhDN0Za?oc=5",
+     "source": "Unite.AI",
+     "feed": "Aviation",
+     "published": "2026-12-18T20:17:03+00:00",
+     "snippet": "FAA Whistleblower Alleges AI Routing Rollout Threatens Flight Safety Unite.AI"
+    },
+    {
+     "title": "FAA SMART AI system poses \"substantial danger\" to flyers, whistleblower claims in letter to Congress - CBS News",
+     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNaFJlQWhDSlV2b1hQak9Ga3RtbHlNdUJpaENOUU5hM0JBbmpjSnNtSkxISXQtaUJrelItWUk0WndoaDl0Z2NVR3BTX2t3STdiTlZZV3laQ0VtZnp0bFRHNUI0Z1lDQmUwVGlPYzFmakV6dlhsTVdiWXBaNmhTUEVsTi1B?oc=5",
+     "source": "CBS News",
+     "feed": "Aviation",
+     "published": "2026-12-18T20:17:00+00:00",
+     "snippet": "FAA SMART AI system poses \"substantial danger\" to flyers, whistleblower claims in letter to Congress CBS News"
+    },
+    {
+     "title": "All Gone: American Airlines Won't Fly These 9 International Routes in 2027 - Simple Flying",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPWTByeVhBOHJ2WDFoTktWZDhGZUJQWEVnSGlCSGkxODFvbkxPSFlGYXVtU2xRZlJNV01GbjQ5RE1qT2NZT2ZfVjhJREZQUWRWVEVGR1E1N2NOTzZMeDRERHdmVWhBUF9ZTzFSQXdpT0FMbHdKX2JPcGMtOXBCQ2tNY1pzSG1DMmVCY1J5QjBIQQ?oc=5",
+     "source": "Simple Flying",
+     "feed": "Aviation",
+     "published": "2026-12-18T18:54:23+00:00",
+     "snippet": "All Gone: American Airlines Won't Fly These 9 International Routes in 2027 Simple Flying"
+    },
+    {
+     "title": "8 New, Nonstop International Routes Are Arriving Exclusively For United Airlines In 2027 - https://www.islands.com/",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxON2NMNU9UdnlXdU1pVXUtV0g1VFo2LVN6elhfUmFQdkJ1bktJUWJPUUFQbm9leEh5MXltYWF5dHFvSHZjWWk1V05HNmEzWkZEXzkyajJXZzdoZnY3RVpjZjNzZ3I3SU13Z2ZBZjg3SFVFTUVuQ1MyVk5UQkJfa0NtRW9MdHdSZWxEME1JUmhUNXRUenFHYWRsTVVwdjB6N2M?oc=5",
+     "source": "https://www.islands.com/",
+     "feed": "Aviation",
+     "published": "2026-12-18T17:45:00+00:00",
+     "snippet": "8 New, Nonstop International Routes Are Arriving Exclusively For United Airlines In 2027 https://www.islands.com/"
+    },
+    {
+     "title": "Air Uniqon to open six new routes from Friedrichshafen - FlightGlobal",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPRzNrcURHRVFQYlUwc21YQ184TVZLWGpHRFdrU2RjZnFvTnZudlVfZjZXSllqYWtIQjkwcURlRmZkV0RDd3piRHFMUTVsNlBra1QzT0dSOElGTzFQendrQVpvek92dEdaUlhJREJETGtpNXZsVGUyMG82SnBRUlduZU1zNUQ3Q19kdHhkMGpDSVN0c2prR25TbF9tdzJZV25LUDJN?oc=5",
+     "source": "FlightGlobal",
+     "feed": "Aviation",
+     "published": "2026-12-18T17:41:30+00:00",
+     "snippet": "Air Uniqon to open six new routes from Friedrichshafen FlightGlobal"
+    },
+    {
+     "title": "United Airlines Adds 5 Routes, 1 Returning After 35+ Years - Simple Flying",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOVVQtUlIyTEJZSkVISDBLTHAxZkw3bWUtQ3hLWmhWZ3FPU1BZUXU3dzZqazFoUklBUE02TXhPajAtdU9rZG5tRGNaaVNsU1VpbHZIMjFBZ0VxZGJpNTZobUNlV1AzcjU3Zm1IV3NrYW45MGlwYk1tM0dzVldXbmRWWWFFc21LbmxGLVR2SjBhN2hwY3l1d3c?oc=5",
+     "source": "Simple Flying",
+     "feed": "Aviation",
+     "published": "2026-12-18T17:05:19+00:00",
+     "snippet": "United Airlines Adds 5 Routes, 1 Returning After 35+ Years Simple Flying"
+    },
+    {
+     "title": "FAA stoppage spread through airline industry but impacted carriers uniquely - TradingView",
+     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOTG83M3BfUXBtM0owVHVXOGhwbzNmSm5UYU5tOXBBN1BGZVJtek1YZjMxWUNWczBFaFg1dkJJT3lTcUlnNTNkeDJQUXB1ZE9XMzY1d0VlWUJ2dFFGZHlZdkdZekZKZ2ljbDZ1UktoMXQ2S2JheGVlYW9mbWNXUWZqTm1MNmxjUVA3RE8xTmwxYXV1ZHBMZ0RVQ25oazl4TDd3Tm9kRXlXOW5saTBHa240Q2dwQnpmbFp4RzdZYWtVVktMWXNPRjJ3eEdHX19Ma3ZBN1pKSw?oc=5",
+     "source": "TradingView",
+     "feed": "Airlines",
+     "published": "2026-12-18T15:59:08+00:00",
+     "snippet": "FAA stoppage spread through airline industry but impacted carriers uniquely TradingView"
+    },
+    {
+     "title": "FAA stoppage spread through airline industry but impacted carriers uniquely (AAL) - Seeking Alpha",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOdUxNeE00bFBVQkdjODhWTmpyY2RTaWcxaXBaaTl3V2pBLXJZX2psaVVPRE1XNzhOaHBKOWhFYk81NTBFUkhvQmxHUk4zV25nR0xUM1Q2bTRRY3VvUjhuTzhLSXFxemVFbTU1UV9Dd2Y5U1ZrX2FLVVdURTBJMGFEempPUVJwRGU2Z3hiNnhaUUl1YXRJbk00dlQyX2ZCWmE2VmR1dFh6NWJpX2ZxckFMVTJIbw?oc=5",
+     "source": "Seeking Alpha",
+     "feed": "Airlines",
+     "published": "2026-12-18T15:59:08+00:00",
+     "snippet": "FAA stoppage spread through airline industry but impacted carriers uniquely (AAL) Seeking Alpha"
+    },
+    {
+     "title": "Major airline shutting down and cutting all US routes after 38 years - New York Post",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZjRCNjhvMEFaVjNSOTFyZTNxWFJIRE44V0NLNkJsdE5xZXJtLVRXVWczYVFRS0lSZHloSXZmNlpZY0piNzUtbVU5Qm4wbkRkN3hyR0xZd1dia2dadlRHb281aFpfSFFjRnQzTzlDQkVCTVFITnhmejBYQnBLQ2VCbU10TkZOcHlSb0ZOdnpEVUZNY1VzUzVuenNfNHhHX1R6NlV2R1cydlpFQ1ZOQzNEMQ?oc=5",
+     "source": "New York Post",
+     "feed": "Aviation",
+     "published": "2026-12-18T15:50:00+00:00",
+     "snippet": "Major airline shutting down and cutting all US routes after 38 years New York Post"
+    },
+    {
+     "title": "Why American Airlines Is Cutting 7 Flight Routes and Exiting a Western Mountain City Entirely - AFAR",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOX3RURVlpdUpNekhLQzl3VjJwanBPN09pYllNWHVWZEptVUs0cHI1eHBEYnZjR3duTkpMTldqNzc1Umo4ZjBxVjZqTE91RVQ1MTBRMmFodzFpRUpQMllhdnJLRDczNncySk1vUkxRR050WkF1MXlWcHdjR250SlNBaFpYYjllc2tqWDJv?oc=5",
+     "source": "AFAR",
+     "feed": "Aviation",
+     "published": "2026-12-18T15:04:39+00:00",
+     "snippet": "Why American Airlines Is Cutting 7 Flight Routes and Exiting a Western Mountain City Entirely AFAR"
+    },
+    {
+     "title": "Etihad launches Bucharest and Gothenburg flights, adding two new European routes - AeroTime",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQLWoydGg3MTI3NFlJaGpPOV8xaVdqN2M4bHptWnF1dWIwUW04ZVVPZFpCMXpmQVEtNUdVc0lKTXBqRjZ4LVdEbDQ1dmhzZ1FXWFVCNXZDQ3NvTkZoRXJQVy1VX1NwMFJJMlY1bVdyTWZZd2hNUFg5LUliNVFBX29taXV5RFI2Z2NneFBTdVQ2LUV6NjZ6a2lvaTBsR2JzS1lUZlNwQ2tMRVRlUFJxaGVvcklqWVHSAboBQVVfeXFMUEY5c3pERVlLa1FEVDd2S1d6dnlGSUZodXYzWEFuZWF3SHBrYjN2NlBYWU1ZOWRQOVdTMW1sTEJtRVJLbm9oTE1KUjhGems5NGc5STRmbjNMckRiSHg1VVFUNEFWUzNtNDhpYVhFUlpuUGpfWk9BdjJjVDdLa1VPdXZ5eER1dnlhdWFHNDZfLTRlUk1hS1YzeW5YV3ZUREsyOXRMcTVRamU5ZHZxbHFRMlRNbW13b3Jick1n?oc=5",
+     "source": "AeroTime",
+     "feed": "Aviation",
+     "published": "2026-12-18T14:59:53+00:00",
+     "snippet": "Etihad launches Bucharest and Gothenburg flights, adding two new European routes AeroTime"
+    },
+    {
+     "title": "Adani-IndiGo airline talks: InterGlobe Aviation breaks silence on Gangwal exploring new aviation firm - The Economic Times",
+     "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxPRTVnZmhDQWVIRHUwQTl3XzdPTUxYc2ViMXhCdmlLMFRfS3A4MkV0QkVTLVhyaTNzUHpyRzNOZlVWUzB3dXN1VVFHbG9oTlM3TkpiSFcyYjVhbG1TZkEyZTlNSUNtWk5mVUx2NWFSQUFBcEdlZ2t0cDgzRzhWWnVob250NzBSRTN6X0xhR2FDMV9oenI0akVfUTg4WGdOR3NJa0hiek9yMWxwd3FoZnBQSDlGQnQ3cFBSb3Q4QWppLVAteGZ4YTRoN3diMGFEcHY4M1c0VDBvTGdyOGMybERYZzVPeWRXUmdtQU16azJhV1JVSFg2MkxaVW1IRm9MVlZNWXFMcWZ6YUtDcWxHQzJ4TlNwemc5QmJzalotS2tub3AwRzNFdExfeGdkb3VQZ2tMOGh0Uml30gG7AkFVX3lxTFBvZXRKbWRwQ3dxd0FkNmxjVHQ5TW1oY2syLUxjM0pWTzVtZ21KeWlTVkc1dmsyVi1IRUtnTVhYR3JBdmRFc3F1SVdVcXBVWlpMRG5zN0tPLTFZaUJVMlp5cDVqRlZfQVNsYmRyYmJfOU9WTGgxYTRwVERIT0FKdjgxNExGWXdpcXM2ZDI0VkZDM2dkM1FqTkw5aGpOS0ZNNmNaQi1ONk8xQWpaQ0QxazdaazA1OFRJeEtDQ1lQTDlMRzV1eVdWdzlpdzR2TmNGOFptblFBX0t1V2hOSktaR216SVdIdVl4ekNlLW1qRkdyVDk0VUo4cUhKN2pCbHpJQUFfdlIwWE9qTm8taVlwbV9YV0J0amE3WWxNaE1uUERKQmlnU3JteFBydXFMclVjSzNja3VfUTRhdE93aw?oc=5",
+     "source": "The Economic Times",
+     "feed": "Airlines",
+     "published": "2026-12-18T14:18:39+00:00",
+     "snippet": "Adani-IndiGo airline talks: InterGlobe Aviation breaks silence on Gangwal exploring new aviation firm The Economic Times"
+    },
+    {
+     "title": "DuBois Regional Airport Adds Rental Car Service Ahead of New Airline Routes - Pennsylvania Business Central",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPYjgwUEZITldQVDZHZkNGOUpwRV84QTBqc1BhcHl0LVhxcDFQUjB3WEhtbnBCd2R6aXVYQVFGVS13N3hqcHF5d1JILUhEWjVYUVA0azhHcVNmRkNZUllUTmtQTTNNVkF1cHB6Mm1jQjZIRFk1TnpYQWdjQWN0R1VQSkdHeE1tRWlIT1VrdE1IcHd1aWFlbGFLNUszWFdYRmZQR21zOXdvS3dPcE5sX3RfT1l2VjhhTUY0WDVV?oc=5",
+     "source": "Pennsylvania Business Central",
+     "feed": "Aviation",
+     "published": "2026-12-18T14:10:59+00:00",
+     "snippet": "DuBois Regional Airport Adds Rental Car Service Ahead of New Airline Routes Pennsylvania Business Central"
+    },
+    {
+     "title": "Ryanair schedules new Croatia route - EX-YU Aviation News",
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQRzMyMlFvMW1vRlhvZmpibVQ3V0FJS3lETWRRYzhYTjdKT2g5YmN2X2tkRVA5ckgyUkxrMVE0RWh0T2JORnRtZ0wxaWpJbDJBaTVCeGZRUWVSdUpuTTVrX1B1TXEyT3hWVkZ4MUVDSXZ1R3EzR1hJc1BRZ0xLX3ctNmJoMA?oc=5",
+     "source": "EX-YU Aviation News",
+     "feed": "Aviation",
+     "published": "2026-12-18T12:30:00+00:00",
+     "snippet": "Ryanair schedules new Croatia route EX-YU Aviation News"
+    },
+    {
+     "title": "Boeing Delivers First 737-7 to Southwest Airlines - Airport Industry-News",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOeUViS3JjVWc5RzVHZHZ1Nmhuc0tPNFhDQUwzcU5GX2JpeHJyQ0oxVWUzTGRrT19DUGtGbnlha015TlVaaU5EQ2hucVZ6blN1V3F1dUVGdFdseG1feVNFeGl0ZEJfQmRiWTZvNzVhb24talJteF9YbzktWHpBSmdKLVhpWVAtWDE2bWItOA?oc=5",
+     "source": "Airport Industry-News",
+     "feed": "Airlines",
+     "published": "2026-12-18T12:21:01+00:00",
+     "snippet": "Boeing Delivers First 737-7 to Southwest Airlines Airport Industry-News"
+    },
+    {
+     "title": "3 Airline Stocks to Buy for 2027, According to Goldman Sachs - TipRanks",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPclMxbHlQREhNUEdHMkpvVy1rXzVEZVNWYzNPdEJvT0pCYmxGMHlDSHAzR2gxM3d4UVVTUWlzbnN2RjZ0eFRyLUNWdXRjNS1ycEY3UEprbEhza21oZUZpTG5aUFFUNU1JZmJ2a2QtaXkta3E0QTljTVFNMkdGX3BTQi02YWZwZDdvYzJGSk4xY1BFYjg?oc=5",
+     "source": "TipRanks",
+     "feed": "Airlines",
+     "published": "2026-12-18T12:19:27+00:00",
+     "snippet": "3 Airline Stocks to Buy for 2027, According to Goldman Sachs TipRanks"
+    },
+    {
+     "title": "Taiwan, China Sign Air Traffic Agreement Governing Xiamen Xiangan Airport Flights Through Kinmen Airspace - Avi-Go",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBJX3RNUjMxOWNLa2ZzdTJSTVFPZkM4bThCVFhFa1pnQTNiZ2pRWXQ1N09YTk9NcVN2a25IWTZTbjdxME5BRFNGS2d0VEhkUVpHWE84bGQyVXRfQm9UcFpQOS1YVFJiVU9MaWQwSU9mcDBBblk?oc=5",
+     "source": "Avi-Go",
+     "feed": "Aviation",
+     "published": "2026-12-18T12:13:20+00:00",
+     "snippet": "Taiwan, China Sign Air Traffic Agreement Governing Xiamen Xiangan Airport Flights Through Kinmen Airspace Avi-Go"
+    },
+    {
+     "title": "\"Plea fallen on unresponsive ears\": Chidambaram flags poor air connectivity on key Tamil Nadu routes; calls for larger aircrafts - ANI News",
+     "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNV1pKZ2Q5Zjl6TWM1TmRFTnlaX2hiX2EwWVUybkZGQ1M3LVFTY2JwMTdHd29LRDFTei1pVnB1TkZPRDYxY3JwbHBSS3QzazNFRTVVQjRfWlpaZkZjZ2ZEUmMzT1kwYlFRQlFTNnBMc0hiQ25iTmZ0QVFhQlJMUldfaE9JMXoxZnd6Y1lGT1psVlpZN2RCTFNtMkpUUkd2U2xzSFpkNFRvN1VOZ0pWQ25PZEltN21nMWhYbVpiOGFpWE5UMmEtdnVDSVNlQzJNY2FCdVJVM2k0a3BRTmxpalJpU0Z0WXVrSkV4Q0hyQ3ZIdWtqSk10V1R1UlFMdmRhY1BDbVQtdlVpcXRwNndPdUZ5REUxczRPaXd5?oc=5",
+     "source": "ANI News",
+     "feed": "Aviation",
+     "published": "2026-12-18T11:09:00+00:00",
+     "snippet": "\"Plea fallen on unresponsive ears\": Chidambaram flags poor air connectivity on key Tamil Nadu routes; calls for larger aircrafts ANI News"
+    }
+   ]
   },
   "nc-colleges": {
    "title": "NC Colleges",
    "blurb": "North Carolina college news - for Vybhav's college hunt.",
-   "items": []
+   "items": [
+    {
+     "title": "3 Bold Takes for UNC vs. Kentucky - Sports Illustrated",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBjenpnZ0pYbzd3Qy1SOC1xMlpPbERyaEhGX3BhdksyTWpUX0FvZS1PSUl6SFQxb1JDeER6ZHpISDA0ZjdPVDJoQTdUYXJ0UE1nVTRJdWZCbUVFX2dzYkh1ckY3dDV2cE00M3N6UQ?oc=5",
+     "source": "Sports Illustrated",
+     "feed": "UNC news",
+     "published": "2026-12-19T12:00:04+00:00",
+     "snippet": "3 Bold Takes for UNC vs. Kentucky Sports Illustrated"
+    },
+    {
+     "title": "How Michael Malone and Chuck Martin Decided to Team Up at UNC - Tar Heel Times",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5BUGs4U0tzc0Z4MHp4b0h1WGdmUm1YRFJ3cUI0TmlGcmRzTDhHak1hY1hrOEtSdDJRM21Wc0ZITHNHd0RDQUFNYzhtV0J6ZklDVUoxWXBPTG1MT1k?oc=5",
+     "source": "Tar Heel Times",
+     "feed": "UNC news",
+     "published": "2026-12-19T11:03:24+00:00",
+     "snippet": "How Michael Malone and Chuck Martin Decided to Team Up at UNC Tar Heel Times"
+    },
+    {
+     "title": "What channel is UNC vs Kentucky on today? Time, TV schedule, streaming - The Fayetteville Observer",
+     "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQSXlzQ2luWXJRQ3lPbUVBckJqWExVXzlVNXNpMGlfMjVYb2xXSmJaVDlCY0oxZVoweUNsbkNrNmptRG9YZGZlUjNEVFJWUmQtdFJuYllTUk5HeW5kMFlBb2dDeTUzUW4tS0dUdF9jZkVFbk5uOTQwOTUya0JPNEFYa2laSUNvZ0p2RHNrUk9HLUR1dlpZNWlXeFpWRHhiT2Q3WEJzenNGd0FTaGFqMDBRcHYtOTBVcWpVSzliSkN1X3Q0cU5KTmpqN0ptTTN2SGxnNjk0ei1pVFdDaHozSEQw?oc=5",
+     "source": "The Fayetteville Observer",
+     "feed": "UNC news",
+     "published": "2026-12-19T10:01:00+00:00",
+     "snippet": "What channel is UNC vs Kentucky on today? Time, TV schedule, streaming The Fayetteville Observer"
+    },
+    {
+     "title": "SDSU Halts No. 22 Wrestling, 19-16 - University of North Carolina Athletics",
+     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBjY0s1WDR6OHlhdEJIa3NMNHpJYjBxNmtsNXFxV09iVmhHRlpfZkJXcFQ5aWxoenc5S3ZWbHZTMmtHeFNxZDNvNVdBanAxeTNETzlUZ1hBWENSTnh1bTVqRWlrTUt3MEhYbDZYa3pqa09tYldUdGxr?oc=5",
+     "source": "University of North Carolina Athletics",
+     "feed": "UNC news",
+     "published": "2026-12-19T03:16:15+00:00",
+     "snippet": "SDSU Halts No. 22 Wrestling, 19-16 University of North Carolina Athletics"
+    },
+    {
+     "title": "UNC Gets Great News Regarding Bill Belichick's Future in Chapel Hill - Sports Illustrated",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPWTlFckpDSWxuamUzd2dLZU9ldUxEVzRmT3dQdnV1XzRvbUV0cld3dk1HVWhtMmt3NnBSY01pV3UtRFpFVkktNThSdWVuMUh1OV92bVNUWkh4Z1hQdzVzdXYyVVg4NklDa1RPRVhxUTJnY1YxZEVzV3hhUmRoMkNCUkt6T3RJcWk1cFlJcjlXR28zN25neDZ3SnZSUUN3OHJnMGc?oc=5",
+     "source": "Sports Illustrated",
+     "feed": "UNC news",
+     "published": "2026-12-18T23:24:36+00:00",
+     "snippet": "UNC Gets Great News Regarding Bill Belichick's Future in Chapel Hill Sports Illustrated"
+    },
+    {
+     "title": "UNC-Chapel Hill Chancellor Lee Roberts weighs in on AI's impact on college majors - CNBC",
+     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOUEs0NGxXOGY0elhlTWdPTVhJRGtnNHYxUWYwZ2cxdm9NTmZ5Y0diWWNFVWprUUFtdElpZnpxSjhhdnFjNDNfc1ZFMEV1aktBM0JUZE5uTU5GRmoySWYxSFctWktoUmV4V0ktX0Q0OFlVMUc5M2RBV1FaU0R4czNXaWh4cGJXVWFyejM5aVF4T1RFRmhBVW9PUHdibDUzNGR2aDJFeE5rRUczSE1wV2ZOTURnRENJVVBHWUxwb2FvNkU?oc=5",
+     "source": "CNBC",
+     "feed": "UNC news",
+     "published": "2026-12-18T20:24:10+00:00",
+     "snippet": "UNC-Chapel Hill Chancellor Lee Roberts weighs in on AI's impact on college majors CNBC"
+    },
+    {
+     "title": "How are North Bay alums doing in college sports? - The Press Democrat",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZ0R6SUNyZTJydm9PSFZ1VHktbmIxMDNSV0lnQ1d2ZlNTa0tVZ3VHVnRVbkhzbmlHRnVfU1lZMEExVjk1VFc1TW96LXAyZ0wtQ29IU0dDdE93RDZjNC1iR2ZkNXhVU3JoYUFRZ1pwU0N0ejg3dl9ndlJzQmpROVJrY2tRWFFhSjZzM0ZPYzlHZVpOYkJTRW13?oc=5",
+     "source": "The Press Democrat",
+     "feed": "NC colleges",
+     "published": "2026-12-18T19:52:45+00:00",
+     "snippet": "How are North Bay alums doing in college sports? The Press Democrat"
+    },
+    {
+     "title": "Eloise Herdegen and Riya Sharma \u201926 are Marshall scholars - The University of North Carolina at Chapel Hill",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPV3FLQ1FHUTNfOG9WSksweTJiUFdnSTRlRjJTMnRfN3lTU1FOMUV5QzhlRWdSZWZrV1I0UEktTm82NS01YmNhSS0xTURkRFoyOFBCeXduV0IzRjhneGpoNzdzQmJGNFdmQXJPNjlYUWJXZlduUzN5VHRmUTNRTGxxdDQ3ckJiUXBFdnhWVDl4N2l1dC1oR05KWGt3?oc=5",
+     "source": "The University of North Carolina at Chapel Hill",
+     "feed": "UNC news",
+     "published": "2026-12-18T17:04:19+00:00",
+     "snippet": "Eloise Herdegen and Riya Sharma \u201926 are Marshall scholars The University of North Carolina at Chapel Hill"
+    },
+    {
+     "title": "What a Win Over Kentucky Would Mean for UNC's Season - Sports Illustrated",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNeFdhTWlSVU1zUURrNGVBUVdLV0FoUlkzeFR1bHV6UlNrTlIxZnFMb1A1S1hnbTk3azBpUk9ndDRMMVdldkk4dGxtNWNwZlFOR1NZamU5R2E1NGd2dlNVNlM3OTlIUkpQV0huYVBTdEJncGVER3JjR25mVWliZGpLdHI4ZWk3Mm9q?oc=5",
+     "source": "Sports Illustrated",
+     "feed": "UNC news",
+     "published": "2026-12-18T13:00:01+00:00",
+     "snippet": "What a Win Over Kentucky Would Mean for UNC's Season Sports Illustrated"
+    },
+    {
+     "title": "Triangle schools are home to largest MBA programs in North Carolina - The Business Journals",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPU3VVbE0xSWVaWjFUT3h2VE0tbUhkZFBBQW10VnEwZGt2RnlWVHRpNXh6SWRlQ0NEcVpCOFg1bEs5bG9oRFhvLTNmTHdHSXhzaHdsRXdCWVRZUVgybDlpX3pCTzFESG93N0UtdG9OQkl6NU9UY1I4VEJwOEM4WkRQTzN4LXRoemxReUI2dmlRY21Xbzd1d3o1ZVRabFc0Y3kxMVNEejdPRWE5VnNidy1XRA?oc=5",
+     "source": "The Business Journals",
+     "feed": "NC colleges",
+     "published": "2026-12-18T13:00:00+00:00",
+     "snippet": "Triangle schools are home to largest MBA programs in North Carolina The Business Journals"
+    },
+    {
+     "title": "Biggest Issue North Carolina Will Need to Clean Up Against Kentucky - Sports Illustrated",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPU3JoeC1nTmhCR1BGbjFEU29KLVp2YTVDZHo5aERueG9DeWhsY2tUTVZXY2FCT0ZkMG5YNGR6QVFTYnhjRDdMWXhyZl9XckI3bWIzcnFUUTRsSngxLXNSMEFRSVBMRVFsSlB3YTBjNGo0c0tiSzhLdjM0cHpSclZMaHVCUUtkTUloOFJjTF9hcjJTSnFVbVhaR0paOEZKZVAyZE94ZFFGZ2w?oc=5",
+     "source": "Sports Illustrated",
+     "feed": "UNC news",
+     "published": "2026-12-18T12:00:02+00:00",
+     "snippet": "Biggest Issue North Carolina Will Need to Clean Up Against Kentucky Sports Illustrated"
+    },
+    {
+     "title": "3 Keys to Victory for UNC Against Kentucky - Sports Illustrated",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5hcVc3c2x2bXY0U29CTFJjODNDNk85ejBTZnY1MDZZcWJzelRtRWJNUWotb2ttVFdYUkRsSnZ2SzUtNW5jMzI3c0RLcXE1dTJBUDVyS1BQN2Y4a3F6SWxWWTBLYjZtNTFRdndZbG1QaDJMSUhTaUJTRHV0SkdVMzg?oc=5",
+     "source": "Sports Illustrated",
+     "feed": "UNC news",
+     "published": "2026-12-18T11:00:01+00:00",
+     "snippet": "3 Keys to Victory for UNC Against Kentucky Sports Illustrated"
+    },
+    {
+     "title": "Tar Heels Blow Past Georgia Tech, 90-61 - University of North Carolina Athletics",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPQUxCVFM4NzNncUxsN2cyZzRycURVNU92TlpuRHlTTm1ZaUkxQXpNN29FRU5wT1ZkeU54UEs0LTcxWWtvLWo3S24xdmxyV1FJeWtHdGxaZ1NRTTlWelZkRUgyRHVLZWdETmltRm41QW14R1dYZV9pX1VreFZCQzdaQ2xxUXNvR0RFRXZuYmJ4M1JETnoyS044?oc=5",
+     "source": "University of North Carolina Athletics",
+     "feed": "UNC news",
+     "published": "2026-12-18T01:44:20+00:00",
+     "snippet": "Tar Heels Blow Past Georgia Tech, 90-61 University of North Carolina Athletics"
+    },
+    {
+     "title": "Legendary Tar Heel swimmer Sue Walsh \u201984 dies - The University of North Carolina at Chapel Hill",
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNazNFZktDTURGRTdPRHJtUDhGV1BraWhYYUJZVzF0bTdid0t0UlgxS19iQTV4WVRUVTZFcUtSaDBJbHhuZzc0SHV1Rko0dW9Bb0FBNzFQVV85Z2xWbGdnMWdRZm1DUUhmWC1FU1k2WktaaUo1Q1J2TGJOYVFUdFJMdlNCOXZhV3RVdFE?oc=5",
+     "source": "The University of North Carolina at Chapel Hill",
+     "feed": "UNC news",
+     "published": "2026-12-17T21:51:58+00:00",
+     "snippet": "Legendary Tar Heel swimmer Sue Walsh \u201984 dies The University of North Carolina at Chapel Hill"
+    },
+    {
+     "title": "O\u2019Neill Named National Freshman Of The Year - University of North Carolina Athletics",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNV2s3TFVDelZuZWl4UkZOaV9UZ0laZ1JiUEZHd0dDcHVydFI5Z0JiQk9UcktmeTRuR3c5YW9GNUhaQVQ4OVUwNHM0WnEyOGR6WHFib0E5REhpZWpJZEZlV3RsRTRsWHVJQ1doYzEyazBmQmVlN2pvcjVWenM4MTkzS2M0emZJS3VxYUtWeWx1d1o1c05ZTE9nTQ?oc=5",
+     "source": "University of North Carolina Athletics",
+     "feed": "UNC news",
+     "published": "2026-12-17T20:17:35+00:00",
+     "snippet": "O\u2019Neill Named National Freshman Of The Year University of North Carolina Athletics"
+    },
+    {
+     "title": "Sue Walsh, 11-Time National Champion Swimmer at UNC, Dies at 64 - Chapelboro.com",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTGVYM1lUV3Zuc3dvZ0FGekx0U3VCbkFvNDFvV1JwY0h5LU1JekN1VkszWGNYb0ZvNnJVSTNFbXZ0NzR2TnBmdWpnOFBNMTkxbEhrRml4UzhCUjVLS3RFSUs5cXJJY1dvUlhhUDF2UWhwcTJCODZzSHVDNWpxWkhoT2FqMFhPQVcxTlN0SkFSZkJWSzl6MXc?oc=5",
+     "source": "Chapelboro.com",
+     "feed": "UNC news",
+     "published": "2026-12-17T20:07:44+00:00",
+     "snippet": "Sue Walsh, 11-Time National Champion Swimmer at UNC, Dies at 64 Chapelboro.com"
+    },
+    {
+     "title": "Carolina Mourns The Passing Of Tar Heel Legend Sue Walsh - University of North Carolina Athletics",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZFdLemxfRjdRdVNkVTlZbUhhaWhBOUJobmowN3NYdXZSWk11WG9FanhfZTZ5Q2dmSVo0VmxRVWpOcmZGdW9fejIxT0xzZjlRNlJxUFB1dkxweGNoX0RSR09LM0FFeTI1MHFMdDBUSUpqazhoY25YTXhRTGVjN0hILVJHaTZsODUxOVFwM0I2Y21TekxVQ3dGU1BxbFdXcEp5a1E?oc=5",
+     "source": "University of North Carolina Athletics",
+     "feed": "UNC news",
+     "published": "2026-12-17T17:51:59+00:00",
+     "snippet": "Carolina Mourns The Passing Of Tar Heel Legend Sue Walsh University of North Carolina Athletics"
+    },
+    {
+     "title": "Sorority's hazing probation ends this week. UNC says leaders told members to lie - NewsBreak: Local News & Alerts",
+     "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNSHlQZUFTVmRjUHloRVN5ZGktRjRQMFgzaEZZb1Rjc3o5T3ZiWkFZcC14eWFaTUpfZFNsMDQ5NV8xQmwzYi1hdV8wXzYyVmpKeGRkM3BJVE9RLUlyTHNqRFZpX0FGYmJ1dnhJN0lraVJGMDcxSW5fZURuYTM3T1JMRnR5ZU5jYVB1by1EN0hocUJ0Z2QycXlZczN2MXhhN2RuSnhTTnJsczZkSGgwSG5DY2x5REdfV0hzMU8tbGpmbDE4WGZqV24yOVJLMUl1TExIM3JBRWo0RnRXdzJ0U1ZSNnlzRQ?oc=5",
+     "source": "NewsBreak: Local News & Alerts",
+     "feed": "UNC news",
+     "published": "2026-12-17T16:48:54+00:00",
+     "snippet": "Sorority's hazing probation ends this week. UNC says leaders told members to lie NewsBreak: Local News & Alerts"
+    },
+    {
+     "title": "Sorority\u2019s hazing probation ends this week. Its leaders told members to lie, UNC says - Raleigh News & Observer",
+     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5KWXF1TmJzMTdONUFHTlItbGVYZno3R2N1a0xaV0pDX0FrRV8xM2hwdTMyQUF1bTc5bURMSG5UQXF3djJnSDd5eF92Yndocm1yYjJJMkRHeExmaXRVRmdaeUlleS12T0lYeTVSUmNWOE1LUHJKclIzZzZMY9IBe0FVX3lxTE52OHZiYTBYVnFad2RSUV93clk4SzN5ZkxaMjNhaGRtUEs4dWp6RkREMVg5YlJ5TG84MHZwczdLajZoSnhfMlF2R215cG03Szg5bHNBdEZvM3lkOWFxeTdOaDlwb2prMjBTMlQwa2s0RHNscDRubWJpUlJTZw?oc=5",
+     "source": "Raleigh News & Observer",
+     "feed": "UNC news",
+     "published": "2026-12-17T16:42:00+00:00",
+     "snippet": "Sorority\u2019s hazing probation ends this week. Its leaders told members to lie, UNC says Raleigh News & Observer"
+    },
+    {
+     "title": "No. 22 Wrestling To Meet SDSU, App State This Weekend - University of North Carolina Athletics",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdXNsM1QxdVZ0NkNoeWkzckNEN1hvZGlGQkZQNmZaTUlnN2FNNG9vSHgxR0hmU0U1VDJseHdtMGNFd0l4NWdqR0pQSEdBVE5HMHJQNjVqMVRCcWJ5ZG9VVWY4N1FGa20wSUczckRQamtHaldvM2VBZXVIZjlTM1dHNjRaTlMtaFdoOHU0UXpNMXk?oc=5",
+     "source": "University of North Carolina Athletics",
+     "feed": "UNC news",
+     "published": "2026-12-17T15:30:21+00:00",
+     "snippet": "No. 22 Wrestling To Meet SDSU, App State This Weekend University of North Carolina Athletics"
+    },
+    {
+     "title": "Harrison Ailshie Making Strong Early Impressions, Eyeing Double Duty at UNC - On3",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbW1HY0hTVVFLeGR2S3dId3ozTEZOeWxfT0RQNnRYNFlzTVFhc2tzbG1FeVBWb0IxbEVnamZ4QkFmVmJVdnBZS1B5S0JEMDBjd0xSN1lXc3QxQWo1LWNKbzZRREF0SUp4ZjhpdFIyNjFqSmRuQkNMbEduSmtWWThxZmtKYUV4UXU0LTRGeDh5UFRZaUlkNVRiZTdYV0huYkYzUFlkdmpjdFctWUhad2lr?oc=5",
+     "source": "On3",
+     "feed": "UNC news",
+     "published": "2026-12-17T13:05:08+00:00",
+     "snippet": "Harrison Ailshie Making Strong Early Impressions, Eyeing Double Duty at UNC On3"
+    },
+    {
+     "title": "Inside Bill Belichick\u2019s 6 Rings Club - The Assembly NC",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOS1hmQ2U0TW9iRGJpTnl0UkxSSFEwUW93VVJkd2hwRGFFc0xhUjlxZjdQSXZISzRNQ21zaG1yWUk5QkUzNE5CT1ludDE2ams4eVFLaDhWallnem96b2poZ09CYnJ5ZWRpb0NMVFZydmpvaTdBTXhfZjB2NTJxX2VLWXdzbjhJMVNpYUVXeG9EVjZ6b1JwMU9mVnh3aGVBekE?oc=5",
+     "source": "The Assembly NC",
+     "feed": "UNC news",
+     "published": "2026-12-17T12:30:00+00:00",
+     "snippet": "Inside Bill Belichick\u2019s 6 Rings Club The Assembly NC"
+    },
+    {
+     "title": "What UNC's Three-Game Win Streak Really Means - Sports Illustrated",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNa01BV0JIYXlLVHp5dUVZMHcxY3ctc0w2OUNfYTlmM19TTGlHMUd2cE9ibUJBYTNzOTJRUXh3NXNUMTZsazFqcHhBbVdqY3U3bkpCYkpZTEotWlFGSkJDMjZxSVppWktJRmZfSFpPckpndG53aE5HTkNCLV9oMDFSNQ?oc=5",
+     "source": "Sports Illustrated",
+     "feed": "UNC news",
+     "published": "2026-12-17T11:00:00+00:00",
+     "snippet": "What UNC's Three-Game Win Streak Really Means Sports Illustrated"
+    },
+    {
+     "title": "Carolina makes \u2018new Ivies\u2019 list for third straight year - The University of North Carolina at Chapel Hill",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPdjFuR3FuQ3dUdG1WUFFxdUgtZDZsZGpHRHJfcWNFRWJib3d2VkVRWWVCbms1WVBXU2x5N3BzNzV1OHJabmw5UWpibXh2cE16c0tCSWhXLW5NdmFrQjdHOVNkdVhhV2U1c3Y2OWhaenBfelJGdVp2MndsX3R6NGVsYVZ2LXJTOGdyOEUxUEJyZXVKWXIxd1E?oc=5",
+     "source": "The University of North Carolina at Chapel Hill",
+     "feed": "NC colleges",
+     "published": "2026-12-17T08:00:00+00:00",
+     "snippet": "Carolina makes \u2018new Ivies\u2019 list for third straight year The University of North Carolina at Chapel Hill"
+    },
+    {
+     "title": "UNC Aims to Decrease Number of Nonresident Freshmen - Inside Higher Ed",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSy02MDJQckJQZ2VlUGk1TWxKQ1I0T3NOcFVlbmZka0g2RTZqSDF4LU9Mc09rX0Qtd1FWUlVONXUtcDlmd1M2cEtLTkNRMWdzMlpBOWtGV2dqcFBkV1ViSGkyNlVnTEZLellzdnZrSUk3ckhKSkdFQjBybThQcXlGZXpRVWhMSGwwQ0plYmZ1eUNIYVhUZzRmMVVJVFZDdk1RbDkxWGU0aw?oc=5",
+     "source": "Inside Higher Ed",
+     "feed": "UNC news",
+     "published": "2026-12-17T08:00:00+00:00",
+     "snippet": "UNC Aims to Decrease Number of Nonresident Freshmen Inside Higher Ed"
+    }
+   ]
   }
  }
 }
