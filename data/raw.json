@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-24T18:42:43.742695+00:00",
+ "fetched_at": "2026-12-24T23:27:01.734608+00:00",
  "sections": {
   "immigration": {
    "title": "Immigration: EB-1 & L-1A",
@@ -212,20 +212,164 @@
    "blurb": "AI breakthroughs, model releases, and big tech moves.",
    "items": [
     {
+     "title": "AI chatbots quickly abandon safe medical advice when pushed, study finds - NPR",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNbUZjeEpvYVYwVTJvTkhVNUpNTzhCLXpwRmJIUUpMRVdFLWV6djVsMl9LdGFMRjE1b2hlQkxXY29KLUlOMWJxUEJ6bGFSTzJYdGVYN2dXMnc5ZjZZQXpJUmZzcDlBQ0xPWW5UMmFQelZiVm1KUzZFUHN0ZlFGdFRqdFozYnRPTDdjd2xVZHd2ZkFKMFY1bVM2OENVMVNxMi1IS3NFUDdQUlhPR015aGRWOUJEMmtDX1E?oc=5",
+     "source": "NPR",
+     "feed": "AI news",
+     "published": "2026-12-24T22:41:50+00:00",
+     "snippet": "AI chatbots quickly abandon safe medical advice when pushed, study finds NPR"
+    },
+    {
+     "title": "Coordinated campaign targets artificial intelligence infrastructure via Hugging Face - SC Media",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZXpFVFYwN0gwLWo2OEYzTDk4RXFmLUV5SW84Rmw3eGJDODRJQVhzWjNUMmJPdE1TVUZ6UXE4bV9NXzdVYXA2TWRYcTRGOGUtbHAzNmxRdGRDU3VGeFZaYnFSUkxBNmFKQllSZkpSZ0lubF9qQnFxdTVZSTRIdEV4NThzcUMtWUNMRWtjaHM5QVBjZnJBV3FTNTRxTlRqLTQ1OVV2djA0c2JERWhpOHIyV05sVlU?oc=5",
+     "source": "SC Media",
+     "feed": "AI news",
+     "published": "2026-12-24T22:37:23+00:00",
+     "snippet": "Coordinated campaign targets artificial intelligence infrastructure via Hugging Face SC Media"
+    },
+    {
+     "title": "Siam Legal International Highlights Cyber Resilience Steps as AI-Driven Attack Attempts Rise - Detroit Free Press",
+     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxObnFhNTBaTERLem1CTm9EWTdiTXN6N2dETHRyQk1hYmJlT2Ywa3N2ZUQwR09ISktiak9mdzJCWU0yYzhWdmRsR0thY08yZlhnRmZrZk9TM2NtZW5VTHNjN2tFRDFGek9uclNpRlNLa0FYZGtqN1pQOU5oQTNqajhGdlZKQ2pvRGpqamlOVHprSWdQWDlvSllHSWI5Yi04Smh2aDdrT1FuSFhnREhxek5pVDlrR3B6TjlJOHpwWlp2NFBnSEZCczQ2LTlHemdQdkEyemJnMjdhWDBpdw?oc=5",
+     "source": "Detroit Free Press",
+     "feed": "AI news",
+     "published": "2026-12-24T22:13:02+00:00",
+     "snippet": "Siam Legal International Highlights Cyber Resilience Steps as AI-Driven Attack Attempts Rise Detroit Free Press"
+    },
+    {
+     "title": "Trump says he will sign bill curbing China\u2019s access to U.S. AI computing chips - Spectrum News",
+     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNWl9BY2l1MXBIYmdzWjZtZ0tUNTk1dk5HUzRQTG8zN2U3dlNpMXFXaUVsT3ZpbnA4bDJnTHpzQ1lLQS1iNG5aR09CMjJaWnA3X25JWVlvc09zUU90QjRBWFNBU2VLWU9salQwRmRKQWstZHNBRHl6RGNYZm1ZYWk4YlZJUVZXc2FFZ29qWDJGTVhlUW02N1RhUGJzd1RJaXRmNUd4YzFkWVFSNC1ETDhzMmQ3a0ZxNl9hQ1JsQm82d05JMkJuc3dudVNmRDFMM0RfdFk2U0JFQ2Zzdw?oc=5",
+     "source": "Spectrum News",
+     "feed": "AI news",
+     "published": "2026-12-24T21:57:00+00:00",
+     "snippet": "Trump says he will sign bill curbing China\u2019s access to U.S. AI computing chips Spectrum News"
+    },
+    {
+     "title": "Trump will sign AI chip export control bill despite misgivings - Fox News",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOQXNhRzBteUZjQi1VUUlIdTMwZFY4aU0tMDlIVzlXUnNJN3YyLWJ6Nmhkdm5OQWdEUEZOY2FuTWhJcHdzM0d1TXFjbGFEa2xwZ3pJSXFXNlJCQTlJR0tYN09hM3dJN3RqTDdZcVp5Vkt3ano5TTROdE9LQWdONExSaTJ4MVlLNC1neG9peTVaV2ZTc3dIZl92MU9DT0ZPZl9uVnpMbkJR?oc=5",
+     "source": "Fox News",
+     "feed": "AI news",
+     "published": "2026-12-24T21:44:52+00:00",
+     "snippet": "Trump will sign AI chip export control bill despite misgivings Fox News"
+    },
+    {
+     "title": "\u2018Artificial\u2019 Offers Real Drama - WSJ",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB6b1hFX2lTeFlDWk9KUXh2dWhPS1p3N3c1RlhfMi1ZLXQ1Wlk2aHJzOHhEYm9lNDZWLUl2VmF6ZHJLTVB5YVNyMVdGTW5zY2JkbWdTYkFmb2FlQmE5UTlTcnFKbFpOc0d1Qm1fRF9RUjJGSjQ?oc=5",
+     "source": "WSJ",
+     "feed": "AI news",
+     "published": "2026-12-24T21:35:44+00:00",
+     "snippet": "\u2018Artificial\u2019 Offers Real Drama WSJ"
+    },
+    {
+     "title": "Saying Goodbye To Two Automotive Legends - Jalopnik",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPNUZHMTN4bVh6X0NwSXFIZm56UVlqTlJhUWVOeWhMdVk5NG9ULVlJMFY2OFhJc04xaWdwSmpRRnhvR043ZGI1T0NPVXQxRFBEdmttM3JzUE1hYjBaRENWVEkzV1NYdktaaHlSamVMNDRHM3VtZG45bXZaYWNDYzNvWmh3T3BldGlqdXJvZ29ORmpZSXBwOXl6Tw?oc=5",
+     "source": "Jalopnik",
+     "feed": "Tech headlines",
+     "published": "2026-12-24T21:25:00+00:00",
+     "snippet": "Saying Goodbye To Two Automotive Legends Jalopnik"
+    },
+    {
+     "title": "\u2018You\u2019re Not the Customer, You\u2019re the Product\u2019: Cornell Administrators on AI in Education - The Cornell Daily Sun",
+     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQM2FMSHZLeGx1RXFRQVRUZW1oQUlNdmFGc0wwUVI2dFlBTWo3UExhdmFzcjJ3cHF0UHVtY1UxYU85RDdnWUhZWVNVdTI3MGlTVTN3Q1U3N01fZlU2TTRabjlScjBRQ3p2OGx6X1Y5cXJ2aE1TY0VkSUFQeU5DNGNuMkNRMWpEZ0tLWjZFVTNQRktudy1DZnlueGtJeUFXVER1SXB2UUhYNWhLaWlIM1d4c05wTUxoVmJ5Vy1WVG9aeDE2eXpUbHc?oc=5",
+     "source": "The Cornell Daily Sun",
+     "feed": "AI news",
+     "published": "2026-12-24T20:48:55+00:00",
+     "snippet": "\u2018You\u2019re Not the Customer, You\u2019re the Product\u2019: Cornell Administrators on AI in Education The Cornell Daily Sun"
+    },
+    {
+     "title": "Trump says he will sign AI chip export control bill into law - upi",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQendZazhSbzJGUUxmVHlrRHZFY2w2VWZqWXJiYVN3N3VrTldSV1c3czM0aXFJdG9MdXRYemFiUHdWNGEtOEhTTlpGNktEQ3NwM1JzcGtTWll5Nk1xRmRZdTNWRU1nUTVkQk5TSXloUWstRGdSWDhmMHdtYUowSU16eTVPVDEzVGxySWZMUjhGUkJobURXT0ZuLdIBngFBVV95cUxPdElaT2pYZlhkdWZidEk1dDU3NThINGJORXpDdlRmdElCeUVJS25HY2JCS1VzSVFidG9oejNpdXdqOEdETXlIXzd3RkpQclJRVUE5RWo3dUFYZE5TdU9ZczFCREduZGJQRVZCbk1BaWtINko1RURmNUlVM0ViZWxyWmFKNnVVbFRDc3VIcGF1RlJ4VXZ6ODFBbWYyN2h6UQ?oc=5",
+     "source": "upi",
+     "feed": "AI news",
+     "published": "2026-12-24T20:27:44+00:00",
+     "snippet": "Trump says he will sign AI chip export control bill into law upi"
+    },
+    {
+     "title": "Cash or coal? Authors begin receiving settlement funds over AI theft - Colorado Public Radio",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMFI2SmMwN2dUUDQxOFV2SG5XUXF4bkpkZ21XTDh1QzFUYlN0MUR6WWRieGg4RWdJTkFYWVVrbFlkMXlCellBQ3gweTZhQWxabV9POU5vdkEyUXpkRXZ3OVl0aDA0Z2dRRmNrcWtzc2xXWldBWVJ1VXUyVldhazVWMDIwUVd0MUlF?oc=5",
+     "source": "Colorado Public Radio",
+     "feed": "AI news",
+     "published": "2026-12-24T20:03:30+00:00",
+     "snippet": "Cash or coal? Authors begin receiving settlement funds over AI theft Colorado Public Radio"
+    },
+    {
+     "title": "Sam Altman calls for creation of new federal agency for artificial intelligence - KDNL",
+     "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQMTVNR3ZLa29lSTZDdWg1aXRDYXRGVF9ZV2tNdGJ3OW9OMEdMeVdNb3ZTbjBlLUhRMjhxdkJLRkFObGJ5T3otM205QzhpcFdHWUNfN09hR1pZZjBydkppa29HSGlNc1lWaUdodEpwYk5yTW5LVFJhUUE3aWdXeXVVNTBibGdCQ1hpc1BqX21qcnUtaUQ5bzVNSENRZmNZSHhSUHNmT2tKR1JwVWl6djB5RG5CZVpZV245bW53SEhiMXYwTkZrc3NaUlZoNnJqMkVYbWNtSEk5MEI4UFdHeV9MYV80OFZXUQ?oc=5",
+     "source": "KDNL",
+     "feed": "AI news",
+     "published": "2026-12-24T19:52:03+00:00",
+     "snippet": "Sam Altman calls for creation of new federal agency for artificial intelligence KDNL"
+    },
+    {
+     "title": "Sam Altman calls for creation of new federal agency for artificial intelligence - NBC Montana",
+     "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPeDFZc1cycW9QbDdNRzBJeEhEMmpIZHRDejBQVldEUGZ0aGxCOXdROXI2NGZyZ2ZnbDgzQ05RR0dTb0lidXhvTVVPb3hwVk52T2NLN2dTZ0J6dzNLN0hNVXl2VUJ4LUp6Nm0tOC1KUV90a0E3R2RhVmR3dmFWWlNoX1RaUXpxRTY5VkNmWGpqV2FmX2VIM0R2V2VzeVVnRlkwZDRTVnUtVTVfQW42R1hqNnZ1ZjFzLTMySWNGT2I3M2J2RTNIOUJsdUg2X0w1OGZZUnd1UkpfRTIyVEQycTZ1OHBR?oc=5",
+     "source": "NBC Montana",
+     "feed": "AI news",
+     "published": "2026-12-24T19:51:16+00:00",
+     "snippet": "Sam Altman calls for creation of new federal agency for artificial intelligence NBC Montana"
+    },
+    {
+     "title": "Sam Altman calls for creation of new federal agency for artificial intelligence - 13WHAM-TV",
+     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQOWxsNmZWeXVKb0dGcEhzWU5wZ2pXYXM1b3M3MDZpTVhqQ1F4MHpjLW1zdVF0NVAySEJNUWw2MVQwVWM1TmhEM2lJM2R4R0lKem40RUtqUmxSbEtiWUFzRzhnZ2pEaFg5NDRXVUhxRF9vMS1OVllMT0p3NEF6UjVXZDRraDA2WkFoOFlhQnpLMUl4d2xGN2ZoSjZTb1d6dW5Zc2xzUXN5ODVCRWRxclBiQ3R2TGhTSkJRQzBYNVFqUE1aeWEtNjJyTVBwOVBSbVVWSS1WZW12VGZVbUVn?oc=5",
+     "source": "13WHAM-TV",
+     "feed": "AI news",
+     "published": "2026-12-24T19:44:05+00:00",
+     "snippet": "Sam Altman calls for creation of new federal agency for artificial intelligence 13WHAM-TV"
+    },
+    {
+     "title": "Ilya Sutskever's Safe Superintelligence is laying the groundwork for a commercial launch - CTech",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9NZjdJQjZMaEJyQ0w0TFphSHB2a0VNLWx6T1hLb3R0MkkxWFdWdExQNW03MVlSa0lTbWZCYVEyVXdzck1TZDFzYjd4LXh1QlN1U2hGM0FoZnItOUhIcjEwYzVKTlRJeFk?oc=5",
+     "source": "CTech",
+     "feed": "AI news",
+     "published": "2026-12-24T19:40:00+00:00",
+     "snippet": "Ilya Sutskever's Safe Superintelligence is laying the groundwork for a commercial launch CTech"
+    },
+    {
+     "title": "AI Finds 90-Second Super Mario Bros. Credits Warp Glitch - X",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9WZ2JHTThma3B4MTJOYkc4c2R0TklxWi12YTZPbjBoUG5ZV1lCcU5rYVJvU0FSYWFiNXZHODNFV3FuRXdaT1lxeHRMRlRDbUxaV1pMV0J1MA?oc=5",
+     "source": "X",
+     "feed": "Tech headlines",
+     "published": "2026-12-24T19:33:01+00:00",
+     "snippet": "AI Finds 90-Second Super Mario Bros. Credits Warp Glitch X Mario\u2019s claimed AI-assisted TAS takes a shortcut into a \u2018cheating\u2019 argument Digg \ud83e\udd2f AI just found a way to beat Super Mario Bros in under 90 SECONDS. People have been speedrunning this game for decades, and the human record is 4 minutes and..."
+    },
+    {
+     "title": "House Financial Services Committee Examines the Future of Financial Services: Innovation, Artificial Intelligence, Payments, and Consumer Protection - Consumer Finance Monitor",
+     "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPcFRRSWRxSkN3eDhZZnNQUGo0RmpfbUtNQmU3SC1ZZkM1UDhtZmJhd0g1ekROZHJnNUpyeDg4V2ZWeEFna0x6V0lCU1JNOEFDODZHRGFPak56ckdtQ0kwUjM0YXZESlZ6cjdidUhkLVRZc1FrZ01oQ0FRWlhFSzZCSzZocTByX2VHNDAwRGVVcXZjeVFZazB6aVZlcUgzeV82TWtrT0NFTnNHVGg1XzdZZ0VraWo2NWNFcjh0bmc0VktBVlozWXZYOHJCOXRZdlBwSklCRXp6d04xQ2tiTHhtTmI3eDhuODQ2VXIwQjdzVUF3YWsxNzNqYlRCLVRzaE1XQ0w4UjFxRlZqRnBFSEk2bHlJRzNxZ2tBbGNuUzc3N3Q?oc=5",
+     "source": "Consumer Finance Monitor",
+     "feed": "AI news",
+     "published": "2026-12-24T19:14:46+00:00",
+     "snippet": "House Financial Services Committee Examines the Future of Financial Services: Innovation, Artificial Intelligence, Payments, and Consumer Protection Consumer Finance Monitor"
+    },
+    {
      "title": "OpenAI Reveals What Caused Its A.I. Agents to Hold a Virtual Wedding - The New York Times",
      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPSXdueHdFZjEtZC1OS2psYmVrNktTOGZpbWtnNV9HSkoyR004VXJfTFpyVGw0Tk55a1JEcGNhNXhpWnZ4Nzlfakt5UEtnQzR3dlJINjAtRjR5eE5CT18wRnQzQ2V6MklKd0txM1pLd2RQVG5CZVQxSkVpTGRYRkJOc2pR?oc=5",
      "source": "The New York Times",
      "feed": "AI news",
-     "published": "2026-12-24T18:30:55+00:00",
+     "published": "2026-12-24T19:09:46+00:00",
      "snippet": "OpenAI Reveals What Caused Its A.I. Agents to Hold a Virtual Wedding The New York Times"
     },
     {
-     "title": "Stanley Druckenmiller Dumped Palantir Stock Earlier in the Artificial Intelligence (AI) Revolution. Here's Why He Just Bought It Back. - Yahoo Finance",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQeGU1c0J5aDZrVFdQckxoM0JPeDRFNmpDS3EyN0FjbVhiRFdJS3V5bmlNbnYtQmxVeEd6OFUybzNLZ3NkWVF6SzFDbUVDSndzTWNwM0ZWZnQtVVl1TXA1cy1jZlJtQ2YwZ05aT1BRc1JZdnVXMDFDVmsyY2l4VGdjRFI2T3lvNWRmZm4zTXpMOWdkTFhmOTdIRFZFZnl0eU9UUFZZTmExeXU0N0ly?oc=5",
-     "source": "Yahoo Finance",
+     "title": "Watch part 2 of Astartes II right now - Warhammer Community",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNTFtYm56ZEZaLXhUT3UwWmNDVXBWVHVpRTZZMnFtNHA5RDFyM3NuN3gtVk5uSWlhNFBQaEJUeTZLTGJGQlV5WXM5Zl9ZTzdGWk54Nk43ZXVDajZVeU0xV0lub1JhbzRFdGg3RldtOVhueDdkWThIcXp0R0lKaG9fZmZLclZqNFJmZTBuV19BR1pLZ292cnB0MlBpelM5ekk?oc=5",
+     "source": "Warhammer Community",
+     "feed": "Tech headlines",
+     "published": "2026-12-24T18:56:49+00:00",
+     "snippet": "Watch part 2 of Astartes II right now Warhammer Community Christmas Countdown 19 \u2013 Wallpapers from Astartes II Warhammer Community Warhammer 40k: Astartes II Premieres Today Bell of Lost Souls Astartes 2 Is Out: Where to Watch Astartes II and What Warhammer+ Costs Digital Boom Deathwatch Squad..."
+    },
+    {
+     "title": "Passkeys fix the worst modern password trend, so why do I refuse to use them? - Android Police",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOdDAzZWl6WnVPTlFYT2kxOTZvQUNVRlVnY1BPOGZsb09uSlZrN2hOVk5OVEFoSmVTdVc0eGdGejl1cm9ta3l0OXRSdWt3TnROZHBKQWxPbm1ZQnMtTjZRa2FvZHppTEFLZldpRS1faEktZVdrVjhYanVONW5hNzdGNnRTWjdYRkVGNDRlYXRUUXFfNFhwNTN0NkFqTTF3QQ?oc=5",
+     "source": "Android Police",
+     "feed": "Tech headlines",
+     "published": "2026-12-24T18:45:10+00:00",
+     "snippet": "Passkeys fix the worst modern password trend, so why do I refuse to use them? Android Police Why experts recommend using passkeys to shield yourself against cyber attacks ABC News & Headlines \u2013 Australian Broadcasting Corporation Passkeys Can Cut Login Times in Half. Why Aren't We Leading With..."
+    },
+    {
+     "title": "Not Nvidia. Not Alphabet. Why Micron May Be the Cheapest Artificial Intelligence (AI) Chip Stock Right Now - The Motley Fool",
+     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQaE5rNGtVZ0FMRzNhYUhYVDNqY2lvTkkzV3lTOU1uSm0yWTRaTlY0WE5oNFRmVlVsS09XMWpzVFFLdTVEWmhRc0Zjbk1ObUdUXzZzU015X09hNDlwWUdxTy05N19CWHc3YVBIUklUNnpRYlJoaE9jcVVxNnVqeTBhbHpYQUdFeGlxZUJvX212M2MtMVZBY3U4S0ptVG5GcHNaVmhKTUxGWHFHUDZFaW9hVEtlOS1EeU8zR0IxUmstQzg3NmNTUHRiYnN3?oc=5",
+     "source": "The Motley Fool",
      "feed": "AI news",
-     "published": "2026-12-24T18:20:02+00:00",
-     "snippet": "Stanley Druckenmiller Dumped Palantir Stock Earlier in the Artificial Intelligence (AI) Revolution. Here's Why He Just Bought It Back. Yahoo Finance"
+     "published": "2026-12-24T18:45:02+00:00",
+     "snippet": "Not Nvidia. Not Alphabet. Why Micron May Be the Cheapest Artificial Intelligence (AI) Chip Stock Right Now The Motley Fool"
     },
     {
      "title": "Sam Altman warned of the dangers of using artificial intelligence in important life decisions - www.unian.info",
@@ -244,14 +388,6 @@
      "snippet": "Stanley Druckenmiller Dumped Palantir Stock Earlier in the Artificial Intelligence (AI) Revolution. Here's Why He Just Bought It Back. The Motley Fool"
     },
     {
-     "title": "Silicon Valley tech workers turn to astrologers, psychics amid AI boom: Report - Anadolu Ajans\u0131",
-     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNYUNEeXltei0zamd2QXRPcUE3eDFpOS1BMWdia3RNaVNUNWFhRThYUW1TSElzdzA3VDN5cjA1d2hLSlZvNVlVdGpMaHNDcG9jSTdUemNvT0dpQVNtMEEzVzMwdzJPcEVKaXVXMjhjOHY1WkpMejhjTVBNUmgtdFhTeUhrbHBlOHdMd1p5NG1wN3B1dXNHc0I3UmVyRVBTc1V3UmRjemJjU0gwN1B0aE5HQ01KVlBvNWZ0d3RDZkJSczM4ZExudjk5Vnc3SnR2QQ?oc=5",
-     "source": "Anadolu Ajans\u0131",
-     "feed": "AI news",
-     "published": "2026-12-24T17:58:11+00:00",
-     "snippet": "Silicon Valley tech workers turn to astrologers, psychics amid AI boom: Report Anadolu Ajans\u0131"
-    },
-    {
      "title": "ByteDance AI Chief Set to Leave 2 Weeks After CEO Takes Over Division - PYMNTS.com",
      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSFYxTXZWaHdwb2tYcEtaTUdCWWxnUGIyOWp2TERCbVZUZ1pOSHhRNnNTRFh5STZOUEVSbUdWajdETVZLTjk5ZTd2M1BhTjNXY1FTQ1dMYW5KQk9VcGFpaEVVYVdSUlBabENsVTVxOE1IODg4MmdKbFhaZk45VDJpeWxYcng2VWNITVM5NUlrMUI3QnBUZHpWbjJWejR1MGVkbjUtaG9WcWtsYjN2d250Tmc4R1dJOEpFOTVTbg?oc=5",
      "source": "PYMNTS.com",
@@ -260,156 +396,20 @@
      "snippet": "ByteDance AI Chief Set to Leave 2 Weeks After CEO Takes Over Division PYMNTS.com"
     },
     {
-     "title": "Pentagon unveils new cyber strategy that highlights AI threats and opportunities - DefenseScoop",
-     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUFk5LXhrY1FzTGVzNi01YWJCcEZuZzYxTDhDWVBkbl9wLWZDNURGU2U2dnU4SzJaTHdZdnk2SHU4cFpwbVppTnE5akt0Nmc0T29YX1RmRl9waHVYeGtsYVFIWW5XLVdxcjVnNjc5X3BjbWp5TWVQbENRNFFXRGlEVTVtYUtmWFVCZEZn?oc=5",
-     "source": "DefenseScoop",
-     "feed": "AI news",
-     "published": "2026-12-24T17:34:19+00:00",
-     "snippet": "Pentagon unveils new cyber strategy that highlights AI threats and opportunities DefenseScoop"
-    },
-    {
-     "title": "A perfect storm for holiday cyberattacks: AI, hackers and empty offices - Politico",
+     "title": "AI cyber risks go from bad to worse for the holidays - Politico",
      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNX0plLXhLVTNqai1IcVpaOFludk1jUjN3ZHg4dW14S1Q5N1Z2WjB4SkZYdnMxX0FkNjlUbkdqR0VzejczN1AzTDYtelRqWDE1RDZjcmVuQnMwNWp5RzJsbFFsOG16bmd4Y1JpLW1vODBsOGo3LURrOHhyTTg4c0kxbUI2SmxPUnJNdmtITQ?oc=5",
      "source": "Politico",
      "feed": "AI news",
      "published": "2026-12-24T17:00:00+00:00",
-     "snippet": "A perfect storm for holiday cyberattacks: AI, hackers and empty offices Politico"
+     "snippet": "AI cyber risks go from bad to worse for the holidays Politico"
     },
     {
-     "title": "Cerebras Systems vs. IonQ: Is the AI or Quantum Computing Stock the Better Buy for 2027? - The Motley Fool",
-     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPTGZFd1lGelJvUXNaSWpqbmtGeFRWTzJLbUxDMWNUOUZtaEc5NUZSRE1xS2wyTWR3Qm9nWVNUNUgzSkxyMkx2aVhvZ3pVVVBHZFlabTRrRVVVc2pYcWROeXNlTlQ2YV9abUNpOVpRSGxHdVdOcHYyMGhQN3Uyc3ZJV0IyMmFvcm9iNERzc1NUZzR6aF9UakJrYS1ZZzFJTjd0NV9Ja3lQMU4xUll4bVduR2loenhCN1NOOHM4d09DWk9ERG1oRzRHNlJ3TURlSDZFclg1Zg?oc=5",
-     "source": "The Motley Fool",
-     "feed": "AI news",
-     "published": "2026-12-24T16:35:28+00:00",
-     "snippet": "Cerebras Systems vs. IonQ: Is the AI or Quantum Computing Stock the Better Buy for 2027? The Motley Fool"
-    },
-    {
-     "title": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann - CNBC",
-     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQnZvU29LMlo3TXBaamRzSHFvWHotZjJDTVVKRGFCdTdRc0VwNTFidVc3ZEZibUVqdVAzM0xBSVAwTUJGajQ0cDB1TEpYaEJDMWRsajRVUElwNHRfc19BckYxcGF6YUpVRkVsSDZiUHYwMXVuUzBBLUZpMFBWSldfNnFpcE9xMDlvZWV5a2YySHA1bEY2X0JBRF93dU00OEd6Zjg4RtIBqgFBVV95cUxQSEl0MXFhYy1oN2E4Q0sxLW1pZXhXRWQtNGY4SF9XNHp4RWZQTlRmZVNDRm5XUjc0VmxRZ1cwbFZLQ3pLbFdCNTJodHVIQnZ2dTBoQVVfQ1JEb21QeThNQ2c1NDJoNlJiT0RPTV8wZjc3VFcxaDlfTWlKRGdTcHJqaXBCdXBJNFNaY3hmSDU2X0ZpLUF2RjhEVXNKNHhrUV9MRTRtQ2JTSzdOZw?oc=5",
-     "source": "CNBC",
-     "feed": "AI news",
-     "published": "2026-12-24T16:34:03+00:00",
-     "snippet": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann CNBC"
-    },
-    {
-     "title": "Five Xbox Games Are Releasing Today, Including The XCOM-Inspired 'Warhounds' (December 23) - Pure Xbox",
-     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNMmRYQlJlRzFzS2JoTDNfM1FxajlSbFpjWG1QZklOdVBaQXE2N1dyWU9HT3NrN0tnci1DTi10Q3FGem9DLVhMdEx2WGtJWjZzVlVHb2xQcF9FN2xDQ3lDbXNpYjYzLVJMUTI0b09rQVRSN2ljVi11T3NJT1dqenZVRlNXeGVvbWdFV3dxZlJ4Wlk4SVJRZlJYS3htcEVkWGkybDlkNi1UU19OVklSRGdlNmxvNVhhbldrY2lEbldKWjg?oc=5",
-     "source": "Pure Xbox",
+     "title": "Dan Amrich's Top 10 Games That He Played in 2026 Primarily Because They Worked Well During His Train Commute - Giant Bomb",
+     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPQk4ydDE0LW9OU3g2anozSE5QLVk2TVg5ZUpuemFTOEx3TERUVTN6YkRwaTNqcF95SkN6aWc1NHd1M2twRTlpUjZFNkswd0ttdjBBbndSeGlhSjNTbkE1UVdWTnk5SzVMVmpWcld6RWpMQTRYbUNqVy1vTEh2MXh4TmVzeDFSUFhSbE1jVTJwNU9FZ25zOVNCM2JlR2ZSNDMwaHVCVGJ0T0MtVXBTRVlNSGF6N1BMdU01X3JXRm9oMzY3dlp1d1d4OUpNVXNHaV9TYU5BMw?oc=5",
+     "source": "Giant Bomb",
      "feed": "Tech headlines",
-     "published": "2026-12-24T16:25:00+00:00",
-     "snippet": "Five Xbox Games Are Releasing Today, Including The XCOM-Inspired 'Warhounds' (December 23) Pure Xbox Next Week on XBOX: New Games for December 21 to 25 XBOX Wire Tactical Strategy Game Warhounds Arrives on Xbox Consoles for Holiday Lineup \uc7ac\uacbd\uc77c\ubcf4 Out this week: Warhounds, DungeonBox, Cast n Chill,..."
-    },
-    {
-     "title": "Sea of Stars: Sunset Edition is free to claim on Epic Games Store today - Neowin",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQUGk2QWVQMjBTa01iYkdreHRRNC1oMzJ1QmtrWm96MUZfVWhjM0xnUHJXWGZzU1VaVGJKVkNyc0x1a25JYmM4MVFGWHVrOTFad0ZlakQxZVVNV0ZoSXFzeTZPcGM1Nlc4aXVScndmeHVEa3RnR3FZM2R6YlgwNWVuNVJLZ2NnRlh3UjFiUV9YUnl4LUVZcTFEYy0xZDZtNWhz?oc=5",
-     "source": "Neowin",
-     "feed": "Tech headlines",
-     "published": "2026-12-24T16:19:55+00:00",
-     "snippet": "Sea of Stars: Sunset Edition is free to claim on Epic Games Store today Neowin 2026 Christmas Eve mystery free game on Epic Games Store happens to be an acclaimed RPG Notebookcheck Epic Games Store Makes 87-Rated RPG Free for December 24 ComicBook.com Epic Games Store Mystery Games: All 6 Free So..."
-    },
-    {
-     "title": "Letters: Keep AI out of data | DeSantis\u2019 tenure | Reporters in danger - Orlando Sentinel",
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOa3Z3ejZYbDVLRnBVTlJEOEI4bUFzd0dUbzVNenF3eEN1cDg4RnBWTFJFZXlkb0d6MG5Uc2hpaVdjeW13SnAzcEhqNFpudVdNeHR1ckp6TlFCYTBjVUZQdVp0Sm1zdDFkdTRrTWsyem82bFZ5b0hjcExEbHlsTnJFOFZJZzZqc1dmM2JEUG43YzZ0bkRSRzgxbUJjM1ZUYzhndHQ2dVlpX01JZkU?oc=5",
-     "source": "Orlando Sentinel",
-     "feed": "AI news",
-     "published": "2026-12-24T16:15:51+00:00",
-     "snippet": "Letters: Keep AI out of data | DeSantis\u2019 tenure | Reporters in danger Orlando Sentinel"
-    },
-    {
-     "title": "PaperCut Warns of AI-Generated Attacks Targeting Internet-Facing NG/MF Servers - The Hacker News",
-     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQTzVFeEljRTh3NlpTbzZqcWdfem5BVWxmajRLNEJQQVZYbHdWSmtOOHMxZlZRTEVaUVBmaHZUTmZObDFRSDBXWmpYOU5VMXEzRmVrb1ZFX2xBTUI0VjF0VkwtN3lGTlF2a3JpaDJ4eFZnWFJ1c0EwSnUydFVjaWxGaE1tRQ?oc=5",
-     "source": "The Hacker News",
-     "feed": "AI news",
-     "published": "2026-12-24T16:02:00+00:00",
-     "snippet": "PaperCut Warns of AI-Generated Attacks Targeting Internet-Facing NG/MF Servers The Hacker News"
-    },
-    {
-     "title": "Should you trust artificial intelligence to choose your next wine? - Yakima Herald-Republic",
-     "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQYUg2Wko3cG8wVDR6RG1ydWlaeFE2MWxqWDFUMlRSQ2RGMHVTUVN0VUExaVk1SXFVTFJ6MzZhYm5mSXp1VGpmMF9TcUtLRHFxSGQwZVBOUWJRUUs4aVotTGFDY19OMWVGSkJJWGQ3aEpsLVRIejVaSjFsLXpCNUZ5dkZqTF9pb1hpbHBUa3Z0enFraFZBeEFrdDNEYVZUTTNxNENucmgwZzFhMGVKOUc0dlFscGdWdXh0WDNTd1g2U01aLW1kcGRpZDk3MmFNdUxOVnQ3Y1hmaXVWTEI5eXpubjFxdDhRZ3NtNGt2aUtZXzPSAfYBQVVfeXFMUGxmTTRzOG11U2k5RTJrYlBLUWY5Q1Q3WUprTS1GX1pXck9Dc0tjd1Nna2tFM09Fc0trUXl5eWZWQXFtWXItMlducElUV0NsZ1hzT1gtZzEzM1JYTm4tXzcxLXdPY3dHZUdZU2lDcVUzV21XUWdwTmgwSEZkaUg5WGQ3NDluTUpQbmlRRUpIRTYyak95NnpwOUJOYk1LVzlzRWR6X1htaGE4X0dlQS1pT01PdWVlMzl2dHlFVEtyVDVNbHF5dzVyaW54S182V1VaVEdZWXhBQlJjNi1PcU0tRlFUQnV0T2x4MFlIX2h6aVR2aFIzR19n?oc=5",
-     "source": "Yakima Herald-Republic",
-     "feed": "AI news",
-     "published": "2026-12-24T16:00:00+00:00",
-     "snippet": "Should you trust artificial intelligence to choose your next wine? Yakima Herald-Republic"
-    },
-    {
-     "title": "CEOs\u2019 Addiction to AI Chatbots Is Even Worse Than You Thought - Futurism",
-     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1PR3ZjZ25DSkV2Q05JeUl4WGJMQlV5emp1UHEwRThjYVhJUmYwWko5cVJPR29rNTlNOEJkLUtoRHpFZEZvVkhMQWttNUhzbHhnZXc4b2NLRlRJSDlydE5pTkxzcFZ2RHpYZGt6N0ZSX3RFSWRSTjdZ?oc=5",
-     "source": "Futurism",
-     "feed": "AI news",
-     "published": "2026-12-24T15:52:54+00:00",
-     "snippet": "CEOs\u2019 Addiction to AI Chatbots Is Even Worse Than You Thought Futurism"
-    },
-    {
-     "title": "466-Mile 2021 Mercedes-AMG GT Black Series on Bring a Trailer: Lot 281,291, 720 HP - stupidDOPE",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQX0FfOWN3Ulp3a0xkSG56a3A2YkVWSjRJRTdtTlZuaFFXX2x3WVFBMG02NW9RN0VUUm1TaFhUN1RrT3Y4S3laeGt0U3dXMG1ZS3ZyV19vOXJhanVDUUdyWEdkNk1YOUlJa01LTzc0bDNMNVpabThRY2JwbHRNMTJMbkE5N01RajFhS0xzSDNYS1BWZTNnd1pyb25ocjBkNmYwaXlzbHUtNm0?oc=5",
-     "source": "stupidDOPE",
-     "feed": "Tech headlines",
-     "published": "2026-12-24T15:37:55+00:00",
-     "snippet": "466-Mile 2021 Mercedes-AMG GT Black Series on Bring a Trailer: Lot 281,291, 720 HP stupidDOPE"
-    },
-    {
-     "title": "Worried about artificial intelligence? A Georgia Tech expert talks AI threats - Georgia Public Broadcasting",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNT09fV1d2SzJLcW9teFJBZHdtNlBEbDFOMTRiWjdEeXB5UDNPVFZVWkxQZmJWYThCZmFvMlhCbUJYSDUtR1RxcWZodEpLamtXZXd5MDJ0UGpXdHdkMjRIemR4MzRxcHJLZEVSaWR1dDdudVMwMjNFTkVEOGg0RzFPS29vSG8zVDJHWWZMZ0hZRWtub3RzS3A0eEplaGNjcllBV09sTEpSOTBITlBmVjlj?oc=5",
-     "source": "Georgia Public Broadcasting",
-     "feed": "AI news",
-     "published": "2026-12-24T15:03:00+00:00",
-     "snippet": "Worried about artificial intelligence? A Georgia Tech expert talks AI threats Georgia Public Broadcasting"
-    },
-    {
-     "title": "Only One New Movie Captures the Delicious Truth About Tech Gurus Like Elon Musk and Sam Altman. - Slate",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxONEp4bjdZWExjcWNPWm5mVkU5QlRsOU1VZVhsb0lybTNCRU5IM0NsQnczcFFmQTNMRXJkZy1qclh4MmZ1MUJzY2NJLXdZQlVuY3dsOGhFN09iS2p4U2gyY2FHMl9JTkpoTXRHaTRyekNGemN4bjg4enBqTThub2Q0bnR4eHFqZ1RWbTd3aXVmY2RMWF8tZjd4LTlwb2g?oc=5",
-     "source": "Slate",
-     "feed": "AI news",
-     "published": "2026-12-24T15:00:00+00:00",
-     "snippet": "Only One New Movie Captures the Delicious Truth About Tech Gurus Like Elon Musk and Sam Altman. Slate"
-    },
-    {
-     "title": "VOTE: Do you think humans are losing control of AI? - The National Desk",
-     "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxNNzlaRXF1QUtVRUduU0p5VG9hd2J5Vi1FZzN3cXozd08waFl1azJhbVVZUktQT0FXLXZOZXdCYkZJcGJKVzVFWGcxOXBuTG1Ma3Q3cTZtQWk2ME10MXozeUc0bVhabkpZeV9kVHdBZW9za01WRXl2eVFQSTkwb1ZkUkVrbEkyQkRtdWFGMVdTTVQwMXpzbmtLb0lQaTZiNHltcndnTldzbFZQR202VVQ3QmdGUTVhS3JEQnFlMkFJZ2tkb0o2Mjk0NzI2TnIyVmhpNElFOG9SdE80ckNCbUlQLW1VeV9POUxzcTBMOVFiOFlfVnJlTG1IWFk5LWF2Z3BJckRQWnRycnZUcHZWRGdGV1NzMGZOcm84Z1YtQg?oc=5",
-     "source": "The National Desk",
-     "feed": "AI news",
-     "published": "2026-12-24T14:59:11+00:00",
-     "snippet": "VOTE: Do you think humans are losing control of AI? The National Desk"
-    },
-    {
-     "title": "Microsoft confirms Native NVMe driver for Windows 11 - VideoCardz.com",
-     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQdENJOVRyQXVmaFh4RDc5STZEUVNlQU1PQlVTYTBLQUJ0ckVfMGF2SHBodXZzS1pUNWx1YUpaOU5NYTY5LWpfSHhOSWhyam56d2dDTk83bFF3b3NRcUtaVEJWdF9DM2l4bW5qRUZETk5fbUhKd2U4TVBabGgxSmFiYW82MXZ3d2M?oc=5",
-     "source": "VideoCardz.com",
-     "feed": "Tech headlines",
-     "published": "2026-12-24T14:15:58+00:00",
-     "snippet": "Microsoft confirms Native NVMe driver for Windows 11 VideoCardz.com Microsoft to bring native NVMe driver to Windows 11, dramatically improving SSD performance and reducing CPU usage \u2014 new driver ships alongside improvements for SLC drives to Windows Insiders Tom's Hardware Windows 11 27H2 getting..."
-    },
-    {
-     "title": "SMX Takes Artificial Intelligence Beyond the Digital World and Into American Industry - The Detroit News",
-     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOeDhFdUJmMzZsbm5FaEM5WXJaRktGWk01azU4bkllUDdxZ3FVdjlqa19tSU5JZ0hWdlhkTkljdkwzdTBBMUdlVlcyNXZFSG1ZOGcxQURlLTFzOHpNQmZMd2RCVFgydkM1MnhrZVZUNmlhZWlxT2lQMUZCWmtNanlOSC1KRkpJY0hXcW5KZzdXZTNFdFJSd1g3ZkhIZzZFRElvZTFyZWw0OWJaNS1wUURUMmFZa3FoYi0zaEY0WldwRmNucGowYVJqV0ttYy1COTVrTHpvLTkxSkI?oc=5",
-     "source": "The Detroit News",
-     "feed": "AI news",
-     "published": "2026-12-24T14:12:03+00:00",
-     "snippet": "SMX Takes Artificial Intelligence Beyond the Digital World and Into American Industry The Detroit News"
-    },
-    {
-     "title": "HOMETOWN HEALTH: Doctors could soon detect through AI whether a person is lonely - WDBJ7",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPT29Gd2I4UmxZVzVCV2E0SkU2Z282cGxBYks3ZEdFd3JTdnRPOGdnTTZqdjZfcFJLTFl1WlpVemVweVZNNVVYbHo2Sm0xMjdmT1dMTXJTY24xd29xQ3J6eHlSMEZ6bFdNMmlPM1ZYenRmVkpiZ0FUNG92b0QzYWlmVzdfYm1veDVxc1ZqdHVlMUgyazFTaVgwVi1wbERGa1g2ak5QczlpY2ZvVzlGYmpDadIBxAFBVV95cUxOZjdmT1FlZVdQanVBYzhYQXV1eWNTcmF0QUFnN1BrUm45cVhYQmdUVC1ZZXpCNWU2VFNEVnJ2c0dTRGhoRDZXa0dtSVl3M3FzVTJrNzVXZzhyY3NSNXBKOHNuVXpDeVl0WkRGeGtTWHBvTWd2MkdfTktxdXAxRmZCajVoaHNwcU1zTUNld1hrT2NrQUI4Qk9jelBta2ltZHFKRUpfQWs4Ymphd3YwRGFWUzBMQXhCSmZ1WWNxcjhJd2xQVHd5?oc=5",
-     "source": "WDBJ7",
-     "feed": "AI news",
-     "published": "2026-12-24T14:11:00+00:00",
-     "snippet": "HOMETOWN HEALTH: Doctors could soon detect through AI whether a person is lonely WDBJ7"
-    },
-    {
-     "title": "Billionaire Bill Ackman Has $4.2 Billion Invested in These 2 No-Brainer Artificial Intelligence (AI) Stocks - The Motley Fool",
-     "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPTmNZckZJQ05aRUFFT0JPTzlvUjdwWE1NeS1uckVweDlnTEk4X20zSGhscDFJa1lLWEdZS2lhcXlIX3hlcTBVSVpkLVlYN185SE5EcVNNZXhlWXFlWlRVd0xGY2JhSU9FdVluelAwNWlHaE82cXFxcEs4WDRocVdGVXhJNGZKcDZVaV92YlFJazd2X0NYT1dWYm01d0pYLXAzdzVBeGF5a09GVFJrRE51UnhDZzZLckVBTUdVZmo1TktxbTBrVkFQYnJqQnNrOFFwVFNWanBiZzRzRmg3WkVQU01VR1k?oc=5",
-     "source": "The Motley Fool",
-     "feed": "AI news",
-     "published": "2026-12-24T14:00:02+00:00",
-     "snippet": "Billionaire Bill Ackman Has $4.2 Billion Invested in These 2 No-Brainer Artificial Intelligence (AI) Stocks The Motley Fool"
-    },
-    {
-     "title": "Istanbul-based think tank addresses role of AI in higher education | Daily Sabah - Daily Sabah",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNYUlfT0JJclJFa05zcEpRdGRiVUY5SHBsbGhrYUsyclR1UDBoNFFveGFOWlVlaWRUVkQyS01mTnQ0Y1hOQU80R191M2hGOFl5LTI4XzlLOFB4NGptbWtyS0JrRlp4bmc3dzRRbHc3N1BJSHZWcEdsN1d6Q0wzQVVFRVE4dWNTaEZ0Yy13emw5RE1hU0J0TVFjWURsNENGTTQzOF9FX2JGVzJubzFQb2VDWdIBtgFBVV95cUxQREllYjFhN0tUUjQ0ZU5GOXlWZjU3eXpEQTF3VUlZekQ5VUlXNzdOOVZsTWJKMGdzNXcycldKb2VxckZGRlhDS3o4Y282YXg0cmJwN3JHam0wS0tFWl94d0NvdjFMelJJX3MtUmlFQXI0TWRVdkxHUkRQajZxcDcydUhncHF4NDVPZGhmcWVGRUVuSGxza21heDNBbmNxVmFPeml2c1E2TEEtNWtEWTYxSzJJRnVSdw?oc=5",
-     "source": "Daily Sabah",
-     "feed": "AI news",
-     "published": "2026-12-24T13:52:03+00:00",
-     "snippet": "Istanbul-based think tank addresses role of AI in higher education | Daily Sabah Daily Sabah"
+     "published": "2026-12-24T17:00:00+00:00",
+     "snippet": "Dan Amrich's Top 10 Games That He Played in 2026 Primarily Because They Worked Well During His Train Commute Giant Bomb The 20 best video games of 2026 The Guardian Ars Technica\u2019s top video games of 2026 Ars Technica Abby Russell's Top 10 Games of 2026 Giant Bomb Wccftech\u2019s Best Shooter Games of..."
     }
    ]
   },
@@ -417,6 +417,166 @@
    "title": "US Markets",
    "blurb": "US stocks, trending tickers, ETFs, mutual funds, and what big funds are buying.",
    "items": [
+    {
+     "title": "Wall Street ends higher on Christmas Eve on trade optimism, megacap gains By Reuters - Investing.com",
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOS2NYOF9CNkw2WG9uV2d4NmhtcGZCdW9QSkppZWkwcnk4eHJuU3U3QVVuSW40NkptRW5UeGlkNTJWeHJpdHY2X2VJMTdGa3NrSzdMRXVyV0tnYkJYcjUwYkZ1THZFWmFSV0ZDVF9wd0pidTlpMW9CdDk4YlI1VUdLRzRFTHFDS3p6dGNWNUhnVHB4V1RZQXBNM3o5QzVzbXd6SU1kOUVtUEx4eG1TREU2dU0xSFVPbUVmeDlzZllLTXRyUQ?oc=5",
+     "source": "Investing.com",
+     "feed": "Market news",
+     "published": "2026-12-24T22:13:07+00:00",
+     "snippet": "Wall Street ends higher on Christmas Eve on trade optimism, megacap gains By Reuters Investing.com"
+    },
+    {
+     "title": "Stock Market Today, Dec. 24: USA Rare Earth Rises as U.S.-China Trade Remains in Focus - The Motley Fool",
+     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQTV9QSjcybVA0ZnY4dm9fNkJ2MHhTMEktMDJrRk8zYkRWZkd3cXZpODY3VWlwcjFuMEJMWExFZG1NS3Z0cnFiRlVOb0pXMzhMdHY1TXJDUGRtSzZUMmhFb01EekNmU2lndzd4ZERqa1JvcWNYWW9hOXl1a1hmMktXQVQzQWhSRl9Lb3UyZ1l0ZVlKeWNoSTJ6NUpnZDRrQkFzbGEtX1o1bUdrZHNQMFlvbHo1Umk0UXNORWxHT18xOWRIMXhxRnhqaVIybWM2NjZkMjhjZlc2Y0VuS2M?oc=5",
+     "source": "The Motley Fool",
+     "feed": "Market news",
+     "published": "2026-12-24T21:58:29+00:00",
+     "snippet": "Stock Market Today, Dec. 24: USA Rare Earth Rises as U.S.-China Trade Remains in Focus The Motley Fool"
+    },
+    {
+     "title": "Wall Street ends higher on Christmas Eve on trade optimism, megacap gains - Reuters",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOR3ZJV0FWVFd5VzAtN3EtRV8tTllKZkNSTmF5OHFMbkp4eVc5bUJLNGhLTWlzNVh1UXNXbUZsM0R3VEd2NTZ1SlNtMlZZN0FsNi11M2JyZjJoT21sZ1F0OXJTSVJ3MDE3MFd6S09fczFXa0c3dGxVeEN0bjhhYTQ2dUItczU3a0FvTUlJckFSR09GRUFIZ3J3Q2dhRk9xU1VKZnJWRjlETENIbzBCYXZlR2JPbw?oc=5",
+     "source": "Reuters",
+     "feed": "Market news",
+     "published": "2026-12-24T21:39:47+00:00",
+     "snippet": "Wall Street ends higher on Christmas Eve on trade optimism, megacap gains Reuters"
+    },
+    {
+     "title": "Stock Market Today, Dec. 24: Stocks Keep Climbing as Easing Trade Tensions Fuel a Santa Claus Rally - The Motley Fool",
+     "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPeXRvU3c2Vy12bENlWmlFWDlSelNEZjRJVm9CRWhqZXlHZHBGWURpbGpCYjhsRXM4SlRXWTR1LUl4MlZaRzAyWXUxbXZTQnF4OGQ4Ym1lRC1XZFdDa2E5TmQyR216dWc4WjFuX3pvNUZfcmkzZmQtdHZPWGFGcnRwY1RKZER2cWdxWEtqOGNOR0ZISW9UZjZHSWFFMUxUN21Ed3FiRk9MOTFCVExWVDBSVG5pQmtybzFGdWZsblFvR1NRNW9LRkpWdjU5QjExVGw0T2hsbmp2LThqQ3dFMVZ0MlVsTjM0ck1leWhyMktB?oc=5",
+     "source": "The Motley Fool",
+     "feed": "Market news",
+     "published": "2026-12-24T21:37:02+00:00",
+     "snippet": "Stock Market Today, Dec. 24: Stocks Keep Climbing as Easing Trade Tensions Fuel a Santa Claus Rally The Motley Fool"
+    },
+    {
+     "title": "3 Trending Stocks Analysts Are Watching Today and Why, Dec. 24 - Yahoo Finance",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNVUV3Ti1rX2NWTG9PWXN3ODRMakJZck5XakVrWGdIQWxOWW5GUWsxNm9xTWh4SEFWcmFPcUFLSFFQZ3VrcjNRVkg5dnlXZU9POTliVjh2YW5ndjBBLTMyS0RZQ05PN0RZQ1NVcTNRZV9XVUg5UHBOWHF1VlpBRUhhbjZ4bEViZXNaVTZtM0F0dkMwXzFnMDZnbzJFWFhoaUJFbVE?oc=5",
+     "source": "Yahoo Finance",
+     "feed": "Trending stocks",
+     "published": "2026-12-24T21:34:34+00:00",
+     "snippet": "3 Trending Stocks Analysts Are Watching Today and Why, Dec. 24 Yahoo Finance"
+    },
+    {
+     "title": "Is the stock market open on Christmas? Will the post office deliver mail? - MarketWatch",
+     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQX0luLXNkeVJYZkdGcnEzckF4SVdIQVFsVW02Tm9PRkcwWDM2d1locXZXd2JIVUJSOXlLV0JBWXlVbjFNR3NqUUpybUxFQTdBQWltN3RSNE1DMXBLWVlxdGRubUQxWnNxMURlUWlxaC0wQl9WdThRVmZGeWk5MVc1OWctUDJtUDJuTjN5anZ0VWxEM1k0UFQzd1ROQWhOSld3RVZ1RjFwNHQtRkRCVGMxblA2eFZjWUdRR216Y1FaNFB1SVBBSnFZcVR1NA?oc=5",
+     "source": "MarketWatch",
+     "feed": "Market news",
+     "published": "2026-12-24T21:00:00+00:00",
+     "snippet": "Is the stock market open on Christmas? Will the post office deliver mail? MarketWatch"
+    },
+    {
+     "title": "US Stocks Close Higher in a Short Christmas Eve Session - StockTitan",
+     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQQ012VHM5QXlha0pnVm1BZFhjbnhFZlFFR2FtM0t0N1cyc1JpNmhrbnhYUUc2dGNHTk9CWk9fLXVHVmNMV3NlZnk0MlBmOHBaaE5yTldmMjI5MmQ5dGlGcWVib0lLQWZZNjZaZ2JMMEtVNkNPX1NMbkdQVVZEN01Sdk53?oc=5",
+     "source": "StockTitan",
+     "feed": "Market news",
+     "published": "2026-12-24T20:38:05+00:00",
+     "snippet": "US Stocks Close Higher in a Short Christmas Eve Session StockTitan"
+    },
+    {
+     "title": "The Stock Market's 3 Biggest Risks Heading Into 2027 -- and How Investors Can Prepare - The Globe and Mail",
+     "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNZUpCNzc3dFA3dEJMNWdiNjk1SEpiR3FsNU9pU29hd25ldWpMZzY2RnFnM3VFZDJjcTlKVk5YVGhwUmJpWUxYVkRNel82RU41S29ja1ZOdVpJX1hJQnM2Z1ZyY0xVUTdRN1ZVS05reDdJTS1XUWh1bFRzZXJLZTJ6RUJGLWV5bFB1d0tmakhzaDFBa3FmQVZKcUNBaWtRMFZGeUNHZVBnN1EzclBEeXRaalBqdGlhNU5jNF82YkE2Yl9fbmVaZjFNZm1FTVdpaFNIdk9GUG1iVl9BVmtKc1VSdUplSS1GWnZZakxtZzd0YUJaOWM0T2RpS3JB?oc=5",
+     "source": "The Globe and Mail",
+     "feed": "Market news",
+     "published": "2026-12-24T20:10:25+00:00",
+     "snippet": "The Stock Market's 3 Biggest Risks Heading Into 2027 -- and How Investors Can Prepare The Globe and Mail"
+    },
+    {
+     "title": "Stock Market Today: S&P 500 Gains 1.8% This Week as Chip Stocks Lose 4.4% - Coinpaper",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPR00yeGRkSjM0QzU1d0VaX3NqalZ3NmdvQTdxTHZJN3lyZXJRZmFNN2RMLU1lUmY0UHFUNGlfVnJlZ1k5MHFGb1c1cWJ1QUc1RmtYek1BMUVaejFBV1VYb1h0c0tHNFdNOV9lV0pCWnR5ZUJuTk42VDNVeFg0a3M5Vnd2M3EwakNlcTZFRjFDbUxFaktXTmdtU1NLcmJjMG14QnpoVQ?oc=5",
+     "source": "Coinpaper",
+     "feed": "Market news",
+     "published": "2026-12-24T20:07:57+00:00",
+     "snippet": "Stock Market Today: S&P 500 Gains 1.8% This Week as Chip Stocks Lose 4.4% Coinpaper"
+    },
+    {
+     "title": "Today's US Session Stock Market Movers: SGLY and CLRB Lead Gainers, AXG and MIRA Lead Losers - ChartMill",
+     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQTGl1alVBNndtd3FYTTYtbUxhN3FnRDBIS0dHa0xQYmhOMFdqdlA4aFlYTUI5cmNudFRWRUVyWE9JX2xNeWlWMk1zeEoyUEN5YXZoek1OM1dNSER6emVnbU5EVGJUeGVSY1RHajVtbE5FbzJDZGZtZW11T2VyVVJ0VUlaSXF4eVFScGVXY3RoMWx5VjYwaWNKd1ZHeUowcGk2QnFyLTVVS1pWTHRCM20xd193aGZZTlVkTlJGcTRFZ181Y1hnZkFRYmFKLW1FdFhZM3E0U1dVX3A?oc=5",
+     "source": "ChartMill",
+     "feed": "Market news",
+     "published": "2026-12-24T20:00:18+00:00",
+     "snippet": "Today's US Session Stock Market Movers: SGLY and CLRB Lead Gainers, AXG and MIRA Lead Losers ChartMill"
+    },
+    {
+     "title": "The Stock Market's 3 Biggest Risks Heading Into 2027 -- and How Investors Can Prepare - The Motley Fool",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNenZFbE5pY05EWmllUGFhb0s2UlJWdGk5M0hSbkh4ZGNxNE54c3NxSHk1NmVTbllsQWlYUi12WURsVkRyczNhVUlsWmxxSm93Zjhyc2xpSzlsUHJzcy1oMGZxSV9Oc0pLWUdHMnZmSzAzRXBmSFlkb0hCd0lraVFRdUxmbFpnamNIYTZoR3NhZGxVX3NfaER2TkM0RjRwM3QtdzFLMWRYVkhiZTlISVViR3Jib2pVOWQ4WXJoTnl5VUIwOUk?oc=5",
+     "source": "The Motley Fool",
+     "feed": "Market news",
+     "published": "2026-12-24T19:50:01+00:00",
+     "snippet": "The Stock Market's 3 Biggest Risks Heading Into 2027 -- and How Investors Can Prepare The Motley Fool"
+    },
+    {
+     "title": "Wall Street higher, dollar dips as Trump to sign chip crackdown - Reuters",
+     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5xUTFCaXFpbEhvRjl1TjE1MGR3c2tRVm5IeFlIaVctanoxbk1rYlBsVXYtcnUyWnBwbGJrUXlVb1hmMnU5MUZ2UWlJRXl3d0lDYWFTQXNaeDVqY2d2RTlyWDAwV0Y0aDlrYUJPWHZfeWRsbGptRzJzUy1pWQ?oc=5",
+     "source": "Reuters",
+     "feed": "Market news",
+     "published": "2026-12-24T19:41:31+00:00",
+     "snippet": "Wall Street higher, dollar dips as Trump to sign chip crackdown Reuters"
+    },
+    {
+     "title": "Why Is the US Stock Market Rising Today? Dow Jumps 430 Points as Santa Claus Rally Begins - Stocks Down Under",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPU19xaDk5THlTVkI2WThuSFpaakJtYmUwVUpoQkNXQ0xKRFZWaGU1M2pJN055bVNhdzJ3Rk5kM0o1OWE3a3lUWk5TcEYxQVFaZXIwUHZERWVPWmZUZ0xSTXpXREk4UTl5cWtScG9NeXVnX1lFQjRBZXlWVVVHWEI3cg?oc=5",
+     "source": "Stocks Down Under",
+     "feed": "Market news",
+     "published": "2026-12-24T19:20:37+00:00",
+     "snippet": "Why Is the US Stock Market Rising Today? Dow Jumps 430 Points as Santa Claus Rally Begins Stocks Down Under"
+    },
+    {
+     "title": "US Stock Market today: Christmas cheers Wall Street as S&P 500, Nasdaq, Dow Jones jump ahead of holiday pe - The Economic Times",
+     "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPakFtdjNvRVJvQnhvWE8zSlpsSW1IdkRXTWxnZE5Vd3BXd0h6bWE5Z0dPaXBlck1DNGJxZzZnUC13NG5RV0VfQVM5SDE5QjIxcnJpcFdLRnZES2NmVlBrUkhpZHB4VWIxT2VSbjMycll4anJhNFo4YkZYWFFGRjhqZXBEdUNnNHM3TlJNcU9LbVVDWU82UHR4TDJDTkhNYXFyeFo5LW5tZ25HZERHMkRWTFh4U09FbGJobW05UDBuOW1WWmtwU0JSc2NSODRVRTFjSTBLUFlmYmlnN1dQVEJ4YlZxbm1DdkpkbjgzR0syRC1rTW1EMXA3VnNwSEV3TDJreEVJYzBR0gGLAkFVX3lxTE5YeldWX0pBSFlhVmFBcC1fU1VySllpYzlRcThkYUdmc0hqMVZxTUt1c1JZVTg3aDZ2WHhvemFrTEdWQ0pMRDdYZU9XZ2lWQi0zajktWDdvRDlUbVp0blJsVjhGOEsxd0FqaXNjb1Z4VEZ1WWV1R1MxTmh5TUFVRlpSY2MwUTFlTG5DN0s5YmN6SUtMdXlmTWliTFlyck1pbDVydFB1TDY4SjlIOEpVNFdYU2lGYmo4cXdGY0hTV3NiR1NGdFgtbDFoYmowOVlpazRiWldiaTBidjZrNHJxZklmRlR0RzFReXRsMjVvWUpUdnlyX1FCT0ZUYnFzaFRvOW5wUWhYem1yTHZraw?oc=5",
+     "source": "The Economic Times",
+     "feed": "Market news",
+     "published": "2026-12-24T19:15:39+00:00",
+     "snippet": "US Stock Market today: Christmas cheers Wall Street as S&P 500, Nasdaq, Dow Jones jump ahead of holiday pe The Economic Times"
+    },
+    {
+     "title": "Stocks Climb on Tech Strength and Easing US-China Trade Tensions - Nasdaq",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOX1gwRjdCQ3lpZDBOdVFYbGxuWHhpdThqaUtINmVCTnF5V2wtZDJBbVZJQlRhbDQ4bzFDcGJpa0dXb0VONzhxWEZ5Zm1GOUJlbGoyNGtrbGN2Vm84eXNxV0hpeEttNDFHLTFueTdjNUVwczJCOHhIU29KTW9rQ3lQa2xEcnRUTUEyc19DVUNrRzR6NE5sbDRaNQ?oc=5",
+     "source": "Nasdaq",
+     "feed": "Market news",
+     "published": "2026-12-24T19:02:00+00:00",
+     "snippet": "Stocks Climb on Tech Strength and Easing US-China Trade Tensions Nasdaq"
+    },
+    {
+     "title": "Markets News, Dec. 24, 2026: Stocks End Day Higher, Finish Week With Gains - Investopedia",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZmhKM0hYcVl0eUFmdHpGeW90Nk53LU5wT1hCczVCYlBBUDFpNFRVYnRrd2ZpamttWm5rdlZxcmw2aF9ZS2dIX2ZRSXBZX05YWVkwZ04wVHQ0QUxyNl9wNDNrRlhJdFN1Mjh2MXNXNVMtdV9jWjg2UDFWRlpSNzl0bFVEYzVPemJLUW5iWFA5M3pjYTVpbGxuTXZn?oc=5",
+     "source": "Investopedia",
+     "feed": "Market news",
+     "published": "2026-12-24T19:01:06+00:00",
+     "snippet": "Markets News, Dec. 24, 2026: Stocks End Day Higher, Finish Week With Gains Investopedia"
+    },
+    {
+     "title": "US stocks rise to the finish of a second straight winning week - AP News",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMFlxRDlZMjlOSjdmR05KaGtfVnFBdE50bFl3dWZmNlhsVlE3elhLOTBzRUhjazZkS3lNemREOWllTzhBeFdSWFU3d24xWUdsMHNqaWVhMkJqa3FEeGJaUGxyRVRLY3NVTml1Q0RYQjc1TUJMRHJkcWFsNW5hckdsbTRrNFh3bl9sRk1JbjY3ay1YOTMzU3FOMG03eTlEYmM?oc=5",
+     "source": "AP News",
+     "feed": "Market news",
+     "published": "2026-12-24T18:56:00+00:00",
+     "snippet": "US stocks rise to the finish of a second straight winning week AP News"
+    },
+    {
+     "title": "Wall Street closed positive ahead of Christmas break on trade optimism - Global News",
+     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE4tYlVoOHdteXZxZUtrTWRqTXFiTnJrd0FNT0daLXllcElENy1tamdLZ2s4RFBuTkJqd0FEU0wwTVBlTzVsZFpwZzlTOVNSMjJwanpncGhEOVdINk9hczc2N3M0QjV3d1VvY3RaemY2ejVnUnNTLXdsbURWaVM?oc=5",
+     "source": "Global News",
+     "feed": "Market news",
+     "published": "2026-12-24T18:52:28+00:00",
+     "snippet": "Wall Street closed positive ahead of Christmas break on trade optimism Global News"
+    },
+    {
+     "title": "U.S. Stocks Climb as Santa Rally Window Opens - WSJ",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOV2QyUHlIaTRfdUYzNWFSWXEzRXFHZXdaM0I3eXZVMm9wNTFydVhMdWdKb3dKYU9VQjRfLWhzM2dQb3pWUGs0OC1FTGF2S2NxZTl3dFh0OGZuMlJiUzN3aldsVGtreHd5VU1aYWxMeW1vMWROZlMwQmNTSUtvblg5d0RmMWtOTXNJMVdTXzZhQURPUQ?oc=5",
+     "source": "WSJ",
+     "feed": "Market news",
+     "published": "2026-12-24T18:42:43+00:00",
+     "snippet": "U.S. Stocks Climb as Santa Rally Window Opens WSJ"
+    },
+    {
+     "title": "U.S. stocks rise to the finish of a second straight winning week - Toledo Blade",
+     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPNVZRVWxaWk5RaTJMT3M1ckxJNURNc3l1MzNRV0QyVloyNnRIV0hZek5uRW4yVGFHRXlhZmRaOEhYMDhKazEydEhDckx2VU5mbEN6eG5NdGd0ZkFQbUtXaDVQVi1DSExCZ0tMNE4yMTU3bTUwcFdydmNPNjFCb3A3aGJkU1Y1VVpPOGFXR3psZTdueG9Zd3NObjVxQVowMzFEd280aTR0RkIyNEkxSTMxbzFrWWNwekVJUU9CVU5fUXJ6R3VFdGd5cmFzZ0lneExzVS1MOUpDcV9UaGl5?oc=5",
+     "source": "Toledo Blade",
+     "feed": "Market news",
+     "published": "2026-12-24T18:39:02+00:00",
+     "snippet": "U.S. stocks rise to the finish of a second straight winning week Toledo Blade"
+    },
     {
      "title": "Stocks close higher in shortened session, fueling hopes for Santa Claus rally into year-end - CNBC",
      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9NYk1EdTRmRU0tNXB5QXd6bkpHVFFydi1pR2Zkb2xvVXRIeVBNYUxXUU8zNkRYenhtaHBNdW1aSlJILXpEWlJqVm1iLU05NzI1WjhidDhmNXRNa3ZqTlQ3LXJFZ0RjcEt5WU5KejhzV1d3UDJNZ2pv0gF8QVVfeXFMTWhwN2hsQUZIR3BGeHJib3A2dWcwak0yV2pRM0hNMUpuc3ZIekE0LXhhTWJ6LVY1R0VCSlhKVXNGYkJrYmlLX2hUZTFOZzVmdlA5TGQyTUh1M2lhbTdaaGljN1hZM0FHYk9nX3hMZ29rZWRWQUFPdm5icFozeQ?oc=5",
@@ -426,76 +586,20 @@
      "snippet": "Stocks close higher in shortened session, fueling hopes for Santa Claus rally into year-end CNBC"
     },
     {
-     "title": "Markets News, Dec. 24, 2026: Stocks End Day Higher, Finish Week With Gains - Investopedia",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZmhKM0hYcVl0eUFmdHpGeW90Nk53LU5wT1hCczVCYlBBUDFpNFRVYnRrd2ZpamttWm5rdlZxcmw2aF9ZS2dIX2ZRSXBZX05YWVkwZ04wVHQ0QUxyNl9wNDNrRlhJdFN1Mjh2MXNXNVMtdV9jWjg2UDFWRlpSNzl0bFVEYzVPemJLUW5iWFA5M3pjYTVpbGxuTXZn?oc=5",
-     "source": "Investopedia",
-     "feed": "Market news",
-     "published": "2026-12-24T18:15:11+00:00",
-     "snippet": "Markets News, Dec. 24, 2026: Stocks End Day Higher, Finish Week With Gains Investopedia"
-    },
-    {
-     "title": "US stocks rise to the finish of a second straight winning week - AP News",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMFlxRDlZMjlOSjdmR05KaGtfVnFBdE50bFl3dWZmNlhsVlE3elhLOTBzRUhjazZkS3lNemREOWllTzhBeFdSWFU3d24xWUdsMHNqaWVhMkJqa3FEeGJaUGxyRVRLY3NVTml1Q0RYQjc1TUJMRHJkcWFsNW5hckdsbTRrNFh3bl9sRk1JbjY3ay1YOTMzU3FOMG03eTlEYmM?oc=5",
-     "source": "AP News",
-     "feed": "Market news",
-     "published": "2026-12-24T18:15:00+00:00",
-     "snippet": "US stocks rise to the finish of a second straight winning week AP News"
-    },
-    {
-     "title": "A Year of Market Shocks Leaves Wall Street Split on 2027 Trades - Bloomberg.com",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQ0tadHhLQ1Vfd05ibnRLNlVJam0yZFB0MW5qRHpIdHVzbkd6LU84bktWWklTZUN5aFM1VzQ3cnJ0ME0yVXJ1bTF1SHBINFpGVmNlckVJLTFodlcwMFRWMDdHcWZEdzFSMVI4STdoUmY1YUlsWVpFdURpN0ZuMEtlUUl3bW5XMnBkYWczWFRqVGUtRXJIV3hjdDZTeFBQRVJza3NBS21TLWFNRkRyZURTSFl1NzU?oc=5",
-     "source": "Bloomberg.com",
-     "feed": "Market news",
-     "published": "2026-12-24T18:14:50+00:00",
-     "snippet": "A Year of Market Shocks Leaves Wall Street Split on 2027 Trades Bloomberg.com"
-    },
-    {
-     "title": "EM Stocks, Currencies Gain as US-China Trade Truce Extended - Bloomberg.com",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRTRHZmlta2xFTDVJMkZDQTl1eXZnNmZKMlpTb0ZGWlhxSy1UOWhlM1J4aC15dzlIWS0wUDFJSXU3QlhJMEs2ZC1weEw2dF9mMHV4cURUUUc4QnhwVWpNcFRhZXl0YzBBN1pjeXV6ek1CUXN4OE5rZkxsU0VkTUxZR1I0bkdUdEc2VWJTTzE0SW42N1dfaVhTQnVXUkFZeWFMdUpuRUNFTmZQUXN1T1E?oc=5",
-     "source": "Bloomberg.com",
-     "feed": "Market news",
-     "published": "2026-12-24T18:14:24+00:00",
-     "snippet": "EM Stocks, Currencies Gain as US-China Trade Truce Extended Bloomberg.com"
-    },
-    {
-     "title": "US Stock Market Highlights: US stocks end higher on Christmas Eve as trade optimism lifts Wall Street - The Economic Times",
-     "link": "https://news.google.com/rss/articles/CBMikANBVV95cUxQZFVjOGxBRnVjS1gwS3duNFpOSW5NcmRybGJHWUtSN2JDNnFFWG1EUkZVUExPcjZyUDlKYnktZ0ItQ3pjZHd1TkMtMWw2Qm1fakRDRUcyT1J6a2dxd3BtcGpTZGtXRzVSQ09rTDFrNEVvblpPTnc2SWdvc2J1cDhEVHd1MWRtNDVXeUFQYWpYWmVJam5IdURFZ3ViUF81VXhhN1pndWZxaGpCNzN5ZDJoMFJ3eGFZeDdDMlcwM0dqZ3l0bTZOc2EtRmpIVmY3T013WlhIT2xsWWN1VUkzSmY5MXUtb1NyTlRLbk41YVY0UkNNaWFKYmo3czBrbkgzU3pmY2hUS19yeDB1NnRUSF9zT1NpZ2RMa3gtSWJSYkc2VW41VnJscWdtRk9EY1Y5VVlZcXk1MXJRd3hmeUd6RFVyZWd3Vy0weVZmdUFtRUdRamt3MW5oS2YtRnZoejROSDM3bkJHUjNpRFhndXVuQzI2c1B3SUtHbDVZVVZIUzhQSXFkT3BIRHdkb2lpOTBJM0830gGWA0FVX3lxTFBiMXQ1Z1Ytc1ZMZjVFOFNJX3ozOHZyTFdQdW15MGRiZDlsWUNveDV6Uk5pU1VuX3V5cGpndm5yZUpfbHVfel9GNGpHdTYyYkhEYllNRUVLOUNidXJmUFVWcTRsQVp4eldQVlNEeDc2TTVvOWtpUV93Y2g3V2psZlNvdFNMSDYxUGMtYVZWZlRHZGN3amZZdnBuQVRUckVBU1hvX05OM3V1TnBmcjEtQmJ4XzlNSkNDY3llU2FXNlhYOU5ORWVHcDI2RlgzN0NRdmE0TUEzTEM1N3Z3UWx1TnBsZFlJajBaYkowbW5HMV8tZG1Odk5lOHVHUUNOd05sX2JZZFVKX2RZdW9rUjVmX1RvcjFlQ0hvRGF0eFhiS0ZQQ2tWQVh1MERMWHgxcEhoZkEwWEhYbTlOODBkeWtjdTR3UGljaC00M2lNWUk2MEh6REpWRUd0eTJRMmoxa1lMZlhYVnVWbTBaUGRqa3U3MTlpMU4xcjV4M1FmOWZYaHJFVkFPX1gtTXN5aDNRZEtEMkJ5Vm96LVE?oc=5",
-     "source": "The Economic Times",
-     "feed": "Market news",
-     "published": "2026-12-24T18:06:25+00:00",
-     "snippet": "US Stock Market Highlights: US stocks end higher on Christmas Eve as trade optimism lifts Wall Street The Economic Times"
-    },
-    {
-     "title": "US Stocks Close Higher in a Short Christmas Eve Session - StockTitan",
-     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQQ012VHM5QXlha0pnVm1BZFhjbnhFZlFFR2FtM0t0N1cyc1JpNmhrbnhYUUc2dGNHTk9CWk9fLXVHVmNMV3NlZnk0MlBmOHBaaE5yTldmMjI5MmQ5dGlGcWVib0lLQWZZNjZaZ2JMMEtVNkNPX1NMbkdQVVZEN01Sdk53?oc=5",
-     "source": "StockTitan",
-     "feed": "Market news",
-     "published": "2026-12-24T18:05:03+00:00",
-     "snippet": "US Stocks Close Higher in a Short Christmas Eve Session StockTitan"
-    },
-    {
-     "title": "US stocks rise to the finish of a second straight winning week - Yahoo! Finance Canada",
-     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNYXZBSFVOOG82M3RvV0lCMVBwSXdHN1JVOVFOVkhHaGthcnhIVEVfUUJfVm1nckRCdWNMMVlGcVRnVV9qMFU5MVI5cWE1ZU1IUS1mTnBJWlBBSXlLNTlGeEFVdnFEQi1XdFpmdjBwdjNJdEpHVW1aTG5nUnpvMUN2N2tNTU0?oc=5",
+     "title": "S&P/TSX composite index rises almost 200 points, U.S. markets also up - Yahoo! Finance Canada",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPSEFRM1dOYTU0ZVlQdXNNX2x3X0lmWmpDREt3SVZBMjJJVFprRzZGdlNwWkNCMGVwWGFsM1VtY01JUUNmZ1hkRzd4MGNDYXQ1S1hDaTlHOTVZblRRZ2ZyQjdYckJZSmg1OXE0VmdNTGlXNEkzVVVFVUdRS09mQWQzMg?oc=5",
      "source": "Yahoo! Finance Canada",
      "feed": "Market news",
-     "published": "2026-12-24T18:03:40+00:00",
-     "snippet": "US stocks rise to the finish of a second straight winning week Yahoo! Finance Canada"
+     "published": "2026-12-24T18:29:02+00:00",
+     "snippet": "S&P/TSX composite index rises almost 200 points, U.S. markets also up Yahoo! Finance Canada"
     },
     {
-     "title": "Wall Street ends higher on Christmas Eve on trade optimism, megacap gains - Reuters",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOR3ZJV0FWVFd5VzAtN3EtRV8tTllKZkNSTmF5OHFMbkp4eVc5bUJLNGhLTWlzNVh1UXNXbUZsM0R3VEd2NTZ1SlNtMlZZN0FsNi11M2JyZjJoT21sZ1F0OXJTSVJ3MDE3MFd6S09fczFXa0c3dGxVeEN0bjhhYTQ2dUItczU3a0FvTUlJckFSR09GRUFIZ3J3Q2dhRk9xU1VKZnJWRjlETENIbzBCYXZlR2JPbw?oc=5",
-     "source": "Reuters",
-     "feed": "Market news",
-     "published": "2026-12-24T18:02:45+00:00",
-     "snippet": "Wall Street ends higher on Christmas Eve on trade optimism, megacap gains Reuters"
-    },
-    {
-     "title": "Stocks Climb on Tech Strength and Easing US-China Trade Tensions - Nasdaq",
-     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOX1gwRjdCQ3lpZDBOdVFYbGxuWHhpdThqaUtINmVCTnF5V2wtZDJBbVZJQlRhbDQ4bzFDcGJpa0dXb0VONzhxWEZ5Zm1GOUJlbGoyNGtrbGN2Vm84eXNxV0hpeEttNDFHLTFueTdjNUVwczJCOHhIU29KTW9rQ3lQa2xEcnRUTUEyc19DVUNrRzR6NE5sbDRaNQ?oc=5",
+     "title": "Stocks Finish Higher on Positive US Economic News and Easing Trade Tensions - Nasdaq",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNlgycU5xak5YVGh5eEd0VGtpQnc5U3JETUprWnlfUllMcWxZaVVGSTB5N2wwNnE2REt4a0VKSXotc1M1T3liT0hMTmdzaVlzQVpCc29ua1ZaeEw0UDNIMmZzbTM0ZUNmY0g3bGYzeXpjTkRMeTAxZkVPRjVqbFFJMExfZmRhMjl0amFlQlVrdW1FNHUzOEFkelJKOC0wWGdia2t2SzhFMA?oc=5",
      "source": "Nasdaq",
      "feed": "Market news",
-     "published": "2026-12-24T17:46:00+00:00",
-     "snippet": "Stocks Climb on Tech Strength and Easing US-China Trade Tensions Nasdaq"
+     "published": "2026-12-24T17:43:00+00:00",
+     "snippet": "Stocks Finish Higher on Positive US Economic News and Easing Trade Tensions Nasdaq"
     },
     {
      "title": "Stock Market Midday, Dec. 24: Markets Rally on U.S.-China Trade Truce Extension - Nasdaq",
@@ -510,112 +614,8 @@
      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQdHVRakZuTzcyS2lSSVVjREVGNWd5VHlaV3VZOWVxZFJnRUNhdjE5Nl96YnByYWZiVV8wNlR3UGRSWVlsRkpIbm5DV09USHNrX0dwZlFkU290bG5EU3RXbXhNT0tRX2VIODFjR05JdDhLc3pzU05uTDZkNmFDVDlIa01GX0xUSmtUczRVXzZlYWtETk81RlJRdWlabXQ1Yk1kejNicERPb1pqUTZVZUpUT2hFUGM2dkRzd2U0aXFremZlTjRuT0R2aXNEYXYwNF9kbUE?oc=5",
      "source": "The Motley Fool",
      "feed": "Market news",
-     "published": "2026-12-24T17:26:15+00:00",
+     "published": "2026-12-24T17:29:29+00:00",
      "snippet": "Stock Market Midday, Dec. 24: Markets Rally on U.S.-China Trade Truce Extension The Motley Fool"
-    },
-    {
-     "title": "Rare earth stocks sink as US-China trade truce extension eases worries of global supply - Yahoo Finance",
-     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNazN3RHowSUtGbWExUGRiX3ZBMTFQNFFraU8yUmNOd3ZEQUpfdXE1Y3Q1UFk3UVZuVVBDSmdYRi03TVA1N2ktXzZMSkNXZ0ZWQS04aFBBTXluclFYUlpUaldFdGJvZUx2bW93NHozUUcyQ1lBYUdRRndYbmxWaHVFTXF3U0pBSFdJODFRQUVweEpsY05iMjBnZkV1WjRZZlJuczZJR1pMdUdGNnRBdGxjZGNzRXNIMU1NREtINA?oc=5",
-     "source": "Yahoo Finance",
-     "feed": "Market news",
-     "published": "2026-12-24T17:12:09+00:00",
-     "snippet": "Rare earth stocks sink as US-China trade truce extension eases worries of global supply Yahoo Finance"
-    },
-    {
-     "title": "What is a Santa rally and why does it happen? - The Guardian",
-     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNaTg5NmRkTDRvenZSLXIwZDFRemZqX3FzWWlOeTh6czhpOG10bjk0VjZ6TVpER3NVM2JZU0JIZ2duQTJNTFhuekpfSkwxWDl0NGdGMFBEZ1JMcEtKSjFmdkU4eXZKdDFmX1ZVLTEzV1hDdU1aUFVZQ3dJbzdOQUs2NHhzRWoyUjFwRmJj?oc=5",
-     "source": "The Guardian",
-     "feed": "Market news",
-     "published": "2026-12-24T17:12:00+00:00",
-     "snippet": "What is a Santa rally and why does it happen? The Guardian"
-    },
-    {
-     "title": "Santa Rally Lands on Wall Street, Bitcoin Jumps 6%: Stock Market Today - Benzinga",
-     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNTmxtV0dXOFA5UWwxN05PaWNBczk2VmNJN3ZiSEhHbkUyUHZkeGlGVThVWFo0cldEVWhrSmFsaXZPNlVDY0RQZHM4NHJHUzJVM3RoVHRTRWhpbDVpaEhzQmZVZ2puU3QyNW1Ud1pranVoZEkxdVVCdXA2TzJNQnZlTV9uR3doV3l6RVo1eVZVeWFNTU9HbzIwSFU3YjlwME5FUGpSMU5sc2huY3JXbTVBMl85VzIyTGljdWZCN0NuU2FLLWN5V2V3RGFQY2F1Z2tNMGF3?oc=5",
-     "source": "Benzinga",
-     "feed": "Market news",
-     "published": "2026-12-24T17:08:33+00:00",
-     "snippet": "Santa Rally Lands on Wall Street, Bitcoin Jumps 6%: Stock Market Today Benzinga"
-    },
-    {
-     "title": "Santa Rally Lands on Wall Street, Bitcoin Jumps 6%: Stock Market Today - TradingView",
-     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPSm9kbm03OElfMHVpLWNkaHFCZGVkUklGUVdIZEdBaDFxemZhWmF0RjJBMjBmR3JCbXZjYm5Zem9hT1lGcEI3S1NKVVk1ei05Ym4tWWRWRTRnckpNNThTY3dRRzlVZkF1bzlLdEltakZTTU81eHFIMkxSc1F6QU1hbkZxRFhFT3hCQjRpREUwT0pxNDhsdE82RVRaQVJMb05QNW1YZnBBQ0wxeGlsUEdVUGRvVi1VUXR1SFRRc0NLak9Dem1x?oc=5",
-     "source": "TradingView",
-     "feed": "Market news",
-     "published": "2026-12-24T17:08:33+00:00",
-     "snippet": "Santa Rally Lands on Wall Street, Bitcoin Jumps 6%: Stock Market Today TradingView"
-    },
-    {
-     "title": "Stocks Supported by US-China Trade Truce Extension - Nasdaq",
-     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZUtBY213TEZJTlF2d0xlazV1Z2l1VkNOM2s0b05LRmQ3TUJfcGdaM3E1R3JwWkR0Z1BERFBpMVBRNzN2c290YjR4eS1YeF9FTkYxNkQ0RnpLanZpTGlhTkM1QWo0aDFWaF9wS3RKSnh5Sk1feXl4bHQyRjZRb0lBUnJoVzc2Zw?oc=5",
-     "source": "Nasdaq",
-     "feed": "Market news",
-     "published": "2026-12-24T16:59:00+00:00",
-     "snippet": "Stocks Supported by US-China Trade Truce Extension Nasdaq"
-    },
-    {
-     "title": "Christmas Eve stock market hours: NYSE and Nasdaq close at 1 p.m. Eastern - finchannel",
-     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNSmpHX05Fa0ktN2U1dUt5dVVGWHBkVGhfdUx5aV8xbm93OVVLNnBaVTZTbVFfdV9QRHdaQV9nZXlFWWpDQVVEN2hSNXVZNkVnUHBhUXRoQUlzWkJkN2dNWkxtbENwWnppS2plZHprQS1taW4zWTU5QUc3bUZYS2IxYzNhNzhhNXRsc0NYbE5NZGliaHotN0FtUmNxbThFNy1yeFg4YlVQUHJIT3hGdEdLZzZpRFZFejdISWlIeWlyVG13WVk2bkJERWE5cEFOcS12cnF0dTZpV0MxLVk?oc=5",
-     "source": "finchannel",
-     "feed": "Market news",
-     "published": "2026-12-24T16:57:54+00:00",
-     "snippet": "Christmas Eve stock market hours: NYSE and Nasdaq close at 1 p.m. Eastern finchannel"
-    },
-    {
-     "title": "Premarket movers: Rare earth stocks fall on U.S.-China trade truce - Investing.com",
-     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOOVFWUFgtOEk1TEZvMXAwSVhkcVF6VE90RlJWVXBxMDBtR3duVExjM2p5RldyVWpNR1h6OGs4Yl95aXZwNzdVN3BNVExackxCM2RxbHpXMEVobERBS0RJOHlGVktmd2dKb1UtOEFiaXJDUmVYaC1oWXlhVG9DaEkwVGVySFZpdXdHY3BLcC1WcG9VRXp5MUFNT2JEUnQ2VHI4bU1nOUloYXBNVUF5TE1XR0tIUGhFcU1YOWZn?oc=5",
-     "source": "Investing.com",
-     "feed": "Market news",
-     "published": "2026-12-24T16:53:57+00:00",
-     "snippet": "Premarket movers: Rare earth stocks fall on U.S.-China trade truce Investing.com"
-    },
-    {
-     "title": "ETF Prime: Record $2.2T Inflows, ETF Share Classes & How Investors Positioned in 2026 - ETF Database",
-     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQTWp5SmlFdjR0YkozVjBJVnVuVlhtWDg4UWtjY2N4ZEY3Q0dxVDkyWnpodVJVWjN5c2x4SjJZTkNObGtzZEVvdWVBMHlOa0ZLeUVnUXluOXgwQk1ybjlDN2wtUWJVdkRYWFBmb2Y0c0dXZl9ELU9oTGZxZFdzakNWR2hBQQ?oc=5",
-     "source": "ETF Database",
-     "feed": "ETFs & funds",
-     "published": "2026-12-24T16:36:56+00:00",
-     "snippet": "ETF Prime: Record $2.2T Inflows, ETF Share Classes & How Investors Positioned in 2026 ETF Database"
-    },
-    {
-     "title": "S&P/TSX composite index rise almost 250 points, U.S. markets also up - Yahoo! Finance Canada",
-     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPSEFRM1dOYTU0ZVlQdXNNX2x3X0lmWmpDREt3SVZBMjJJVFprRzZGdlNwWkNCMGVwWGFsM1VtY01JUUNmZ1hkRzd4MGNDYXQ1S1hDaTlHOTVZblRRZ2ZyQjdYckJZSmg1OXE0VmdNTGlXNEkzVVVFVUdRS09mQWQzMg?oc=5",
-     "source": "Yahoo! Finance Canada",
-     "feed": "Market news",
-     "published": "2026-12-24T16:27:57+00:00",
-     "snippet": "S&P/TSX composite index rise almost 250 points, U.S. markets also up Yahoo! Finance Canada"
-    },
-    {
-     "title": "US stocks rise to the finish of a second straight winning week - The Korea Times",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNc3Awc3FoUnpPSWU0RTJfX190QVJ6WGZaeUMxR0NibjVOS0ZHbTN0dFJmRVNyTTJrZklfSXB0bXBhT3p3bU9Oakh3NTlnS09ueEt5b3ZVUEt1dXI1Tmk4dzZTeTRPTk51VGZFeGFHQk9QRnRYX1JXazl0RERla1BqOXZ2TVVTMDA4X1FhZVc1b29LWUV0bHkxUl9UcHJ1enYtNGtkZHBnNEI2UdIBrwFBVV95cUxNSmJ1a0dfUHZsb2xYNUlBU1JjM1d0NFJQbFlSbFhxX1dwdllsOGhjS244amtJa2RvclJxY2FPOGM1bUNvbktoTzFaQ21vSjZadEZGYzhGY0pQbllJcjBRd2NXRF96Um03eUxlMC1WMUZlYUNfUlJvdzhEY1phYWdob2dXakRxZ0VwVzFOV1RPQWZTYlpIcW53ZFJOVkEyVWJ2YjhXMEwtOENzS1JvUTMw?oc=5",
-     "source": "The Korea Times",
-     "feed": "Market news",
-     "published": "2026-12-24T16:24:00+00:00",
-     "snippet": "US stocks rise to the finish of a second straight winning week The Korea Times"
-    },
-    {
-     "title": "Dow jumps 400 points, Wall Street on track for winning week as investors bet on Santa rally - Yahoo Finance",
-     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOQ29kSHVRazNMVlpsR1FITnZqS1N5VHQtalFfaVd6bC1uQkdiRjVwM04ydVpkaWxVcG5EamxDV3FIbTUwYjNrYThkU25lNUNDMkswcVdsdzg0d0czZGNMYXZSdXhacXhoWk9EYjlfOWh3aWxlbnc0dHp6TEdOQ3ZTbzdpWkdMSjU1Q2ttV1RCLWQ2eklY?oc=5",
-     "source": "Yahoo Finance",
-     "feed": "Market news",
-     "published": "2026-12-24T16:04:24+00:00",
-     "snippet": "Dow jumps 400 points, Wall Street on track for winning week as investors bet on Santa rally Yahoo Finance"
-    },
-    {
-     "title": "SK Hynix (SKHY.US) Drops Over 1% in Pre-Market Trading Amid Plans to Establish $10 Billion AI Fund - Moomoo",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1Dc3JDUlh1TzRFaGlBenE3SXN6T1ljMC1hQkpmT3FXZC1IOUYyYlFiVko1RUFHYTk1R0ZFSW1zVl9UWXQtc1psZXZHV3hJbndUNUp1TDRn?oc=5",
-     "source": "Moomoo",
-     "feed": "Market news",
-     "published": "2026-12-24T15:32:21+00:00",
-     "snippet": "SK Hynix (SKHY.US) Drops Over 1% in Pre-Market Trading Amid Plans to Establish $10 Billion AI Fund Moomoo"
-    },
-    {
-     "title": "Stocks get Christmas boost from US-China trade truce, dollar firm - Reuters",
-     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5xUTFCaXFpbEhvRjl1TjE1MGR3c2tRVm5IeFlIaVctanoxbk1rYlBsVXYtcnUyWnBwbGJrUXlVb1hmMnU5MUZ2UWlJRXl3d0lDYWFTQXNaeDVqY2d2RTlyWDAwV0Y0aDlrYUJPWHZfeWRsbGptRzJzUy1pWQ?oc=5",
-     "source": "Reuters",
-     "feed": "Market news",
-     "published": "2026-12-24T15:31:26+00:00",
-     "snippet": "Stocks get Christmas boost from US-China trade truce, dollar firm Reuters"
     }
    ]
   },
@@ -623,6 +623,22 @@
    "title": "India Markets",
    "blurb": "Sensex, Nifty, Indian trending stocks, ETFs and mutual funds.",
    "items": [
+    {
+     "title": "Indian Stock Market Declines as Global Rate Fears Intensify - Multibagg AI",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNcUlLSlp6QWNYMEM2TlV6dG9JU0cwLTZidURvLTBqRzVIbEItd3pIbFY4V1FPNlBwaTdUNUwzSVBPV3QtOUZKaDZtNFBzSHdYRlYyTElNdFo2YUZXZXl0UDQtVm9INGc4QlR5aENoZzhqUHdvWHRmT1dkc25uWTJMUzFDTllvQQ?oc=5",
+     "source": "Multibagg AI",
+     "feed": "Market news",
+     "published": "2026-12-24T21:54:50+00:00",
+     "snippet": "Indian Stock Market Declines as Global Rate Fears Intensify Multibagg AI"
+    },
+    {
+     "title": "Stock Market Prediction for Monday: Key Levels, 28 Dec 2026 - Univest",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBZZTdUQmRkZXZUeDhWQURUY1BDTHI3ZGtCOGdKQ3FwbXAyR19uZ21JYk9OOGRjREs3ZlpxVGJNX0lJQ2w1Y0J6aHg0OFhXVThJLTYtRm9lMEdZOGdlZ052cjgwd3hETDlPSDFaMHhleG5fTmdW?oc=5",
+     "source": "Univest",
+     "feed": "Market news",
+     "published": "2026-12-24T20:43:48+00:00",
+     "snippet": "Stock Market Prediction for Monday: Key Levels, 28 Dec 2026 Univest"
+    },
     {
      "title": "Markets fall nearly 2% this week as global cues sour investor sentiment - Business Standard",
      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNQTJLcHU0NlUySjc5cTBWdkQ0NDVMdVBEbzA5d3dkU1pKdnFJY0RnUXZnY0Npa3VHUVBkbjdhZVdrSDBQaGhrN1lMWU9MUDBnRlBleDlnejVDZjdMaHp6X3NzZ1FVejF3bjRpQW9nbktSeHNIRFFnNVhUUS1uUFlhVUw4aXJzcWlhR3hSaHd0NzB5R0VlVTg3ay1ZcnFtaWc5SVJaMGNacGU3bWFSbnkyUWhQRndWZGpVSHRiNzdISS1RZ1Z6bENWLVcydDltaFdKUG1B0gHYAUFVX3lxTE90bEpxYnFNYW1PQlJaS0E1MEltSzB4SXJQUTE2b2N0NDAzR2plRGFrVlNxZExrZEV6am5vNHh3d2R3RVl4YUdGWmRCLXEwRWVaOVVZeENDWTVfTVk1X0dGSHRNS3UwcHdmZzFhY0hMR3AtTUlhSTNXYllzSmIwTUxtVUxrSDJna2NJTGpEUGU2ODJHUmRkT2x4WjRIbzB1REJ2d2o3Y1h6T21kQmdqa0l5LTFGdHAzN1k0TnY1N3otaDhhbkR3dG0xZ3ZjX2J3Vm1oUFEzcGpHLQ?oc=5",
@@ -632,12 +648,12 @@
      "snippet": "Markets fall nearly 2% this week as global cues sour investor sentiment Business Standard"
     },
     {
-     "title": "Stock Market Prediction for Monday: Key Levels, 28 Dec 2026 - Univest",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBZZTdUQmRkZXZUeDhWQURUY1BDTHI3ZGtCOGdKQ3FwbXAyR19uZ21JYk9OOGRjREs3ZlpxVGJNX0lJQ2w1Y0J6aHg0OFhXVThJLTYtRm9lMEdZOGdlZ052cjgwd3hETDlPSDFaMHhleG5fTmdW?oc=5",
-     "source": "Univest",
+     "title": "Markets slide nearly 1% as IT, FMCG stocks lead sell-off; Sensex falls 780 points - ANI News",
+     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPcE05bVdwYlE2X01kcGZCWXZnUWdpNUowS1hkTEEyRTF1UEdKNTVPRjJtSS1vam04UWJ1TjI4RUI5ZXFhNUtMX3ZLdWdrYUM3dEU0MGZrLW1zZmJVcGQ0cG5FTW42SDlHTEUzczU0SHdxWnFlTWxDSW1manFuS05sQUZqUUg5SHdNVEdUd2pVcktrT3VZdTZCem5NSFR2VUFCUUlpQnd2OC1tSFpKTkNzWllza29YdWhzZFF6VUM2LVUwN2otYk9odWNB?oc=5",
+     "source": "ANI News",
      "feed": "Market news",
-     "published": "2026-12-24T16:36:06+00:00",
-     "snippet": "Stock Market Prediction for Monday: Key Levels, 28 Dec 2026 Univest"
+     "published": "2026-12-24T16:00:00+00:00",
+     "snippet": "Markets slide nearly 1% as IT, FMCG stocks lead sell-off; Sensex falls 780 points ANI News"
     },
     {
      "title": "FIIs sell \u20b91,855 crore worth of equities on December 24; DIIs buy \u20b92,211 crore - IndiaIPO",
@@ -672,14 +688,6 @@
      "snippet": "Christmas holiday: Banks, MCX, NSE shut; 10 weekday holidays in 2027 The Financial Express"
     },
     {
-     "title": "Adani Enterprises, Grasim lead Nifty gainers; Tech Mahindra, HUL among top losers on Thursday - The Economic Times",
-     "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNMG93TnJVRV9VV19iOHJjdmRjV0tHN2tmWnBXc3kxV2w0TElmNDBVMktfUGhhVGJPS1BGblNReDNoUmRtNEJ2eVhYNzNuZ1pnaFhiSFJNT2pBRWp6elZmUTRYeV9majZvRXNhelVoU3NseGthWjBVN3V0TkpoeFZJTjQxWFNOVlVVLXpkZWpGNFdqMkphaGREbV9fQ05nc3BBSnRuSWdVQ1p1bXJnWWVnS2JrbzhrbnFzWGdaeHNwemdySUpMOVBrZFRMRllaWmRwcjBjclZCdVd1YmJZVkU3ZnI3ZFhuQ0hIU1BUT1Y4YWs2Zmo5Y08w0gH8AUFVX3lxTE9kSkFGVERXTVBzVWk1MF9yM3RPWVJicHVpSVZNb3J2b1lkYWxQSEw1dmFkMkl5Tm1rS19BNzhmX0FZLWRmcmJnSFdDNUNDMV9YVU1rRzcxZW1KMWJyZnlqNVBLQnhoMzdRVTY5M2hwVk42QjRLWlMzdHZ0VGt3emZjR1JFZ1lwc1d6SGkwN0NMS2w4ZjBJV2lSQ3htV2NJd0I5N0ptRmwzeWZ2dU9vTzBkV0xEQkx2dm5hRm9zRGJMYlN5TDItV2wwVWk5cUJzYjRMb0VHbEI1MmRhS3BMZ0pZZkUtc2JWZXpicllWZnVqcTVUVDcyUkJUTWZWMg?oc=5",
-     "source": "The Economic Times",
-     "feed": "Market news",
-     "published": "2026-12-24T11:46:31+00:00",
-     "snippet": "Adani Enterprises, Grasim lead Nifty gainers; Tech Mahindra, HUL among top losers on Thursday The Economic Times"
-    },
-    {
      "title": "BT Closing Bell: Sensex, Nifty tumble nearly 1% as Santa rally hopes fade; what's weighing on D-Street? - Business Today",
      "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNdkcxY3hCVHZoR0tBSlBNQldhTGJTWGhDS2hFMzc4MVk4T0gyekZMYzU4VEhVWnd6RVJWSGZoY2N4VDV3S0twQXdYV1pGMGJqOVFicjNyRTQyaVJ5WmZhbkJjbHhuVlV5VGwtY00wSjlJRV9vMXY2NGdYUTFwNU9MNEkwaVF0ZXN3TkJJYVRNQ0F3VzlqX3luVTh5aUVNY0h1V0ZVc2VNbUlVQW50cWI0Zl90V3pNYXhwWjkwWlRVbzRUTDBvWVZoU2ZJOHN4RU55RkkyMGpMakV6ME84VWhndUxDWEwtbi0wby1LQmlYNzZNa212UXRlRNIB_gFBVV95cUxPSG9vMWFVZ0ROc1kwUzBMX2FVcWZNNjJIenB1WEpnT21tNzVCbUFVOWJpSG9BYXh1THhQSnR2ZGlpQ3NOMHNWWGFPV1ZqU2RBMFBlYmJjZkMtQ3lPd0VKajVrbk8xN3RDTlhXZUNBUDdHQnRSMFBFS05qb3BPNWxocjFiNU9Ma3p5SFd5WEg0bFF6bnlXajgzM3lfVk5KVmdDa3NQa3BGc2tza0NranJpNGY4WUVHeUIzdFBpNHg3Yk43ZERCTkdVcFdzVE83YUhITm9ud0VqU3djTWtFNHZHcnRqcEw2R0JqU3VJVGN2Nmd2N1pVeXg2Y01qeFU3Zw?oc=5",
      "source": "Business Today",
@@ -694,14 +702,6 @@
      "feed": "Market news",
      "published": "2026-12-24T11:38:08+00:00",
      "snippet": "Stock Market Today: Sensex, Nifty Eye Flat Start on Dec 28 HDFC Sky"
-    },
-    {
-     "title": "Share Market Today: Nifty 50, Bank Nifty | Dec 24, 2026 - Liquide Blog",
-     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOYlBTSFIxY05uSTBFZXNlczBVbkFXTXZLa2RsY0dJN2QtRTJqSHRnQVJqRnp3Qzd6Q1pRSHZjb2psZFdwTXFrai04SkRGa3dPMlhBTzgzSTZIRXpLWXZIM3VRZVJuNy05OGE2bEppeUpxekxQVkt0dnY1Y1pDR1FNZWNqRUk4M29hZXIzc2k5enI2N2pBUHR0YlFyQWdFRTEteEpkd3V4ZE56R2w5ODNNU1ZsdTdXVWcyOWxac2h0cFRCQWQwbXVjNGFncWkwck0?oc=5",
-     "source": "Liquide Blog",
-     "feed": "Market news",
-     "published": "2026-12-24T11:26:43+00:00",
-     "snippet": "Share Market Today: Nifty 50, Bank Nifty | Dec 24, 2026 Liquide Blog"
     },
     {
      "title": "Sensex Today Tanks 786 Points | Nifty Below 25,300 | 2 Reasons Why Indian Share Markets Are Falling - Equitymaster",
@@ -725,7 +725,7 @@
      "source": "BusinessLine",
      "feed": "Market news",
      "published": "2026-12-24T11:07:00+00:00",
-     "snippet": "Stock Market Today Live, December 24: Sensex drops 786 points, Nifty sheds 246; broader market sees more losers than gainers BusinessLine Stock market outlook today, Dec 24: Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues Livemint Stock Market Today Highlights:..."
+     "snippet": "Stock Market Today Live, December 24: Sensex drops 786 points, Nifty sheds 246; broader market sees more losers than gainers BusinessLine Why did market fall today? Sensex tumbles 786 pts, Nifty closes below 25,300. 5 factors that weighed on D- The Economic Times Stock Market Today Highlights:..."
     },
     {
      "title": "BSE Sensex drops 786 points as Nifty falls 0.96% on rate fears - Multibagg AI",
@@ -760,14 +760,6 @@
      "snippet": "Stock market holiday: Are BSE, NSE closed on December 25 for Christmas? The Economic Times"
     },
     {
-     "title": "Markets slide nearly 1% as IT, FMCG stocks lead sell-off; Sensex falls 780 points - ANI News",
-     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPcE05bVdwYlE2X01kcGZCWXZnUWdpNUowS1hkTEEyRTF1UEdKNTVPRjJtSS1vam04UWJ1TjI4RUI5ZXFhNUtMX3ZLdWdrYUM3dEU0MGZrLW1zZmJVcGQ0cG5FTW42SDlHTEUzczU0SHdxWnFlTWxDSW1manFuS05sQUZqUUg5SHdNVEdUd2pVcktrT3VZdTZCem5NSFR2VUFCUUlpQnd2OC1tSFpKTkNzWllza29YdWhzZFF6VUM2LVUwN2otYk9odWNB?oc=5",
-     "source": "ANI News",
-     "feed": "Market news",
-     "published": "2026-12-24T10:29:00+00:00",
-     "snippet": "Markets slide nearly 1% as IT, FMCG stocks lead sell-off; Sensex falls 780 points ANI News"
-    },
-    {
      "title": "Market wrap, Dec 24: NIFTY50, SENSEX decline 1% as IT, FMCG stocks extend losses: Tech Mahindra top loser - Upstox",
      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPdE1jdTdvdVE1YTR4OHNBMDJMZ0Z0ckI4ZWNfNExmYmo3NHd1NlFYV3h0R1RYTjRZcU43VFY2X3libDUwdTBUdVMwZ0M0dm5MemNEWUZtUWRlQlB1TjZFeVFnTXlIazQ4dnlzaHpKMWpCb05qVnNCNmZFQ215UHltOW5vYTJfMmlsOFV2MmFXY3RCZlpkd3pXdFF5VjRoLXc0Nmo2Sm1zSFBnZjk2NE1qOUVja0hiMklSMGVJb3ZBbGRwVWdKUm9TZGpFdktjQmNjNExqV1ljUFB4eGxOUHlYbzNUY1hsRGY1S1A5VGRiZTI?oc=5",
      "source": "Upstox",
@@ -785,7 +777,7 @@
     },
     {
      "title": "Carlsberg India shares: Anand Rathi, Elara & 6 others initiate coverage; check price targets - Business Today",
-     "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPOG1WY1dvaDFmN2xUeS10SWswRkJBSEN0X2tIbDg4MGxrUktGc081eUJoV0RtRXlKSWxuWHBWWjV3TUYySUo2SjVlTmtLSXFzc2lBTGtUM3gtcFAxQU44V3RDZGVDWFN5SXRaOUxaMm92Ymx6SUdIZmt4bVlwQU9qS1RtZ0pCdnR0cHhXT1VRcmZ4QXpUbGt3dlNfaGx6eWtFUTFEOExBWVBiN3o0NkYwTHZEMEN3TXpoUkZxZGRESEdubzNJdXF2a05XS0wzWDhmOXN6aDNwYzBwU3NXUEZJVjkyTlBMcEtzWWVjRHFnRWhrR0t2U1lIdndIUEjSAfwBQVVfeXFMTzhtVmNXb2gxZjdsVHktdElrMEZCQUhDdF9rSGw4ODBsa1JLRnNPNXlCaFdEbUV5SklsblhwVlo1d01GMklKNko1ZU5rS0lxc3NpQUxrVDN4LXBQMUFOOFd0Q2RlQ1hTeUl0WjlMWjJvdmJseklHSGZreG1ZcEFPaktUbWdKQnZ0dHB4V09VUXJmeEF6VGxrd3ZTX2hsenlrRVExRDhMQVlQYjd6NDZGMEx2RDBDd016aFJGcWRkREhHbm8zSXVxdmtOV0tMM1g4ZjlzemgzcGMwcFNzV1BGSVY5Mk5QTHBLc1llY0RxZ0Voa0dLdlNZSHZ3SFBI?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPZEl2R3h5QjZPQ1FJVW11LS1TaG5ULWVqYklseExpX3I0UXQ4RkFoT1ltRGdNTDJBX01QQTlBUG9RSThYdXBSU3ZkUE4zX2RKMUJsS3kxSldRUkZZN3hGUDRSRkhmVW5mSGE5bnJjQVhyVGhMUHNXbW1yZ3FMaTRBOVJpNlg3Q0g0ZGZHcVlaRmhmSlBKcF9CS2JIS05JejkxeENmTTBaLVBjN3hXUzBQcHR3VVFFMVM2UU51X1Bsc2JDNjAtaHZlYWxGTXh1U0FfNWpjLThjMktPT01NZ1hHWGl2Y0s5aWxoYzdPeTZkbGVuY0JTTTJz0gH8AUFVX3lxTE84bVZjV29oMWY3bFR5LXRJazBGQkFIQ3Rfa0hsODgwbGtSS0ZzTzV5QmhXRG1FeUpJbG5YcFZaNXdNRjJJSjZKNWVOa0tJcXNzaUFMa1QzeC1wUDFBTjhXdENkZUNYU3lJdFo5TFoyb3ZibHpJR0hma3htWXBBT2pLVG1nSkJ2dHRweFdPVVFyZnhBelRsa3d2U19obHp5a0VRMUQ4TEFZUGI3ejQ2RjBMdkQwQ3dNemhSRnFkZERIR25vM0l1cXZrTldLTDNYOGY5c3poM3BjMHBTc1dQRklWOTJOUExwS3NZZWNEcWdFaGtHS3ZTWUh2d0hQSA?oc=5",
      "source": "Business Today",
      "feed": "Trending stocks",
      "published": "2026-12-24T09:48:38+00:00",
@@ -822,6 +814,14 @@
      "feed": "Market news",
      "published": "2026-12-24T08:43:45+00:00",
      "snippet": "Market Update: Sensex Slides 790 Points, Nifty Below 25,300; IT and FMCG Stocks Lead Losses Dalal Street Investment Journal"
+    },
+    {
+     "title": "Sensex Falls 634 Points, Nifty 50 Trades Below 25,350; Bharti Airtel and Tech Mahindra Lead Losses - Dalal Street Investment Journal",
+     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOck10Zkl0RDJZQ3NUNzNnVmNHVG1SMDEweHd2bzlsd2xxMGdST2hHZFd1b2VXSEJSWFNHLU5pNjg3ZHJSWVFvNjNBRWFMQ1AzbFFZdUdyN2xySGZOR1ZLRnAxVDhjYTNvQ05nd1NXSWRZeGNScjAwdjRfWk0yRkFnSFllNGZEUWpMTkVuZ3VUQ0RNSXlRUjhjcHNhRkNkeTdwamFtRnlvOHlMS1BILWgtVjIydmxpSlNBbzIwTHNRYXBicVB6NlI1QmVvcVdXQ2VZeUlzWFVaTTljZ1hL?oc=5",
+     "source": "Dalal Street Investment Journal",
+     "feed": "Market news",
+     "published": "2026-12-24T07:18:30+00:00",
+     "snippet": "Sensex Falls 634 Points, Nifty 50 Trades Below 25,350; Bharti Airtel and Tech Mahindra Lead Losses Dalal Street Investment Journal"
     }
    ]
   },
@@ -910,36 +910,12 @@
      "snippet": "Fidelity International customer data stolen by hackers, company says qz.com"
     },
     {
-     "title": "Fidelity, not BlackRock, is the outlier in bitcoin's latest ETF outflows - investingLive",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRy1oQnNOQnNWTXFMdUU2dUwzVXhFZ1cteE9rREs3bllzX3FfdW1tYlhDdzlDNmo5TFluOHNEMzN6T0JGM1V3dlBiLTljcF9WYXpMMkpwdkd3NmFIODFBM0VkSURLbHJ4Wk5ZS3N4RFNEak9GMTgwV25ISTI3R1k1MGZ5Qzc2MTV1YWJuSVQwQU1LVUdDZjdGamlweFQtQXJabFFyem9yMHZoeVdELWtfYmtR?oc=5",
-     "source": "investingLive",
-     "feed": "Fidelity news",
-     "published": "2026-12-24T01:45:43+00:00",
-     "snippet": "Fidelity, not BlackRock, is the outlier in bitcoin's latest ETF outflows investingLive"
-    },
-    {
      "title": "Fidelity Real Estate Investment Portfolio Q3 2026 Commentary (FRESX) - Seeking Alpha",
      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQTUh0aURuY3RaVHVPdFV2MThFOEowVE4zeHNCUVFDc3ZBYmhUYW5XN1p1azJxeFYySXJrRnI2YmxtRUo4eUlYNmstUTg2d2ZfeXBDckJrSzVoVXpKZUtUQzdyMjFhU21tQU5jRV9mVV94Z3dPdnBURVFqV2tHNldwOUFidThDODJJaDNBUzlKam5Da0l0eVNfbzdKZk1QZUxHeXZB?oc=5",
      "source": "Seeking Alpha",
      "feed": "Fidelity news",
      "published": "2026-12-24T01:25:00+00:00",
      "snippet": "Fidelity Real Estate Investment Portfolio Q3 2026 Commentary (FRESX) Seeking Alpha"
-    },
-    {
-     "title": "BlackRock and Fidelity Account for Nearly 90% of Bitcoin ETF Gross Outflows - Coinpaper",
-     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNbVQ4MjFaNFprVXpUcVJ3emZOYWliaE44d3dhQ0ttaE52bHl4QTlGajJaeFc3QTJmTWxqbnZxV2s3Znk2Qmw3TEh3d0dpbFRXemlfLXZZN3paSTk5R0JVOU55bjF4MGZkU2N2V2JJRC1CVkRvbXpIR29BQmZHWEtnX3UtUzFaMVgzTnV4WEtXcEhGWWpGZTJwQTZmeEk1S3U4Y19kX0J3?oc=5",
-     "source": "Coinpaper",
-     "feed": "Fidelity news",
-     "published": "2026-12-24T01:17:42+00:00",
-     "snippet": "BlackRock and Fidelity Account for Nearly 90% of Bitcoin ETF Gross Outflows Coinpaper"
-    },
-    {
-     "title": "Fidelity International confirms data breach, customer details stolen - Pasquale Pillitteri",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZWNWb1A1MlFkcFlESUxMQkFjSlRNSE9RZWlYYVpCc003cUIxZHVadk1Bazd4Q2d1dGZLWmdQNHNqS190ZFM0ejNKUGNnOFNsRktkSzBxdTA0SXp5cmtxcEFvZmZ2YkJ6V3c0OWh5S2txWGJjZk9oX3RabUtGQjJ2SWN3bkM4Z0RGM3FDek9CY09lVDRybHMtZlp3aw?oc=5",
-     "source": "Pasquale Pillitteri",
-     "feed": "Fidelity news",
-     "published": "2026-12-23T20:15:35+00:00",
-     "snippet": "Fidelity International confirms data breach, customer details stolen Pasquale Pillitteri"
     },
     {
      "title": "Cyberattack: Fidelity International, savings and retirement giant, confirms data theft - FrenchBreaches",
@@ -998,12 +974,12 @@
      "snippet": "Fidelity becomes latest UK firm hit by data breach as customer information accessed Yahoo Finance UK"
     },
     {
-     "title": "Data of customers of Britain's Fidelity International stolen in cyberattack - Yahoo",
-     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOMTVaYkh1VVVmdEFpQkpXaEhsY0lXM0ZBSTdSTWRrZTc4dVFxSlRXdnl3ZzdaR2E3azRRSGNGakw3dmdYOXlHVDZ2MlRlNjFuN3BlMU9BOHpoak5NVWJUcEdrb3VlNzcxNnhlVTBoRzVSMkVrVjBScTZVeFpfTFFPS1hLTUVRTnVzNkV2WXFmUUZQVC1aTXo5SGs3TFJZWXNjME0wQ3VR?oc=5",
-     "source": "Yahoo",
+     "title": "Data of customers of Britain's Fidelity stolen in cyberattack - upi",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOb0xmdm5UWll5cElLZnY0NXZLcTY4dUNRMjFzdzJQSnBTenoxaTJ0N2pHZTZueW9tWFNFSHgyVHNQOENCOWlnMjFENWl4R2xrUXVCcHRuWFhGTnFDOEZzTHJqekJBaUt2MHBwdGlqeXpVOEgzbnlaZXE3QnhKcVBLQmZPR01vZkVic1FvTVpraXRWRmM5MjNwbWZDbXB2M3VrZ0HSAacBQVVfeXFMTXJHZUNwRmNHZll0Rlg0UmVKM2NPRXkxVGR5cVVTSkxOMzdYcno1NmdiZWFZeC1Zc1Y2ZG1aSVZFanpEMGJiM0hlRkpySWZxS3ltRUJYWVFnRmVCMEY3VWg5MWlscG03X2V5bFR0WmJnMm9Yb2N3Rkw2YmJuZjVKbDFqUEtvQXVGQkZycjhBZTdReVNqa2ZQTHhTak5WSjRsSWJsT1lCRWc?oc=5",
+     "source": "upi",
      "feed": "Fidelity news",
      "published": "2026-12-23T15:21:27+00:00",
-     "snippet": "Data of customers of Britain's Fidelity International stolen in cyberattack Yahoo"
+     "snippet": "Data of customers of Britain's Fidelity stolen in cyberattack upi"
     },
     {
      "title": "Australia blames 'criminal syndicates' as Fidelity confirms a breach - The Next Web",
@@ -1028,6 +1004,30 @@
      "feed": "Fidelity news",
      "published": "2026-12-23T12:23:50+00:00",
      "snippet": "Fidelity International Data Breach Exposes Personal Information Through Email Platform CyberSecurityNews"
+    },
+    {
+     "title": "Fidelity data breach exposes UK customer details - Computing UK",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNRl81Sm40WUZvN1NvS2lGTDRKckhURkFTNXNTenh0em5hTG9GQnQ2VVlFWVl3Z0tZOFdiSlZFbDZ4OWcwVDNjZjRLaDdjTTAyMVhhZ0lWMjRhVzUwcDZIUWU2MmRjV3JESmhWZ0tNR0F3YkFNSmt0OGl6QmVyOXFsRzZ5S3JxWkVUc2ZVaDJoZ3Y2OHdYREk2b3J2WQ?oc=5",
+     "source": "Computing UK",
+     "feed": "Fidelity news",
+     "published": "2026-12-23T11:48:54+00:00",
+     "snippet": "Fidelity data breach exposes UK customer details Computing UK"
+    },
+    {
+     "title": "1.2 million Fidelity customers\u2019 details at risk after cyberattack - Yahoo",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOMV9XSWp0U3hEcExGSjBEajlzd1JLc2RrMWF6UEVkT0t1c0ZxdzFDUEZCZ2Vqcmo4Qk9XQ2ZQRW9SVmgyNFJDaUttNlNyNkhIOGgxektFMUd4TFh0cVFoVjNQaXJfVEU0cXJ6d3FfalV0XzBRVUZjZXFvNF9aSzhrSkdSMVlZS0lvZnBnemVaa18?oc=5",
+     "source": "Yahoo",
+     "feed": "Fidelity news",
+     "published": "2026-12-23T11:05:10+00:00",
+     "snippet": "1.2 million Fidelity customers\u2019 details at risk after cyberattack Yahoo"
+    },
+    {
+     "title": "Investments group Fidelity latest firm hit by data breach - The Independent",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQRDdub3ZOU1RsV1V3bGgwOHo4TTAyb0NNTkZ5ZWFycmtXTlk2b3B4cXhpZERzOFVHTjhkbzIxdDlkSEx1OENETS03aXZmTDdtMHBOMXZJencwUWtSeFYtcGVPa25BLXlONEFncWVxSXowWkRJQXFFUUpqQTdjZFliaERGOVlZckpXbVdXdFRn?oc=5",
+     "source": "The Independent",
+     "feed": "Fidelity news",
+     "published": "2026-12-23T10:50:00+00:00",
+     "snippet": "Investments group Fidelity latest firm hit by data breach The Independent"
     }
    ]
   },
@@ -1036,204 +1036,204 @@
    "blurb": "Top US national headlines.",
    "items": [
     {
-     "title": "Oklahoma officer who used Taser on 70-year-old woman wasn't fully certified, records show - CBS News",
-     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE4zdk1sd2FMeG9WM3ZacHBGbGhVbWtoaUJzbFR4Y1czdWlkd0g4WG9DU2p0dzlaV1AzNzM4WEdzTG53WTdxWUkxdXozejR6U3NsbXIweEthbG96cThlWTJHc0Q5ZGdzSmxSVnNiQ2M3dDZna2F2ZDlCcFI3SWE?oc=5",
-     "source": "CBS News",
+     "title": "Tulsa basketball player's Christmas plans derailed by ICE detention. Now comes a major twist - USA Today",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTVFvNGw2enZUZnpTM1Jrak9sTml6Zk9oeVd0aGMyTGlqQ2poclMtcUNmRTZRNTBLLTA0Tl9FbUl3ZUktZzBTQ0Zrbkw0N19rNzNFMHozZUc0X3c4U1d2NVhlNmtMSk5VenVZV1ZkLWxaZ09tZk9YVV9mQ1JLOGtjdHRGRFpaY25CaHc5aHlXeHdSNFdfQ2pja0RsWUpIdjlvQl9YcU51TGN4dHhOWVg3MUdwQWdfMzd0?oc=5",
+     "source": "USA Today",
      "feed": "Headlines",
-     "published": "2026-12-24T18:32:00+00:00",
-     "snippet": "Oklahoma officer who used Taser on 70-year-old woman wasn't fully certified, records show CBS News A cop tased a 70-year-old. Now a small town faces the national spotlight USA Today Cop Who Tased 70-Year-Old Woman Was Not Certified Newser A 70-year-old was tased three times. Oklahoma must do better..."
+     "published": "2026-12-24T22:26:00+00:00",
+     "snippet": "Tulsa basketball player's Christmas plans derailed by ICE detention. Now comes a major twist USA Today Tulsa's Brent Moss released after ICE detention for overstaying visa ESPN Tulsa University basketball player Brent Moss released from ICE custody, attorney says News On 6 TU basketball player Moss..."
     },
     {
-     "title": "US, China agree to extend trade truce for six months despite chip tensions - Reuters",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSU9ady1hTzdBNUE3cnp3SXNCd1JhV3BhX2g2RUg5ZG81RXZVTC13V0xTOElyMUNzcUp3bzhxUG8zYWVxX2JtUHU4UnllY3dEVXFMcHRHVEVKaGJjRTFJYlFXM0dINjVUdG0weTRPdE9ZVkp0M2VxTzBRTHBZSXlQOFFKTWJ1STBRS3FnVlpoV1ZUYVk5VXZ5WDJyZEJKZw?oc=5",
-     "source": "Reuters",
+     "title": "3 Workers Killed at Warehouse Construction Site Near Laredo, Texas - The New York Times",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5PZ1ljT0w3X0dJVHdvTmpCbTZIdGVUSzdja1pta3hBZ3pHQzJhY3E5cFY1Vk42MHVQcTlRa1pTTVQzRVRpd2FsVFdGdGk4X0d6ejkxa0l5SXphREJrRGRUS2QwbWlQOE51U3FYTkRzU0JOa2h4VllIem4wcXRLRXM?oc=5",
+     "source": "The New York Times",
      "feed": "Headlines",
-     "published": "2026-12-24T18:23:03+00:00",
-     "snippet": "US, China agree to extend trade truce for six months despite chip tensions Reuters The World in Brief: America and China extend trade truce; Russia-Ukraine Christmas ceasefire frays The Economist Trump Secures 6-Month China Trade Truce. Congress May Have Already Ruined It Yahoo Finance U.S., China..."
+     "published": "2026-12-24T21:59:00+00:00",
+     "snippet": "3 Workers Killed at Warehouse Construction Site Near Laredo, Texas The New York Times Gusty winds from powerful Christmas storm cause Texas warehouse to collapse, killing 3, injuring others FOX Weather Webb County sheriff identifies 3 killed in Laredo warehouse collapse ValleyCentral.com Gina..."
+    },
+    {
+     "title": "Minnesota snowfall totals: Nearly 8 at MSP Airport, over 15 up north! How much did you get? - 5 EYEWITNESS NEWS",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOa2xYUF9adUxlVjkxY2lEU052d28tWmh6b09yQ1lYLWExTmhiaWV1am9CZzhUSEZWZVJIS3pkajZmaWNWWWNGQWc1QkFnSFFGRFRIc2E5OGJtaTNVdTZEYUdmX09zaENlNFMyNUhBV2djekdpN3g3ZG9iM3UzNTl2eDFTOTBJbGRnMHV4V0pn?oc=5",
+     "source": "5 EYEWITNESS NEWS",
+     "feed": "Headlines",
+     "published": "2026-12-24T21:30:58+00:00",
+     "snippet": "Minnesota snowfall totals: Nearly 8 at MSP Airport, over 15 up north! How much did you get? 5 EYEWITNESS NEWS Minnesota weather: Snow totals so far as of Thursday morning FOX 9 Minneapolis-St. Paul Analysis of winter storm totals and what\u2019s next for Minnesota Bring Me The News The Local: Snowstorm..."
     },
     {
      "title": "Ohio \u2018House of Horrors\u2019 family saw child welfare workers nearly 40 times - NewsNation",
      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZG5wVkJKemtzYkh6OFhxNmZzOEFrd2tERzI5dFNhY3RXVTloVlJRSjA5bzNfM2xCaWtlU24yRjZGXzNBa2RFQnctOUJLZkEzNlF0VXhSVm5Mbk9GQW5MLWZHXzk2dWNZYzYyX2hvS295ZmRoSEZvcS10aUNfWWxfd09UcklVMjRfZlFWU29KNHQ1UTBfNnVhWktSRFZHV2tSSHfSAacBQVVfeXFMTXNQNzBOQUtmVkFkY0NTcThPVGViUEQ5cnhNenItbHR0UC1oLVhkNkN3OFY4blNIZjRQNzBNU0lNb21vZnE5Um0zRTJCRFFrbGFMaUQwaTVOTGoyRGcwZUMxc3FLQkMwemJ2RUEyMC1HdFdNeU5wdHNBT2pFRFlMMEUtSDNVb3BtRWdiOVo2bEF2NmtvNHF5NEdwMFViaVRrOC1KX1E0Znc?oc=5",
      "source": "NewsNation",
      "feed": "Headlines",
-     "published": "2026-12-24T17:38:39+00:00",
-     "snippet": "Ohio \u2018House of Horrors\u2019 family saw child welfare workers nearly 40 times NewsNation See more headlines & perspectives on Google News"
+     "published": "2026-12-24T21:28:52+00:00",
+     "snippet": "Ohio \u2018House of Horrors\u2019 family saw child welfare workers nearly 40 times NewsNation Ohio governor urges reforms after review finds there were 13 reports alleging abuse of 16 siblings CNN \u2018House of Horrors\u2019 Mom Elizabeth Siders, 34, Gives Birth to 19th Child People.com Elizabeth Siders Gives Birth..."
     },
     {
-     "title": "The weather outside is frightful: Christmas Eve travelers face delayed flights and flooded roads - AP News",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMkZSN0pOaEVDelN3endpWGZRVjV3WlVneGg2N0REaUJzVDVsZDlrbFJxNE9rVGIwUC1SZno2VWM0RF9sNnk5RURqbTNlanQ2d0hTWVNpQWgxV0h5U0xOU19CLXZaS0g2WUlrRWhCREFIZnlnRDZ2VHlxdFoxM0VmUERVVDQ2b0FsRi1YSHg1dDJSb3NNZlQ0Wi1Gbw?oc=5",
-     "source": "AP News",
-     "feed": "Headlines",
-     "published": "2026-12-24T17:36:00+00:00",
-     "snippet": "The weather outside is frightful: Christmas Eve travelers face delayed flights and flooded roads AP News More Storms Are Set to Bring Rain and Snow to the West Coast The New York Times Christmas week storm threatens travel across the U.S.: What to expect day by day Yahoo Live updates: Flash flood..."
-    },
-    {
-     "title": "El-Sayed accuses Wall Street Journal of libel, demands retraction over opinion column - The Hill",
-     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1vMHpLeExkWk1MWWYtT0t2TUY1dDAtY01TN0NJSVRoUF9aQ1NJTGFWc3k1LW9DLUZBNUUxVWZNdFR3UGNpZkFiQ0FxZVFaTDFueFFGUHhWdGNJSmxLX0pyYm8yM1ZneVBzWExtUDc2Qjhzd9IBd0FVX3lxTE9YZGNSSU0yRGxlRjdwU1BJUkdvVWRGNzBJdWJFQzNpZDltZjd2anp6VkxELUNmVWtNUUx4RHRHallUemFHVUVJdnFlT3NnR3EyeFN1aTlfa2VZejZCUVltUVBVTVJIRXJRSDJFd2R5dU5BTV9ocGxv?oc=5",
-     "source": "The Hill",
-     "feed": "Headlines",
-     "published": "2026-12-24T16:44:00+00:00",
-     "snippet": "El-Sayed accuses Wall Street Journal of libel, demands retraction over opinion column The Hill Opinion | Abdul El-Sayed Distorts the Holocaust WSJ Wall Street Journal Issues Correction After Getting Called Out by Abdul El-Sayed Yahoo Abdul El-Sayed Remarks on Holocaust as He Calls Israel\u2019s Actions..."
-    },
-    {
-     "title": "Trump shocked by the size of his own $1.4 trillion farm bill: 'If I heard that, I probably wouldn't have approved it' - Fortune",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQREdsOElSVGtvUWduV0h5dkFpRU5ueFNzaUNuT0tQU0dRdEJVS25GTGRzSVJTelhwVndQTHZNaXhXejBJMzh0NS1VSEhmZFo3b0JZa2loY3ZaTE5oN3Q2dEFyUDlKNThzWjkzdVNKSnNhSjBzNXhtRlJleUtjRVFZcURwOUR6RHpBMXlmdEJnR2dfQ242akQ4N083dw?oc=5",
-     "source": "Fortune",
-     "feed": "Headlines",
-     "published": "2026-12-24T16:33:00+00:00",
-     "snippet": "Trump shocked by the size of his own $1.4 trillion farm bill: 'If I heard that, I probably wouldn't have approved it' Fortune Trump Signs Sweeping Farm Bill Into Law With SNAP Cuts Delayed The New York Times A 5-year farm bill to expand ethanol in gasoline and delay SNAP changes becomes law NBC..."
-    },
-    {
-     "title": "Utah woman, headed home for Christmas, fatally shot by police in Oregon parking lot - NBC News",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbno5SzRhMEV3SmJZUnAtdmVfT0hzVHRUUm9ONTN5RmFsckRQMURrRjNJU3NpV2Rmb0pOc0Z1WERsTVNrNTE0bzBqRjc5bTI2T21kMXFkSzRlZTdFVHBWdTFhbFZfUmUtQjBMU3FIVjZuX0s1WEd4d1loRU9WVWpEaUJramstaTJ2bmYxRWxLRFVtWXczazQ4clhudWpyTWE4T3c?oc=5",
+     "title": "Family of girl wounded in Oregon school shooting sues suspect\u2019s mother for $100M, alleges she ignored warning signs - NBC News",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdHVUQllwZ1d1VE9MTHprbkswaDU5dC1VQ19HczY3SXFWR3RDWlFpdzIyRlhfTGIyWHMxd0hBV1N2ZlFrZlE2WnJuN0NLRzR1dnZkTXVFaWRWT0x0b0F0WncxWmVfS2U0bGhEU0ZCZVpqRkJ6cHU2cXdweVZTdk05eV9MV216MlM0OUdFNVJyRGpvSk1uSGRlaXMzVjhsUjNwYTdaTG1mUkw0cGkza1huYQ?oc=5",
      "source": "NBC News",
      "feed": "Headlines",
-     "published": "2026-12-24T16:13:15+00:00",
-     "snippet": "Utah woman, headed home for Christmas, fatally shot by police in Oregon parking lot NBC News Family of woman killed by Burns police say they\u2019re \u2018kept in the dark\u2019 about details of shooting Oregon Public Broadcasting - OPB Oregon store receives threats after police fatally shoot Utah woman in..."
+     "published": "2026-12-24T21:09:19+00:00",
+     "snippet": "Family of girl wounded in Oregon school shooting sues suspect\u2019s mother for $100M, alleges she ignored warning signs NBC News $100 Million Lawsuit Filed Against Mother of Bend School Shooter The New York Times $100 million lawsuit for 7-year-old survivor alleges Bend school shooter\u2019s mom was..."
     },
     {
-     "title": "Trump officials square off at party with one threatening to \u2018destroy\u2019 the other for bad-mouthing him to president - The Independent",
-     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxONnRDQUtRR00yXzdtQmtoTVd5Tl8zQzE3b2JXZ282OGhua3VWOXpTVDhjMG1DRjVXZW5ROUhuVkYtVE51VkFjdnVqWEFsNDIxZDhyMWZtaTZnVzlPU1ZBOWNoRnpNX0tWR3VUdGkxY3kyUGoyRFdpRFBfMnR1Vjg3M19pNUY5TDROODJ3X1h0UGJLRXhMRVBZcTY2MHdkV1Q2R0dVQk50NnptN2wwSnpXYkVhTFRKZE1fSTRVUzJLbXYzRTlkVXFUelJR?oc=5",
-     "source": "The Independent",
+     "title": "Man shot in stomach after 2 people in RV ambushed by gunshots - KOMO",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZ1JOMEtJSHlaRFJLQkRFLTc4U2E2REFtQUlWM2JRYXVLaG0xYm0tczRGZlVuSEZqSEYwaXNFRGVxZktfVkU0aFJ6NlA2bGhhOS1TaWpuaG1BY1NjRjVQMXlTZW1DYVlEeWQxZ2JhMmZwbjI4VFBqTWlLQ2pQRzhaeFAxWFNVNW1xYnJKR3A1LWR5QnhSeG5lOQ?oc=5",
+     "source": "KOMO",
      "feed": "Headlines",
-     "published": "2026-12-24T16:07:00+00:00",
-     "snippet": "Trump officials square off at party with one threatening to \u2018destroy\u2019 the other for bad-mouthing him to president The Independent How a small Mar-a-Lago gathering erupted into a clash between Trump officials: \u2018I will destroy you\u2019 Politico CIA Chief Swears He'll 'Destroy' Fellow Trump Official \u2014..."
+     "published": "2026-12-24T20:58:17+00:00",
+     "snippet": "Man shot in stomach after 2 people in RV ambushed by gunshots KOMO Man shot multiple times in West Seattle KING5.com Westside Daily Briefing Westside Seattle Man Shot Three Times Near RV East of Westwood Village, Road Closed Hoodline Man shot multiple times after gunman fires into West Seattle RV..."
     },
     {
-     "title": "Pregnant Netflix star blinded in terrifying NYC bleach attack - NewsNation",
-     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQNUsxbUtzQVgyOXRadUZ6TUtITTZpRHhmYTdleTFrTmhVSlRaUG5YcHFNajlyVG9JYTJ4VHdfb1h6dUlablNWQkJUYlMyTzRSSVNqNUxTcTJaajJyNDZjRnlUQ1lrNFQ3NnpMZEZkanJncEtxanY4THJMQUZ1VnExdnRiVG1xanJyaG9jT9IBkgFBVV95cUxNOXhUcWg0cm9kTHZMWWdJWlgteGJwSEVobDNXRE15QzZ5a2luRTFhb3lPLXRlMU82VWo4ZVlud2prMVAyYmRJNVprS2xVbmgxRkFfN2sxU21Qb2Z5bFVUcERnMmM5NS1tZ3l4SF9ENUpSQ1ZIMG5CLWlROEl5bVZLT1RLTnZ0UHpWTGVLZDVJbzZkUQ?oc=5",
-     "source": "NewsNation",
-     "feed": "Headlines",
-     "published": "2026-12-24T16:03:23+00:00",
-     "snippet": "Pregnant Netflix star blinded in terrifying NYC bleach attack NewsNation NYC powder attack suspect linked to 2 incidents in Manhattan ABC7 New York Woman arrested after two alleged bleach attacks on New York subway The Guardian Outraged straphanger lashes out at serial psycho after subway station..."
-    },
-    {
-     "title": "Christmas Eve storm could break all-time winter rain records. Here's the latest Boston weather forecast. - CBS News",
-     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNRFlSQWJyTlQ1dGwwRmpzb0RFQ05vQ2lqc2ZzVHRldkpsX0kxV09PRDFBVjV2alNSNGZzX1MxUlRpTU1Yc203enhjN1htQVZzQkdTSUtWMFJVQjBLaGcwZ1dqU0JxNWVBbHN4VlktWUZKUjRIT2JLZi00bUIwdDNiWDlkQVE?oc=5",
-     "source": "CBS News",
-     "feed": "Headlines",
-     "published": "2026-12-24T15:42:59+00:00",
-     "snippet": "Christmas Eve storm could break all-time winter rain records. Here's the latest Boston weather forecast. CBS News Christmas Eve storm: Expect high winds, downpours, flooding across Mass. WCVB Rhode Island Energy says line crews ready to respond to power outages during storm WJAR Grinch storm..."
-    },
-    {
-     "title": "DUI Santa arrested after crashing his sleigh on snowy road, slurs: \u2018I\u2019ve got a lot of s\u2013t going on\u2019 - New York Post",
-     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQZnBHcTVpYkpZaXY2WlBjdlJXeThHWFlWYTBwU29lS2RlQl94LVo0N3VPREZxQUZJN0xKR3B4U1RGLWlHVjNnbHRyS0dZTDY4Mk1TR2wwTHY3cFRmLTI4RDRWTG5mTnhBamdqY0FLMTVTN1haT3ZuQXdhTFdRaXl2Yy15WFg1ZUZoYXpYeGk0ZFVSQ1FVMF9wUEV2QzNrVE44YkZ5bHgxRmk4RmJ5bk4teW5QYk1mdk9ZSk9UZE5wX0tKVzMzQUMzYUdMUGVRQQ?oc=5",
-     "source": "New York Post",
-     "feed": "Headlines",
-     "published": "2026-12-24T15:08:24+00:00",
-     "snippet": "DUI Santa arrested after crashing his sleigh on snowy road, slurs: \u2018I\u2019ve got a lot of s\u2013t going on\u2019 New York Post 'You've arrested Santa': Man dressed as Santa Claus arrested for DUI KING5.com Santa-suited driver jokes 'You\u2019ve arrested Santa' after suspected DUI crash in North Bend KOMO King County..."
-    },
-    {
-     "title": "Judge dismisses challenge to planned Trump library in Miami - The Hill",
-     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZVIzcXN2YjZRSjNRSkdWNDcwdTU3dVItcXNFaHZyOEY0NjBuNUZHUWFDVGtNVkRzT3o5cUJrdXgxQWtaVlh0aXo1aDNiOXU1elo2VUUxMHpUX1A4dV9TWUVxRFdMLUdNRlJOVGE2am8zN0VuUmw5ZlpOZlhKeVk2aFdiLW8xajF3eEZkTktIX1NweHpVZkHSAZsBQVVfeXFMT1BrVm42S1d4bEYxaWlJZlNxamJ5WE5FMnRQOEtneWFZMDg4S1pYS1dTazYyN21TVkRuRXNzeUNnLUJjYm1qOVcycGZIM2hMNlVyaXRNSVhDajlkNjJRYWZScVNmSFNtTFlZNWtRMkNSUTBxbmJKU3dDNWg3NTRwX3Q4cklnYUZnYlpoRXZuVVRub0thTUdHMzlBTjg?oc=5",
-     "source": "The Hill",
-     "feed": "Headlines",
-     "published": "2026-12-24T14:25:00+00:00",
-     "snippet": "Judge dismisses challenge to planned Trump library in Miami The Hill Judge Dismisses Lawsuit Against Trump Presidential Library The New York Times Judge throws out lawsuit challenging Donald Trump\u2019s planned presidential library tower in Miami AP News Judge tosses legal challenge to Trump\u2019s planned..."
-    },
-    {
-     "title": "Minnesota snowfall totals: What city got the most? - 5 EYEWITNESS NEWS",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOa2xYUF9adUxlVjkxY2lEU052d28tWmh6b09yQ1lYLWExTmhiaWV1am9CZzhUSEZWZVJIS3pkajZmaWNWWWNGQWc1QkFnSFFGRFRIc2E5OGJtaTNVdTZEYUdmX09zaENlNFMyNUhBV2djekdpN3g3ZG9iM3UzNTl2eDFTOTBJbGRnMHV4V0pn?oc=5",
-     "source": "5 EYEWITNESS NEWS",
-     "feed": "Headlines",
-     "published": "2026-12-24T14:03:23+00:00",
-     "snippet": "Minnesota snowfall totals: What city got the most? 5 EYEWITNESS NEWS Minnesota weather: Snow totals so far as of Thursday morning FOX 9 Minneapolis-St. Paul Mail carriers are dashing through Minnesota's holiday snowstorm Channel 3000 Minnesota's 1st major winter storm underway: Latest forecast,..."
-    },
-    {
-     "title": "Fourth Clubgoer Is Found Dead in Brooklyn Creek - The New York Times",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOWnBRU014VDZqUkNhSGg1Rzk4RVF4QWxWSE56SUs4Y0Rvc21IaXV4SGVHQnFfR05hNDRhLXZmbDVoeTJ2cG5aOHVFbWdhVDRzRWp2TGREcmlHUjdQNVcwOXVFVl9oOWxvbFBNQXJtSWpJeHhQb2V4a3RBdjBuOFowUF9pNGI4amxOamt4NlJB?oc=5",
-     "source": "The New York Times",
-     "feed": "Headlines",
-     "published": "2026-12-24T13:58:00+00:00",
-     "snippet": "Fourth Clubgoer Is Found Dead in Brooklyn Creek The New York Times Body found in Newtown Creek as friends mourns missing Pacha New York attendee Keith Nakanishi Brooklyn Paper Man goes missing after leaving nightclub that took over Brooklyn Mirage site Brooklyn Eagle Another clubgoer is missing..."
-    },
-    {
-     "title": "For Pilot Who Fled to Russia, a Life of Puzzling Turns - The New York Times",
-     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPYVdMU3d6azJ3QlRyMUpTWXJaOENYYUU1STFDa21kUlEwRTAzdTBUeFl3Rk9MZkNlQV9FWTloNVM4SXVFS0QybVZjaFBQbkkwYkpBd3I3TGY5Qm9ZUG1BOW4wYnZaU1NVdmp2RVdBSndlWVlsZndmVEwyd3MtUVdFQ3kxcEtGUQ?oc=5",
-     "source": "The New York Times",
-     "feed": "Headlines",
-     "published": "2026-12-24T13:41:22+00:00",
-     "snippet": "For Pilot Who Fled to Russia, a Life of Puzzling Turns The New York Times \u2018This is my new home\u2019: Andrew Mahn, pilot who fled New Hampshire, says he has received asylum in Russia The Boston Globe An American Accused of Hacking Motorola Vanished in a Plane. We Found It\u2014and Him WIRED Journalist says..."
-    },
-    {
-     "title": "Man dies after NYC subway station attack: NYPD - PIX11",
-     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVlBsVmh0QmFDbldOazNxNUQ3WW5CdkEwdE1YMFRUcTBwdkl4RGRsNXR5MEdyMW5mLUZRRW5KYWVGZFZsU0dQWHRUQ0w1b183SlJIYWo5MEJrSVdJQXlVUDJZdUxfZUtTZmZmdTI1aGEtTFktLUJXcXB6d3B5ZW1xTjlTUmdTN2fSAYwBQVVfeXFMTzZEalN4M1k4SldJaTVPYjJhZzRGaU5oeUVWSDFDXzFIMTNpU1dWTFVSN2lheldabFpQVG5CNWJJN0p0WHl2bS1JbGFpb1pmZnozUGRBS1o1YkkyX2dTNURpN0lmZzk4Sm43VDU0ekt0RVhOOWMzeV8yYV9rUWpjdzh4dWcxN2M5cjIzRlg?oc=5",
-     "source": "PIX11",
-     "feed": "Headlines",
-     "published": "2026-12-24T13:05:06+00:00",
-     "snippet": "Man dies after NYC subway station attack: NYPD PIX11 Brooklyn subway punch victim's death ruled homicide ABC7 New York Police Say Man Was Fatally Attacked on Subway in Late November The New York Times Brooklyn man's subway assault death ruled another subway homicide amid train safety fears..."
-    },
-    {
-     "title": "Michigan Weather: Snow squalls possible, dangerous travel conditions on Christmas Eve - MLive.com",
-     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQOUVySVJQRzBHWTRSb3YtWUxOX3lvaDRNQnhzU0xRREtlWjFSNjU1U2RVaGNXenFSZFl3c1FPVnNOVmN0WmVhMnFVUE40Y3MzZEx6Qk5FRWhoN2N5Z3VlaUZBQzhVcTBBZ0pyWkFpeGxpMWtacWxMRGoxTUFEVXVYSWhMQUFWdU0tanNhQXNPa0VPd0t5Q3BqTTNZSXEtZnp4TFRUWEdtYlMtVV8zUHFLdnp4Q0VldTVyd0NTQW1FcDd3ZUJC0gHYAUFVX3lxTFBXQ3F2V2dvTVp4dzVHWkJmZ2c5LVVURnlmUk92MTQ5aHlnTGUyZzgwTkZGSGVGWTdxNExLNTBfQ3pDaWVCMjFoWElnMUNNdlYtYWMzRmRLNHdrYnJ5N0xPUFRoR3gwMS14T29CZ2VzaXNFQTMzYVRncXk4blcyRjRsdE9RQW1YYU1JWDJQdmsxNjRqUFYtWEpQTHhGd2pLcVJKcVM5eXB6MGRTdHU0eG12Y3ExaHhMU3RBN2J3VkNZVU5HZG9taVV1Q1RjTzhLS2ZkeHp2ZFpDVw?oc=5",
-     "source": "MLive.com",
-     "feed": "Headlines",
-     "published": "2026-12-24T12:16:00+00:00",
-     "snippet": "Michigan Weather: Snow squalls possible, dangerous travel conditions on Christmas Eve MLive.com What to expect from heavy lake-effect snow, strong winds WOODTV.com Winter Storm Warning: When the heavy lake-effect snow and gusty winds end MLive.com Windy conditions, colder temperatures & a few..."
-    },
-    {
-     "title": "'Get ready for tomorrow': Buffalo shoppers stock up for lake-effect Christmas storm - WKBW",
-     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOYXlSM0N3dm9ObTQtRXVQRkZ4X1JFQl9oLVVYZDFhRlRLVXFPN3FBN0xCQVZ3OHBYWEJTd3Z6cWxFWWxQMlFLS1FOWG9qV3d6TTJHaFNRZ0J5RFRTZ0Z4YmpkOEg3NVBPd2JPQlhTNTJjNkNtSnhHVzZoTFpLOEJia3ZETUpaOUw4YUJ0YUdFcVVFWXgtbmlEUTMyR0E3MlJoSzI1d1dYQ2RxNlFGand5cGJxLVdzTHU4TXdTQ0l6SExJTDQ?oc=5",
-     "source": "WKBW",
-     "feed": "Headlines",
-     "published": "2026-12-24T12:11:53+00:00",
-     "snippet": "'Get ready for tomorrow': Buffalo shoppers stock up for lake-effect Christmas storm WKBW Buffalo and Erie County officials urge residents to avoid unnecessary travel ahead of snowstorm WGRZ See how much snow will fall through the Christmas weekend in any place in New York state Syracuse.com Cold..."
-    },
-    {
-     "title": "Incoming Democrats \u2014 Muslims, Sikhs, Jains and more \u2014 raise religious diversity in US politics - AP News",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNQjJMZWREcUdWTVFrS1MxaHZxbVowZ2I3ZHFYQmN5U3J3c0Y5MWhQeGhRdGdVTkNwdms0a1BGVmJZSFZIWGl2OUZmWE10OF91RTctOUhMSW1ab2kwY1F2UWdLV2dUN2VZaHNTeGxGNTRNOW9OZkN1SjU3cUtMYUhOR05KWEpRc3NVLUtBUndzdlFCdTF4NWctb2c2UUxOZU41eVhoNHp2WEpubzhwRzI0?oc=5",
+     "title": "Police officer shot responding to an emergency at a home in Davidson, North Carolina - AP News",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZG5BcHdzekFhTzJGbmQ1WVVOb2lGdzlabUZwUTI4R0hSQjJlM2NOdmVtd2psVk1JbjdQZEdZU01MR1JqUDV4NWN0c2NZWFd6MDQxS2JfODBJTGN0bVhKTjR4VkplZWlnblVPZVFwRDd4dE1nOGNleTd1SzJDMnF3MVBaVGtKd2w4M3Fnaw?oc=5",
      "source": "AP News",
      "feed": "Headlines",
-     "published": "2026-12-24T12:02:00+00:00",
-     "snippet": "Incoming Democrats \u2014 Muslims, Sikhs, Jains and more \u2014 raise religious diversity in US politics AP News See more headlines & perspectives on Google News"
+     "published": "2026-12-24T20:41:55+00:00",
+     "snippet": "Police officer shot responding to an emergency at a home in Davidson, North Carolina AP News Davidson lifts shelter in place after barricaded situation ends with suspect\u2019s death, town says WBTV Officer shot in Davidson, suspect found dead WCNC Davidson police officer shot Thursday, suspect..."
     },
     {
-     "title": "Where is Santa right now? NORAD tracker maps his 2026 Christmas flight - CBS News",
-     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAyNDkxZlZac3NtRTEzQXVuOWRacGNHOG9HMURMOC1WWE9CQWRNSmdfYlIzZEVaaVVqWmZkdGszbjkydlpGemZWUUxabFhqZ25PUTJKak5NNldZTFpK?oc=5",
-     "source": "CBS News",
+     "title": "Judge rules man arrested by ICE at Seattle-Tacoma airport had rights violated when detained - AP News",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPWDBVdzdDY1hWS0laeUNNRFFVMVpMTWVMMUpoVzN3d1QwaDQwZUdTdHl1Mm1iRnlwS3JCbENlVlFjVlgyLVlYY1BBaXlESjRoeV9jWWpQc2FraUoxMHpTdFEwV21hNEVZSTI0OEk0V0YtVDR2WlVONTJ4NlI3eU5NQlQ0MUVwWDhtVmh3cmhKVDN6amNJcENNZkxJZnJkcFU3SGc?oc=5",
+     "source": "AP News",
      "feed": "Headlines",
-     "published": "2026-12-24T11:49:00+00:00",
-     "snippet": "Where is Santa right now? NORAD tracker maps his 2026 Christmas flight CBS News NORAD Santa Tracker Adafruit Track Santa Claus live as he delivers presents around the world Statesman Journal Tracking Santa Claus with NORAD Audacy Eyes to the skies: Santa-tracking tradition began with wrong number..."
+     "published": "2026-12-24T20:16:00+00:00",
+     "snippet": "Judge rules man arrested by ICE at Seattle-Tacoma airport had rights violated when detained AP News See more headlines & perspectives on Google News"
     },
     {
-     "title": "Flooding expected, wind threat expanded - WMTW",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSzh4bU90b25vNDJ4SkVSSElWd3hONEo0NTY1eXpiQ3oxemdaWnFVM21CdjJDX19MRDRhbUlEdGk4alE2LVFqVFRLQk1tdzZ5MWItNkdpU2NOMWtoLVFlTTN3TVItZnZhZEIyM3hENFl3Vm1ZUlJkYXpCaG1mcTJBeEhsakY2WENwbHBYbjl6SVF0SHN1MjB3R1I4RVFFSGF1Z3pMY2FFT0ZONy1wWVE?oc=5",
-     "source": "WMTW",
+     "title": "Shoppers call for safety changes after fatal crash outside shopping center - WBAL-TV",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQWkt3dWYwNVBPLXA2YmNEUHNTbGNrbmJ5eTFoekZiemZSdDhBbTNldUNkNndRS1dBaWoxT05meHA2b1FLUjVUTUZXTE1DSjJpR2ZwNng1TW9ESkdtZ1o4UW85bHRtY1NMN3ZnanM2R0NOTE8zdzEyOHhaalVrT2xUZlZIMUEwVGN2LWtrZlY0TUdPd3hHYnRHV1pPZw?oc=5",
+     "source": "WBAL-TV",
      "feed": "Headlines",
-     "published": "2026-12-24T11:34:23+00:00",
-     "snippet": "Flooding expected, wind threat expanded WMTW Flooding issues begin at high tide as Christmas Eve storm arrives in Maine WMTW NH Christmas storm: Flood warnings, heavy rain and 65 mph winds Yahoo Christmas Eve storm at Maine\u2019s doorstep, with heavy rain and wind on the way The Portland Press Herald..."
+     "published": "2026-12-24T20:11:00+00:00",
+     "snippet": "Shoppers call for safety changes after fatal crash outside shopping center WBAL-TV See more headlines & perspectives on Google News"
     },
     {
-     "title": "Florida Gov.-elect Byron Donalds recounts past arrests and how faith changed his life - Fox News",
-     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPTWEtSkEwcno5MXRqUTd2U1MzdmM1Z0tUaE9NQ2IxMW9EM2FOcHp3cm84VmFXY19uUVI2bFp6eTVXcXdOdm5zWWJJck1zWDNIZkZWOEtLMGo2bVg3cUdOcVo3RkVveUxnTzBQaVlUQUZYZkEyLWU2NVVwYzVDR29lQ05zbkFaWXR0R3ZuSk15MVBielo3cVBzd0ExSVBaZWcxckhSd9IBqgFBVV95cUxNakRwWHNpLUtTWTBrY0JhWlFhYWhHQ1pzUHE4VkkyS3MtNXBuNFNFTUpQY1RucG5BZlZjU2Z3Z044c1gySlQxLUdsSEFWWWtpRENLQkRTNkpLc2w5N0tGQmZBb1VocEh0bVlzTGRtV1ZNRVJVYURyUHpWYm5RUVNfeXZuUTUxVzNKb3RGclNFaVNCOG04U21tZExaVzN6bU83T0hHRTE1a3hSUQ?oc=5",
-     "source": "Fox News",
+     "title": "Connecticut Christmas Eve storm live updates: Flash flood warning, record-warmth, 60 mph winds - CT Insider",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOc1hLc1BTZ0gwcnAxTUNISXRfVFNsbjhSTmVBQXRLcmJhZy1HTVhuZDRtSW5YeHNzbFhyekt0WkRlR3NpclBBWnBYSWhyajVlV3ZBWTZIaHVTYVd3VDJOQUFMLWdhYnFCLVpRRFUtX1h4c0prOHBPcHNqNjlzaWpBTEIySmUxa3NfaWF1WUZpSjhxNDZzMk5jTDg0aXU?oc=5",
+     "source": "CT Insider",
      "feed": "Headlines",
-     "published": "2026-12-24T11:00:59+00:00",
-     "snippet": "Florida Gov.-elect Byron Donalds recounts past arrests and how faith changed his life Fox News Donalds opens up about navigating race and labels in his campaign for FL governor Miami Herald JUICE \u2014 12.23.2026 \u2014 Florida Economic Growth Council Touts Effort to Bring High-Paying Jobs \u2014 Trump Faces..."
+     "published": "2026-12-24T20:06:58+00:00",
+     "snippet": "Connecticut Christmas Eve storm live updates: Flash flood warning, record-warmth, 60 mph winds CT Insider Winter storm wallops the Northeast, wiping out power and stranding holiday travelers nationwide CNN More Storms Set to Bring Rain and Snow to Washington, Oregon and California The New York..."
     },
     {
-     "title": "GOP aides predict Republicans will back Democrats in blocking Trump\u2019s Red Cross deal - The Hill",
-     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPazItQ0ZmSlBHQ2JKLW5NLTQwMVpnYXMyUTkxMVJmN1lFQWJoUnZmMWhmaTVIYTZTZlNqa3JhZ01OV2htOTNTTnFGdm85Unl4LWY2VlZGcFZXbXRBaVpyVzFnMVZ5aTFQUjdNemhRZzI3TWs5WWxnM2VWbWIwZUlzdEJWdHXSAYoBQVVfeXFMTWF3QlpEUEtBTk80X05EaVRlalQzUVVmd19EdDVtS3M4MXdHenJRbnVZUXNwSDJjQzVrNGhSRlNqSEs4V1pBaUYyaFFncE54TExLZ1V6M0NwdUhJTElHbDhWTFZTRUN0MVZRdTRPRzhmdllfd3Fyakd3TE42eTlVXy10dWFNdWREVUJn?oc=5",
-     "source": "The Hill",
+     "title": "Trump says he'll sign chips export bill after announcing extension of trade truce with China - PBS",
+     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOd01TUkMyRHAxMHF3V1dQM1lUMU9fX2RkVHNiM3FiOXpfYUszQXNHajhJdUtFSnVRdUllZzA2aU15YVVXaVExbDlnTHRxNm8xeUlBNlpWTXIzb3FFQjdzUkVNb3hENU5lekZkYVRYaVRnTV8wUUNCNXBCWXF5SnJaek1scVZFaF9KV3k2R2NxZWR5VW4wU2YyWk1LVnpJV0tYRXJwWjJaZ0hCblhlMmNYRzR2TWZiUXFCR1RVeVpTMTZ3a1dGNmNaMg?oc=5",
+     "source": "PBS",
      "feed": "Headlines",
-     "published": "2026-12-24T11:00:00+00:00",
-     "snippet": "GOP aides predict Republicans will back Democrats in blocking Trump\u2019s Red Cross deal The Hill Opinion | Trump\u2019s Move to Buy Red Cross Headquarters The New York Times Exclusive | Trump Says He Plans to Use Red Cross Headquarters for White House Office Space WSJ Trump\u2019s Time Tax The Atlantic Trump..."
+     "published": "2026-12-24T19:51:30+00:00",
+     "snippet": "Trump says he'll sign chips export bill after announcing extension of trade truce with China PBS US, China agree to extend trade truce for six months despite chip tensions Reuters US and China extend trade truce despite growing tensions over computer chips ABC7 Los Angeles Trump Secures 6-Month..."
     },
     {
-     "title": "Poll: Americans are all over the place on who should run in 2028 - Politico",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZTVfWUtCbVlSRkphQThhSmVTSFBZZVNDa2lEU3B3dWw0NG9ZZDhMVHpmYno3R2h5RDFBT0E1andabF9fMGprUXZHWTRvSXNVcDJYYzdMOTkxUnJsT21IZEg4TWgtM1M0X252bzBiTzR6cHhncndVS3N2R0x2VXlGd2prdUlkd3RWaDhlTjN4QTc1SDg1YU1PeGxB?oc=5",
+     "title": "EXCLUSIVE: White House hopeful Khanna to propose Medicare for All, tax hikes on wealthy, sources say - Reuters",
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNckpVYjJLWnAxZWdDQktXcTNjMlZqc3c3eGVNamphaEtYOFRxODk4MmRRbS0wckFxNXQ1bDdlLTlucW1zNEdwM0dueHlfZjBfZFEyak9lSnlrZDJmOGV5R25zM28tQS1sYVFCM1BFRDFzLXpzVTFGQVpmeVRNN0lldHJkOXotS2xNR2IwWE5FTDlRTUFiLXpCYkRaMVhxZjNSZklDeW91UkhHUFlCVXVTSkFVd0VEWThPRDhLbnNHOA?oc=5",
+     "source": "Reuters",
+     "feed": "Headlines",
+     "published": "2026-12-24T19:36:17+00:00",
+     "snippet": "EXCLUSIVE: White House hopeful Khanna to propose Medicare for All, tax hikes on wealthy, sources say Reuters Progressive Rep. Ro Khanna is pitching a 21st-century 'New Deal' as he eyes a White House bid AP News Ro Khanna pushes \u2018America\u2019s next New Deal\u2019 with $25 minimum wage as he weighs..."
+    },
+    {
+     "title": "Pygmy hippo Poppy gets new baby brother right before Christmas - ABC News - Breaking News, Latest News and Videos",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNaU9jSk94MXRqSmcyallCMlB6YlFmQzFfVXRDeVcxZ1YtTmhJODNoTE9YOEQ1dUlueHZXVDlTRTRDOWdDckd3VGpHRlB5dEt2SFROeDVNa1p0RkhpM3RfSXBNNzRUcGl4TzdFbG9LcnhkcFhWNUwxUEJYN0RwcmZIYVNNV1UyOG5xTDhPWGxiV1VDY0RFT2fSAZsBQVVfeXFMTVRYSDRsalJSLTVFVk5iLXhtb0xFejZMX2pjMXUwUHhJYzg3UUp6Z2Z6bFp2bTFYa1hqanF0al8yX3JscmxuNTBNd0xOblBPRHEyLXQ3YnlQanYyeTY4MUhXZk5sdHBVMGk3dkVSTXJFUGV2aXdmMTVfWUY5X1AtUmNDZ1lsZnBEcEZmWXoxYkx1amJnV0poVWVmUEk?oc=5",
+     "source": "ABC News - Breaking News, Latest News and Videos",
+     "feed": "Headlines",
+     "published": "2026-12-24T19:20:32+00:00",
+     "snippet": "Pygmy hippo Poppy gets new baby brother right before Christmas ABC News - Breaking News, Latest News and Videos See more headlines & perspectives on Google News"
+    },
+    {
+     "title": "NY Gov. Hochul cuts deal to sign data center moratorium bill - Gothamist",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPMkU0V0xGQkRWZmVCcDY1a2F2X0hrTkF2TWlPR24zbTJRb0VmU2UtdE1KeHRxM2ZLLVRkMmI0Tk1Hbzh3d2V2QVFXUnJGclFFTzJBMVliaHNINTFSdVlTQTZzVzFCRzlwSG9BdnZFT2FDVFUzRnI1WENwUXZQR3dTSlRNUl8wNWNLTjY2YTdFSQ?oc=5",
+     "source": "Gothamist",
+     "feed": "Headlines",
+     "published": "2026-12-24T19:18:00+00:00",
+     "snippet": "NY Gov. Hochul cuts deal to sign data center moratorium bill Gothamist Hochul Signs One of Nation\u2019s Most Stringent Data Center Regulations Into Law Gizmodo New York Restricts Large Data Centers Through the End of 2027 The New York Times Gov. Hochul signs data center regulations into law WRGB Kathy..."
+    },
+    {
+     "title": "Trump Push to Expel Somali Immigrants Shows How He Targets Nationalities - The New York Times",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZVNFTm9EOUpyaVhHSnZpcDBEblNTUXNVb1lGZmJtUVFHV2JtbmMwa1NEcF9vMERQblhZWXBJTENPak42Yy15RTdQaUZOT0dZSUhybVFOSUxCc29XYkVGUGpXQ3BiaHZFTUxlVGdVYUlVTG5GYlRGVjlaOWNvQm9UMms2ZzY1dmFkQVA4bVVjZ1RiNUk?oc=5",
+     "source": "The New York Times",
+     "feed": "Headlines",
+     "published": "2026-12-24T18:49:25+00:00",
+     "snippet": "Trump Push to Expel Somali Immigrants Shows How He Targets Nationalities The New York Times US judge temporarily blocks Trump effort to deport Somali refugees Reuters Mullin sets mid-February 2027 self-deportation deadline for Somali refugees The Hill US gives thousands of refugees from East..."
+    },
+    {
+     "title": "Woman charged after powder attacks on pregnant Netflix star, subway rider - NBC News",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcENHLUE2M0lGbDVFMWpCaWlLX3FXSFRNWUtUM3ZQenVDOHVRZG5hR2EtZENHV0llbUFidzZNZHNHVkRia3hrZG5kN015N2oyU055UllSQWZFZG80d2R0U3RyUEl5Qk1LbTdWdFBLekFjeFZuWU9sUjBnMGE3X1JYNGdQTHdwSW9keDNBdC02ZkIyZE5ZWFAxbVZBekVtVmZJQXRnZ3JTUDU3eEFiUWR1Tw?oc=5",
+     "source": "NBC News",
+     "feed": "Headlines",
+     "published": "2026-12-24T18:40:46+00:00",
+     "snippet": "Woman charged after powder attacks on pregnant Netflix star, subway rider NBC News Manhattan powder attack: Reality star Jade Chan speaks out ABC7 New York Pregnant Netflix star blinded in terrifying NYC bleach attack NewsNation Woman blind in left eye after New York City powder attack, suspect..."
+    },
+    {
+     "title": "\u2018MAGA has seen enough war\u2019: Conservatives warn Vance could face political blowback over Cuba - Politico",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBzaWRMdUdKODJTR21vdzBPeVM3UHlfbXMxblRlVFFIdEpDeHJNaTViZlpWY0Y3dWpfakxOaDN1NE1Galk1ckxtUnF3a1djWFhVcHBrLVY0R1ZEb09qY29HaFRaSXY4S1VybzFRNXpMak1TekkwTFIyMGx6Q1NQbGs?oc=5",
      "source": "Politico",
      "feed": "Headlines",
-     "published": "2026-12-24T11:00:00+00:00",
-     "snippet": "Poll: Americans are all over the place on who should run in 2028 Politico What Are Americans Looking for in Their Next President? Here\u2019s What Polls Say Time Magazine MAGA voters split over what kind of candidate to vote for in 2028 The Independent Qualities of the next president Ipsos"
+     "published": "2026-12-24T18:39:00+00:00",
+     "snippet": "\u2018MAGA has seen enough war\u2019: Conservatives warn Vance could face political blowback over Cuba Politico Steve Bannon lays into Trump over Cuba plans: 'Enough' Alternet 'People are fed up': Conservatives fear Trump's next move threatens top MAGA figure Raw Story Republicans Warn Cuba War Could Hurt..."
     },
     {
-     "title": "House Dems show their hand, tap lawyer with history battling Trump \u2014 from impeachment to sanctuary cities - Fox News",
-     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPZXpEYk1JU0NxakhlaF90N0h2MzlSNm54emVjRGRWOE4ydXdteVRqTDFtVmtSQlBGS050dzFRR2dxMVdyVzQzZlkxZ1R6N1JLVDdlOElQV2g0UkgwSmp1eDd4S0t4eko1dEwwbm4xMWtoNkJ1Tl9fZUtud2FoSGs3TWhjVHJ1Q3VQUUhkb000M0ZEUzVpT01oWjA4Q1NkaWVZWm94NDhrXzZudnREaGVsVGJhX3F4Z3h1WXliczdB0gHDAUFVX3lxTE50b2c4TVFPUGxKRFhGNnZPcnVpNG9QYWFOZVNQaFAtMHp3VDNFX05lN2tqakhuNXFQNF9CS2U5SmxXWDdaYmNNU2JDeVlVTXJGRzMxa0kzUGlJLUdxTzlCOVl6LW9jV09uNkR0TDRUSE9iQVNDMnU4V0NkVHRZWmZwdmJqVmFFNFh0M1AxbEpjZE1xTXVudjRhNFNfd216RUx3ZzJYMS1OM25rWjZndy1BVlhSNWgxQUo2STJabTcyYnQ0WQ?oc=5",
+     "title": "Trump says \u2018we\u2019ll figure out\u2019 over the next few weeks whether to take military action against Cuba - NBC News",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNVXM1YUFHc1ZrSjlyb09WUUVMYXR5VWxjRW95OVZvdU9qWFNoLVlyS3BGTGgwTV91YUowd3FLWlN4YzlWNU9Ja3ZfampTTGNFc3UzSThXVE8xVFNCak9IcktzS21pM1BWcDB6RzhRZFRXSWhvWS1nYjNJY2NFVkJpZTFrdEFmSURZa0VGQjRLUnE2U3hfWWVWdTdEQm9EZGs?oc=5",
+     "source": "NBC News",
+     "feed": "Headlines",
+     "published": "2026-12-24T18:38:44+00:00",
+     "snippet": "Trump says \u2018we\u2019ll figure out\u2019 over the next few weeks whether to take military action against Cuba NBC News Panetta on idea of Cuba strikes: It \u2018doesn\u2019t make a hell of a lot of sense\u2019 The Hill Cuba's U.N. ambassador says they're ready to face any military threat from U.S. CBS News The Guardian view..."
+    },
+    {
+     "title": "Trump says he'll sign sweeping AI chips export bill: Report - Yahoo Finance",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZUc0enJaWU13bTFEQnlYblU4Y1pSRHFVTmJOZVliaDZtWDc3RXdQQVRaSUZZUE02VTluUXJBbl80VmVFNDRjMzQzYjVpU3lHTlk4N1NjeXJReWJHRnJQMDNEcmtBTWlraGRZcWVHLWZUY1ROb1RGcTFSNVdpbzZlM0RqRllhaTY3dU5aS3R2dVc4UDVodi1xbndSRXJQZmp3YWk2RzVMeE12cEtTckpsaTZ2QTYyMklW?oc=5",
+     "source": "Yahoo Finance",
+     "feed": "Headlines",
+     "published": "2026-12-24T18:33:42+00:00",
+     "snippet": "Trump says he'll sign sweeping AI chips export bill: Report Yahoo Finance Trump Will Reluctantly Sign Chip-Export Bill WSJ Trump Says He Plans to Sign AI Chip Exports Control Bill The New York Times Congress pressing forward on more chips bills, veto or not Politico Trump Retreats on China Chip..."
+    },
+    {
+     "title": "Judge throws out lawsuit challenging Donald Trump\u2019s planned presidential library tower in Miami - AP News",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNdGE0azJHVWZEeXZJTUtxa1pMbkdiZDFvSloyVVItcVVabktORDlHQzVDRjZPaWM0M0JDNVRiYTRmLXdEQmN4MVcwbXYwRjFzRjhDM18zX1AxRGI2ZzhOZ3NhY3Q3WjFvenlzMk1BVUVJdW81VzNELWNhaTJmX0NiQzZNM3c5VzdWSnJ2WVhNcUk?oc=5",
+     "source": "AP News",
+     "feed": "Headlines",
+     "published": "2026-12-24T18:32:00+00:00",
+     "snippet": "Judge throws out lawsuit challenging Donald Trump\u2019s planned presidential library tower in Miami AP News Judge tosses legal challenge to Trump\u2019s planned Miami presidential library The Guardian Federal Judge Dismisses Lawsuit Over Florida\u2019s Donation Of Land For Trump Presidential Library Forbes Judge..."
+    },
+    {
+     "title": "Oklahoma officer who used Taser on 70-year-old woman wasn't fully certified, records show - CBS News",
+     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE4zdk1sd2FMeG9WM3ZacHBGbGhVbWtoaUJzbFR4Y1czdWlkd0g4WG9DU2p0dzlaV1AzNzM4WEdzTG53WTdxWUkxdXozejR6U3NsbXIweEthbG96cThlWTJHc0Q5ZGdzSmxSVnNiQ2M3dDZna2F2ZDlCcFI3SWE?oc=5",
+     "source": "CBS News",
+     "feed": "Headlines",
+     "published": "2026-12-24T18:32:00+00:00",
+     "snippet": "Oklahoma officer who used Taser on 70-year-old woman wasn't fully certified, records show CBS News Officer who shocked 70-year-old woman had Taser training but was not fully certified, records show CNN A cop tased a 70-year-old. Now a small town faces the national spotlight USA Today Cop Who Tased..."
+    },
+    {
+     "title": "Radical city council goes too far for progressive mayor in forcing $10M police cuts days after chief\u2019s murder - Fox News",
+     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPamtRY3JzWk92Ym00ZEMwRllSSDJOcXZJY2hJaXh4UEczbDFwVkQyUkVqQy1hRmxPSURkYURXNFp3cmpNZDJ0V1RsTnlNc2pYdVVrQURmOWdLWlZkNEdjMVlVZW1vNVJmMGllaER3TDBXbGNuYjZiQ0Y3TnRVY09GS09Wc1Mxdy0ydTY4QklCSkoyRTBGSWZkZXBZZTNpeUprZ2FiY0Rrazh0YWdGdjl1UDdDZXBxZFJfb3dDMS1yU2x4NE94dVpycUJWVVRJZ9IB0wFBVV95cUxQMjc4SjVyRW1HYnEzUDBxRERPUDdtUklDaDhoMVktMlplUVYyNzFwbnI5SnNNWEU2dUxhRV9FUHpiRk1NMEhxR3RLOVdQMGRFSXo0dU9Kei1COHJlSkZJS0hDZWhhNTV3eTczVTFiYjN1WmkxalFNSzVUMkpDOVdhbmFSMENaZVJaY2V5ekE0R01WbUdOcjB3UUFySFBCSTBjMWp0dUU1RzlJSDhZZWJ4TlRlWkJYbGlock9rRzhPVHhHWTFZN0QzekVzelpSMld3MnpB?oc=5",
      "source": "Fox News",
      "feed": "Headlines",
-     "published": "2026-12-24T11:00:00+00:00",
-     "snippet": "House Dems show their hand, tap lawyer with history battling Trump \u2014 from impeachment to sanctuary cities Fox News Democrats have selected their top lawyer to take on the Trump administration - Live Updates Politico House Democrats tap high-powered lawyer on brink of Trump probes The Washington..."
+     "published": "2026-12-24T18:30:18+00:00",
+     "snippet": "Radical city council goes too far for progressive mayor in forcing $10M police cuts days after chief\u2019s murder Fox News Minneapolis City Council overrides Mayor Frey\u2019s budget veto 11-2 5 EYEWITNESS NEWS Minneapolis City Council overrides Mayor Jacob Frey's budget veto CBS News Minneapolis council..."
+    },
+    {
+     "title": "Trump exposes secrets of the White House with construction of his \u2018national security\u2019 ballroom - The Independent",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZS13SXlyODRvazA3d3Q4T0RNY19nalM5NmNOeDR2LWFYbjdLbEZYdTZzTm9pYjRrWnpqbE9PeXB0VHNuYm1UVWRZcG9Nbk1Tak5YeTR0NGE5WWlibzBsSEtiTkxNbnU4anNMSldzRHpBaTliMkdCNjlIR3l5MXRFRHd2MkpmaTNDZGZsMHJaZ1NNYVlLd0tiWlp5aTQwWnVDbU5BbmhhNmxyWGt5ZjY2c1hRaExvYktISFNMSQ?oc=5",
+     "source": "The Independent",
+     "feed": "Headlines",
+     "published": "2026-12-24T18:29:00+00:00",
+     "snippet": "Trump exposes secrets of the White House with construction of his \u2018national security\u2019 ballroom The Independent Trump\u2019s Ballroom Project Exposed Closely Guarded White House Secrets The New York Times How a \u2018Corinthian virus\u2019 came to Washington in Trump\u2019s second term CNN Trump\u2019s \u2018National Security\u2019..."
+    },
+    {
+     "title": "Woman hit by TriMet MAX train after telling husband she \u2018needed to use the bathroom\u2019: Deputies - KOIN.com",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNMTBpa1phRzlfN2dVYTBzZGJ6Q1U2VFFpLXZ4c3NvYlhiQ3AtZl91Y3l4NzZyajdTUzVzU0ZKT2FiX0xJdGtPb3M3OHoyd3BWMF9ucjJ1dDR6MEJ0bGFCQ0stMFdZMXVaVnV4ZnJ2MWN0NnJOT0UyVjU1OGxHTkk0TXRMSHJYdVpXU0RZ0gGQAUFVX3lxTE8xa0t5WmRpQ2l0ZWRHREtQTHRkWE1aakhIaHJfMFRnRDdIb2JKLXdMQUJIbk9rMTlPRV9YZExEVXVReVBOaFZ5akJYNEdOYlM5d3doei1WbnRTbE1Tc2FadG9NMFp6R2Q5a2NmY2tBeG9wb3hZSm9Oc2J3dzFWUUprWE1ycVcyakx1dGFjTG5vNQ?oc=5",
+     "source": "KOIN.com",
+     "feed": "Headlines",
+     "published": "2026-12-24T18:26:45+00:00",
+     "snippet": "Woman hit by TriMet MAX train after telling husband she \u2018needed to use the bathroom\u2019: Deputies KOIN.com Sheriff: Woman killed by MAX in NE Portland 'needed to use the bathroom,' crossed barrier KATU Woman hit, killed by MAX train after stopping along I-84 KPTV Pedestrian dead after MAX train crash..."
+    },
+    {
+     "title": "Hegseth approves Pentagon assistance to ICE for deportation flights - The Hill",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOb012eVk2dkV1Nkw5TnV6bWlRcVlneHZKakZaYzNzeS1ZQzlQa0w1TVp5R3dMNHJ5MWxZbzU5TEg3dS15WlhISmtZRUZta0t0TlhMRlZtUXk5XzZ1cGVZSGhJb3dtN0N5ODB0SGJILXc0OHdIWXkxMVYwNk9DcndicE43U0NIUWtKTHBtcURtRExUNko0Y0HSAZsBQVVfeXFMTjEwYlZadkY2YlBxYi13Q3BTRGV1RE93RlQ4NmVQb1RwZUtrYjZZOVJ3THktXzZGUTJxekt1MnROQ1FTQlJ0TjVVSjZUamlCaFV5QjM2STlkeWt3bEZQaXdlcFBCZGd3Vks1UEozNTBuSk9WREVUSFV1dEZfQk1uMDFvNnRiLTRZSE8xeVNRVjJ0R2ZuWlAwTHhFQVE?oc=5",
+     "source": "The Hill",
+     "feed": "Headlines",
+     "published": "2026-12-24T17:28:00+00:00",
+     "snippet": "Hegseth approves Pentagon assistance to ICE for deportation flights The Hill U.S. military to provide planes, National Guard troops to support Trump's deportation efforts, Pentagon memos reveal CBS News Hegseth reportedly approves Pentagon support for ICE deportation flights The Guardian Hegseth..."
     }
    ]
   },
@@ -1242,12 +1242,36 @@
    "blurb": "Top India headlines.",
    "items": [
     {
-     "title": "4.8-Magnitude Earthquake Hits Himachal, Tremors Felt From Shimla To Chandigarh - NDTV",
-     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNUC1BaWJXdXQ4TTNJVkoxUWR6Ym03NHNqV2k1S0lKZ2k1OGZSOHdqSWFxTTdueF9taG9rdjJycmVkSzdoZTVLbHUzdFF4ZHpmZzcxMmtpaldBT3Q0Q0tQRl9vTGhjeVZxTVphQ3VSUGJmWlcwZkNzeVliTW1YaUhvRzIzZzA2eWNwdl9sZ2FDM1h3UmE1RGV5bE1aNkpwblYxQVJTYXg0YlFGT0VFQ0lTOFNuM2dWbGExUUJWcV94a0NmR2xS?oc=5",
+     "title": "Hours Before She Was Beheaded, Coimbatore Techie Seen With Suspect Boyfriend - NDTV",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOeTMwU0lhaHVxa0Mwa1Z5OFFRM3EwcVNoaEV4bUNvTUtLbk5sRGg5VXg5NVozUUhFOTRhbGN6d3pneThCbUljdFN1MVMweUlSQVFpMEc2T3lxd1pod3J5anpGR2N1TWszaWdBQTVBcnRkOTBaSTFWSXh5Ml9IZDYwa2Z4a21ULWszb1NMc1lzZ3hicERBOVVyRjVvQkpIcXlaOGFiaDBwYnRqOTYzZ1VGRUhxdTlMQjQ?oc=5",
      "source": "NDTV",
      "feed": "Headlines",
-     "published": "2026-12-24T16:51:17+00:00",
-     "snippet": "4.8-Magnitude Earthquake Hits Himachal, Tremors Felt From Shimla To Chandigarh NDTV 4.8 magnitude earthquake hits Himachal\u2019s Kangra district ThePrint Magnitude 4.8 Earthquake Strikes Himachal Pradesh Kashmir Life December Earthquake 2026: From Himachal to Chandigarh, 4.8 magnitude quake shakes..."
+     "published": "2026-12-24T18:17:53+00:00",
+     "snippet": "Hours Before She Was Beheaded, Coimbatore Techie Seen With Suspect Boyfriend NDTV Headless body of Coimbatore IT employee found at crematorium; boyfriend suspected The New Indian Express Coimbatore murder case: Police release suspect\u2019s photo, woman\u2019s head not found The News Minute Anbumani condemns..."
+    },
+    {
+     "title": "Magnitude 4.8 earthquake hits Himachal Pradesh's Kangra - The Times of India",
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPTS00cHZNV0phTUFfbFBTNVN4UnRxVl9zS2x6Tzhaa2o0dURQZWk0ZnBQcTJfcFBXYUpqLVVoWG1CU3BrM180ODdkZ0t5dXpraGVCcHJENDAtajUxV2luZlJMTzNXcWFYVzZFdWVCdGk0dmJEM1NVZzNXOUV2U2VrR0trMTlsV01LNDZuMktGaHdqaHc5OVg0VDBqZl80eFI1cERUa0RoWW02THF4anZ4a3E4Vm9jcjJXXzBtOWVuQQ?oc=5",
+     "source": "The Times of India",
+     "feed": "Headlines",
+     "published": "2026-12-24T16:44:00+00:00",
+     "snippet": "Magnitude 4.8 earthquake hits Himachal Pradesh's Kangra The Times of India 4.8-Magnitude Earthquake Hits Himachal, Tremors Felt From Dharamshala To Chandigarh NDTV Strong Earthquake Tremors Felt In Dharamshala Trigger Public Panic Asianet Newsable Earthquake Of Magnitude 4.8 Hits Himachal On..."
+    },
+    {
+     "title": "Bangladesh Halts Cargo Trains From India Ahead Of Sheikh Hasina Homecoming - NDTV",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPYXRVNHZ3VFVrdkIxV0F5SEtlREo1MWVEN3ZQcGYtLVpMSnk5OHlkbmttajRfcjVHcTZKSXhwMWkzemg3Q2VGZ2pDRzVUWkRNTC04WmEwRjVSX0dEVlRBMlo5SkU4V2Nuc3pOX0N0dWt5OFU3S3Z4V1NoV0hzbkVuWkkzbGt5U2xHMnpJUkROVmYyQjFXanZIUTNMLV9VSUNjb204b0tMRWk5N3ZsNkMtNFEzNG9oZw?oc=5",
+     "source": "NDTV",
+     "feed": "Headlines",
+     "published": "2026-12-24T16:29:23+00:00",
+     "snippet": "Bangladesh Halts Cargo Trains From India Ahead Of Sheikh Hasina Homecoming NDTV Hasina vow tests party survival amid return uncertainty and Awami League's disarray Telegraph India Hasina's party prepares for her return as tensions mount in Bangladesh Rediff.com Sheikh Hasina has come back from..."
+    },
+    {
+     "title": "IT Ministry publishes \u2018online safety\u2019 consultation paper mooting VPN registration, WhatsApp interoperability - The Hindu",
+     "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPVjBETjhqbmNFZHl2Ql93ZFNYcUZEcm1OVTRXYi1GT3BXcHE2YUpXdlpPVHBSVkNzZ2RYajBVUVN2cXFvenZjelNfUC1tQld2OEp2YlpJSFpyaG8tb0NKQm1McVFIek5uQXctTjdFbGhjSlBSbXktcVZMdG10aVdOekUzTFBRY1MwN2VLLU9QTFhEeXBGRXd5UGVMNWJwVE1fQk9TT2ozYXZ5S0pvRXphajdOTlhwdVdKbklSV3Y3djRzWDJsNTdFVW9pZEt6NTFrd0ZtM2RpX2NIRkNzcC1vT3VBd2JNYTBkQmU0U25PV0lMN1lEQ3VuRUZ6Y2RYcUnSAYYCQVVfeXFMT1pVN0JtbmJjNDNINno4Ym1QVDFhV1dpOTFPdVJLMVM2b0JvajZfczZlSkh3RW5OR0stV0s5bnp5SWgwOUNTZE9HZmtDWDI5YWVidy1XOXhuMTFEcnRWdHVySEhKZVBSTFZVWFNoSklpN2EtSG82UmctX21qMGdYTnA4aHk2VVhubURLQXMtWkxEWU80NnVDUDB6TndyVzlrVVlYVjhWMzJOVzRka3dJaGVacWtXYmdpQTJWckg3ZzhzSXBMZEMwWWJZMGN2Q19ubkVRX0lGOHgtT1k5TFFWX2o2Ylg3S3FnQy1yLXBBWm5JXzg5Mjc0dUNXdVE2cU1mU3RicDdiZw?oc=5",
+     "source": "The Hindu",
+     "feed": "Headlines",
+     "published": "2026-12-24T16:11:35+00:00",
+     "snippet": "IT Ministry publishes \u2018online safety\u2019 consultation paper mooting VPN registration, WhatsApp interoperability The Hindu Govt proposes AI content labels, bot disclosures and opt-out from online recommendations Telegraph India Centre Floats Draft Paper Outlining New Online Harms, Seeks Public Feedback..."
     },
     {
      "title": "The Hindu's LIVE updates on Winter Session of Parliament on December 24, 2026. - The Hindu",
@@ -1258,28 +1282,12 @@
      "snippet": "The Hindu's LIVE updates on Winter Session of Parliament on December 24, 2026. The Hindu LS passes three GST amendment bills to provide greater relief to taxpayers | Akashvani News News On AIR Nirmala Sitharaman moves three GST amendment bills in Lok Sabha, promises fewer disputes Telegraph India..."
     },
     {
-     "title": "Delhi High Court slams ex-railway engineers for removing ex-Supreme Court judge as arbitrator - Bar and Bench",
-     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPRkx4VzZFQnpVTnhHZ0FuZ05haDhBYjQtVEVXVk90OFFoSjFqamtQYVFIbVhDdkJ2dG94NEpKVjU3UDhmNWZ3UTJCNU9IM0lYaGQxdnNNRlFFbXZ6c2tEZ2dQdldpRzM3M1ZEQ0lrQk8xTTQ2LVFwQmdtbDJ3UlB0c1Y0YmpYcEx5UUlkRWJqc1BVMGlLMXR1RndCTm1ZVC1DdnhaQXlabC14Q2FMV0toN0dFd0V4dVo2TjBNd0FweU9oNDJMLXlsRVFNVjc3REhBdTY00gHgAUFVX3lxTE1ubW9HN0pvNW5EZVhjQ1N1T2Y1bkgtUVpNbktweW41Y2VUSkNsRXUyUUgxX19rMnJvbWZtNjNBRDNjdUlSclpOZG0zUkRQWDh5VVY4RHdkeG9sOHhveWdEa3RTVUhoQ1VzZW9BRGFDVktObmw4R1d4RmdqaWNYVkdVVlc1R3ZGbThUNDlfOUNvN1dvWVRiUldoVkdVaFNqbHgwWl9MS0xRbktPMEVuN1E5SFRKMGFRNWRQc2lHSHJYcDh3ZHBDQWlULTl3OVNLWDNBYnNMSFV2aG9mNi1ib3JM?oc=5",
-     "source": "Bar and Bench",
+     "title": "\u2018No villain greater than circumstances\u2019: Akhilesh Yadav on Rahul Gandhi\u2019s \u2018gaddar\u2019 remark - The Indian Express",
+     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOdTR0Qll6QmtBdzdJZmVpWU4tSEFqWFEzNEswSXRiQi1qdGR5MXg0d3FuRUpFNmxoeFVIb1BMa2VXa3RlcEdrZ3dzR2VjTzA5b0Y2aVBfYkRNQ3FXWUpYV0lWZ0FqdjZzM0tMTmtPakZfU3ZldVJLbDBlWUIxMXhMc1YycnJhWHJTVmd1MEFxQXJBRlNfdzVXOTYwOWtnazJJeUhBTnFtcEw2TjdPLW5SQXhYU0NCUm45dHVEQ2hyNWhjTzhuMjZMWXdZd9IB0gFBVV95cUxOQmRzVHloendRcFFkODA3S2RRWDg0Um5JWjFnTm41Wk9LeWl5OU40UU9rX0pSUmVwMmM3NEhkbFJOT3JVTmFINW1BVlBaeXltM1l4QVdLTWFTY2NlZENodVI4dy1BZGwzYVdZTk9GT3czR2o5NmhWeWIwRnJ2NXVMb1FsOEFTUWIxYXlCZElJS3VyVG1BVzk4dTJMZzg1cTNITFgxQm1kVHBPUkdSN2lVNTFXZmptaTV2aFFTZTByZHNNX3hjeG9XZm9WalJQRVNIV3c?oc=5",
+     "source": "The Indian Express",
      "feed": "Headlines",
-     "published": "2026-12-24T13:18:46+00:00",
-     "snippet": "Delhi High Court slams ex-railway engineers for removing ex-Supreme Court judge as arbitrator Bar and Bench"
-    },
-    {
-     "title": "High Court Stays Punjab Govt's Women Financial Assistance Scheme, Notes State Was Citing Financial Crunch ... - Live Law",
-     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOSGJpbkhkY3hRaGN0STNYN2R4UjJaQ2JrWTJCZl9XRERjVnFpbGZkbTBQOUNEY3dtdnM0cXV4eUlHUDJuMjgzNUtqVXBoZU0tNjdzekozR2RnZm1MVnp4eGZmNlpBTmd3azdsY2tXRGc1WkZFUW5pWXJ4OVJ6M29CY3ZHWWFtVWFGVTRhc2FvVENyVC1qdnRnSWptT3dVbndFemRBSFdsNEZmV3BVUGl2VkdHc1F1V2lXMXRKSFBQWWF1cFpBV1MyNWQ0REIxNjh6VG5yLWRrSWtJYWtS0gHiAUFVX3lxTFBiVU13b2RWb0k3Wmo4Yjhmek4xRzFGd2Fzc2ZpcEZHaUwydTNTOFZSeVFLVFg2d1BENHRnTXp4THNVdDNxRnFJeGFkeV9yb0tRS0hhMmJQYmVWeC1PNVpRU3BFSkhSN2xDOW1ob3BEOFlCejFMNHRuY3dnQjlNdHlQbHlQZy1nbmUxcU0xVFBvbHZCa3BGbnlWWXloRnd3bG9rNE5CWTJ6R3NLdGlRTGtORnRjTlhOT1JSeUJaamJLdmZncERJZGdudkhfSTJvaGM4a2xabXljTnBERWYyS0U1alE?oc=5",
-     "source": "Live Law",
-     "feed": "Headlines",
-     "published": "2026-12-24T11:46:31+00:00",
-     "snippet": "High Court Stays Punjab Govt's Women Financial Assistance Scheme, Notes State Was Citing Financial Crunch ... Live Law High Court Halts Bhagwant Mann Government's Flagship Cash Scheme For Women Ahead Of Punjab Polls NDTV Punjab & Haryana High Court stays AAP government's financial assistance scheme..."
-    },
-    {
-     "title": "Thought of killing ourselves: Delhi HC Justice Girish Kathpalia slams Collegium for superseding him twice - Bar and Bench",
-     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQYXQ3NEliRkhKM2FmT0Q5YzBQaEdKQkkyYWVXODEyTF9la1JXRTdkTDhuckNYZjhSZlhBY0hTaUlhMFIySjhVOFlTN0dUaFhnQWwzMnpSSTRjel9ZVl9TTkZnZTNSclRuY1lfRE1KRk92a3ZFU19JcWNtcHF4TmtvZmdqRnlPTzVERnFZbzNDV0RjV0dtWktUenpCTG9tNVhaaE10MVNKaTZfaW1wX0VxTlZ6QlNxZDJaNmNhbmx4ZTFzRldPWFJ2Y18zY21rOHdzcEpV0gHgAUFVX3lxTE55d1Q5RTZWVmd2UVB4T1MzQ0plWHZfbW1DbnkzekFMNDF0c0lKTlY1VmxWcjVSS0xzb0x1YnFzbHNPS3h6VVNEaS04bGJhN01XVE5ULTByLWI3RXQ0N1VPbFQzanFWanFzWm1xaWZ4SnVaSFJWZE5QN0VReFFXZF9sblF5SHI1Z3RPSVJnMThPX0JqMnJGbEtUemxxSkZ3d2lDOFRpRmZzSnExbkNVVDJSaUpDbWFfLV9talV2SDZHclpndWZ1NFh1MVN5dHdtRWJuUUN1NlpFcHNHUUVYOFMt?oc=5",
-     "source": "Bar and Bench",
-     "feed": "Headlines",
-     "published": "2026-12-24T11:34:08+00:00",
-     "snippet": "Thought of killing ourselves: Delhi HC Justice Girish Kathpalia slams Collegium for superseding him twice Bar and Bench 'There Is Total Opacity & Arbitrariness In Collegium System' : Justice Girish Kathpalia Mounts Scathing... Live Law Justices Girish Kathpalia and Manoj Jain retire from Delhi High..."
+     "published": "2026-12-24T13:24:49+00:00",
+     "snippet": "\u2018No villain greater than circumstances\u2019: Akhilesh Yadav on Rahul Gandhi\u2019s \u2018gaddar\u2019 remark The Indian Express \"Gaddar-e-Azam\": On Rahul Gandhi's Cue, Youth Congress Goes All Out Against 'Traitor' Opposition Leaders NDTV There is no middle ground between BJP-RSS and those who resist them: Rahul..."
     },
     {
      "title": "Indian Railways' First PPP Hybrid Annuity Model Projects Get Cabinet Nod, To Add 163 Km Of Railway Lines In Odisha - Swarajya",
@@ -1290,20 +1298,20 @@
      "snippet": "Indian Railways' First PPP Hybrid Annuity Model Projects Get Cabinet Nod, To Add 163 Km Of Railway Lines In Odisha Swarajya Centre approves 227-km Hyderabad-Vijayawada six-lane project The Hindu Odisha to get 2 new rail lines worth \u20b911,220 cr under first-ever PPP model Business Standard Cabinet..."
     },
     {
+     "title": "'There Is Total Opacity & Arbitrariness In Collegium System' : Justice Girish Kathpalia Mounts Scathing... - Live Law",
+     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOS19yelVFWjhENVBvRk1KRGw0VnNrdG91Z2NWRXdjbXNzZXJwNHlxdVlUb1lGcHpvWUV0T2ROUTRNNUtmY2lGc3YwQ3RyMnhZRWdmLTJ1R1BTZDU1cDlabk1pdERCN2U3alNrdGw5RVBmcy1iMEdjWHItcHl0M2d4MVpDTzRDQkNMM3JRb2ZSRE5YNVk1VDd0Uy0xcmM3VFBtS2ZmNWk0a1NIR3ZBT0ozcVFoNkxZaHBGem1LbkZCaEU0cUt4ejlwVXhwVGJ0SFQ4OTFLTFdOYTfSAd4BQVVfeXFMTi1oOXZDNnJVSFF3bzRHNFNRYWZTekpKZU5MamZZSFJDZ2dpRHFwYWhPbXRFNURFS0tXU2pPOWdMamZpQTI4TWVLYnJmQ0E3NVNSR2ZkZVFtY0JEQWNIejZ4ZV9Ba1NKdEtmbGJjMXJyOFpyVDE4ZlZNVGNOTVBsS3VuOEU5dDlKMkVnem1SNHVwdDVxbi1qbUx4MHlkd1ZyS0RROG9NTTlJQUxrNkgtY3lZWTFKOGtrUWdzS251cVRXYldDOEFiYVNhQm5ETUVMSHR0T3dlV0ItWDhIVGxR?oc=5",
+     "source": "Live Law",
+     "feed": "Headlines",
+     "published": "2026-12-24T11:19:54+00:00",
+     "snippet": "'There Is Total Opacity & Arbitrariness In Collegium System' : Justice Girish Kathpalia Mounts Scathing... Live Law Justices Girish Kathpalia and Manoj Jain retire from Delhi High Court Bar and Bench \u2018I am here despite collegium\u2019: Delhi High Court judge Girish Kathpalia\u2019s scathing farewell address..."
+    },
+    {
      "title": "Osama in Sikh-identity discussion lands Indian envoy to Canada in messy word soup - India Today",
      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNeHdpa0NjZXNaUDJoUHhvOVd0TVRsS3RCb09zVHc4TXZ2UVRJVFJoWWF1aUpsbF90MWRnVDFoVWpEckpQd3hyR1g5d3ZpTVpONnNxeDZrbWpLbG1uU1h5MUFtN3FZZW1FNzJpTElkdk5Yd1Z2Ym1kX0tPZEcxNkVuQ0VvMDAzZGdMM1BYallNNm9aa0wxZHhBNGNMQ2tqZXhHb2s3MmhvT1JkMnNvbFJUR3N6dTY3WldzbWJDV05tc3ZCUC0xeFVJTXZRZmM2Z0VSY2c0MkFOdE1JLWM4YkJVN0pSRldqMUU?oc=5",
      "source": "India Today",
      "feed": "Headlines",
      "published": "2026-12-24T11:17:34+00:00",
      "snippet": "Osama in Sikh-identity discussion lands Indian envoy to Canada in messy word soup India Today"
-    },
-    {
-     "title": "What exactly is the \u2018humanitarian crisis\u2019 at Sabarimala? - The New Indian Express",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONVRWMlB4WFBoVHVTMk8tWDc0X29pRlpfZ1pscmVmZmhGSVVpcHc0WEhjZ0ZVbkZvaVBCZGdPdmNMZ0tzYmEtRzNtLTEzQ0NGc2hUSGRkSEg2aHkwMjN1cFBObGliclBfRHhzUTdmOEctOG5xM2k0NGtNbFdnUUZKYjNkZkxVaGsxcXFNdmt5N3M2MGNpMFAxbE5ST0hRSVJwWjY3UWkzZTZDVlo0QVE?oc=5",
-     "source": "The New Indian Express",
-     "feed": "Headlines",
-     "published": "2026-12-24T11:06:49+00:00",
-     "snippet": "What exactly is the \u2018humanitarian crisis\u2019 at Sabarimala? The New Indian Express 'How far can we hold nature's call': Sabrimala pilgrims stranded for hours amid traffic and lack of sanitation facilities Deccan Herald Meet proposes more pilgrim facilities at Sabarimala, TDB chief rules out blame game..."
     },
     {
      "title": "New CCTV footage shows DTC bus ramming bikes, rickshaws, killing 8 in Delhi - India Today",
@@ -1314,28 +1322,12 @@
      "snippet": "New CCTV footage shows DTC bus ramming bikes, rickshaws, killing 8 in Delhi India Today Eight killed, 35 injured as speeding DTC bus ploughs into vehicles, pedestrians in south Delhi\u2019s Sangam Vihar The Hindu New CCTV Footage Of Delhi Bus Horror Surfaces. Driver Sent To Jail For 2 Weeks NDTV Delhi..."
     },
     {
-     "title": "Telangana High Court directs State to make Right to Information portal fully operational - Bar and Bench",
-     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNdVU1VkE2TmozeXU2NXA2cEp5aVM4WlpUcDJ5REwxdkJfeDg1WlhaT291UjMzR1F4a1JESFlrS1IxS2ZXLWJLWjdfZkxtWjNIRzVwQktLNFpjTnh0ZllrUEJueS04SGw2R1I5bG8wTmllMWdrd3NwZktLS3hqZzNyWm1vcEJqWmZFek1sU2Q5VTRNdk56VS1GckZzVy04TWkyNFEzNm5SWEpSaC1hejR0TTZCUGJERkFwZ2ZpckM3N0g1LWFiNDBwbUtZTlrSAdoBQVVfeXFMT2FpMFJ0WlFMOWs2RDR3c2dsck1yYVFMTC1nbmNvSzRrRUw5LVh5NUN3RDZ6UkNjSm4xaC1IUmlzb3RNT25uemZJTGFpOEVXeU5RQ1ZUa1NvZ0hzN0puTEtGOUYtVmRaZEZaeEFCcmh3QV90RGN0bm45czFBTF9FS1llcjRmWWthZnhnOUsxc0VucjIyVUVlN2VsYXB4d3EtNmV6OXVra1hxQ0M5V2hubnV2ZDRUdzZ6TzlRemdpY1dtcXRkU2ZEeVc4UkRiZmVJblFpVTVibDFsRUE?oc=5",
-     "source": "Bar and Bench",
-     "feed": "Headlines",
-     "published": "2026-12-24T10:35:44+00:00",
-     "snippet": "Telangana High Court directs State to make Right to Information portal fully operational Bar and Bench Telangana HC directs government to make RTI portal fully functional The New Indian Express Telangana High Court directs government to make RTI portal fully functional Telangana Today HC directs..."
-    },
-    {
      "title": "'Taking cooperation to new heights': PM Modi holds talks with Nepal counterpart Balendra Shah, reviews bi - The Times of India",
      "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPYkE2Q1R2SnotbUNVOTYtakNvWTlSSHhTQUhuT25zYXh2U0VHU0YyZ0VMbkFRQTZhTERlWDdJNVYtMUpkbm11TFU2RG5rUlVWSmlZaV9jcmxVMUlmanF2ZWxYeUlRNFRvYkc2S2pQMkl5WXBXN05QeGpsYUJXX29rUHRjVGFoTTI2cFFpOXduTGJ0dFpNYk5XaVZkN1RWUzJucmZhS1ZUc0MxOEpPWWdFY0RfbE1LeXR6VE5qNXE5RGhYNlRPOEVtbkQxaGhyWUFYdHY1U2ZfZWNSOERJTEVXTkc5LW14QVlybDUyT1JpUERCYV96Rm1qU1hmQUFsQVpNMkZwUjB1bFpuZHV3OXc?oc=5",
      "source": "The Times of India",
      "feed": "Headlines",
      "published": "2026-12-24T10:33:00+00:00",
-     "snippet": "'Taking cooperation to new heights': PM Modi holds talks with Nepal counterpart Balendra Shah, reviews bi The Times of India Prime Minister holds conversation with Nepal Prime Minister Balendra Shah to review bilateral cooperation NarendraModi.in PM Modi Speaks To Nepal PM Balendra Shah, Reviews..."
-    },
-    {
-     "title": "Govt flags revenge porn, doxing, online addiction amid consultations on digital safety - The Times of India",
-     "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOVHdLcVo3UFQzWFIzanZfNWdhenA3NzB6c0ZiRFNQWjR1TXNHcXlNZUdfWVNTNHJjN09YLUNWLUVEZUlUZ094QWFnai16S3Q2S2ZiVVJXQUNhWEVpNTAyTUlyQWJiM2ZaUG1EXzlNWmpUWmJsN0Y0a0xfMlpuelppeG5zVGpia254M2d1Yjc5bm84ckdOanp6RmZLR2JmbHFPN2VPYTlZWkRSUmxRTW9VLXlaS1pGcXpDWWI3OWJqZFQwRmNCWVYzUmpNZlEzcjVWTzFwR3JydzJVZlgxZXdsdUNmOUVFX1U?oc=5",
-     "source": "The Times of India",
-     "feed": "Headlines",
-     "published": "2026-12-24T10:30:00+00:00",
-     "snippet": "Govt flags revenge porn, doxing, online addiction amid consultations on digital safety The Times of India IT Ministry publishes \u2018online safety\u2019 consultation paper mooting VPN registration, WhatsApp interoperability The Hindu Govt proposes AI content labels, bot disclosures and opt-out from online..."
+     "snippet": "'Taking cooperation to new heights': PM Modi holds talks with Nepal counterpart Balendra Shah, reviews bi The Times of India India, Nepal committed to taking ties to new heights: Modi The Hindu Prime Minister holds conversation with Nepal Prime Minister Balendra Shah to review bilateral cooperation..."
     },
     {
      "title": "Former Solicitor General Mohan Parasaran passes away - Bar and Bench",
@@ -1346,6 +1338,14 @@
      "snippet": "Former Solicitor General Mohan Parasaran passes away Bar and Bench Mohan Parasaran, former solicitor general, passes away The Hindu Former Solicitor General Mohan Parasaran passes away in Delhi The New Indian Express Former Solicitor General Mohan Parasaran dies at 65; Kamal Haasan mourns loss The..."
     },
     {
+     "title": "Punjab & Haryana High Court stays AAP government's financial assistance scheme for women - Bar and Bench",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNcVhMdlZYWXJRQm02c3U4MV93Y0xaTm0xN1NuRVdIWmNaRVRUR3VwR3Y4UVU4MUtkaGIxdXpDUXlWNlU4Z3E4TEpNWlpDVGZIVTVRTXExZzVfbmxoUXBYVzFhUjZIZkQ4dzgzSS12elR0eHpfYTl1eW5OXzNYcmViS3duQkxPNnljc0I5RFhabE5KMVBzUGZEN05Pc242a3dTdkxNQjFRQmF1M0poQXlxS0ZXeUFfNjRBOVHSAccBQVVfeXFMTUhkcnJWUW9pRVV1ZnlaUW1qU2d6MHAzRzFZOXBYeDNsOTZEeklIU0N6SzVLLW1QaEZ5cldMUzhHTVV2OEloUDVreXFfazZ5dTdSeVJsZG56ZFpfYURmVE5fcGlmUmF0OEZ5WEhkQnVxMGl4UW1IdnA5WHdJQ1djOXhmM21MU1lfRW5MYWY1ZTV1dnoxNy14MDV0cjViVExaVkVSMlRfbkJKbXdUemE4SF9YWWN5bDNVSVFKQmVISGliY21EUnpEUQ?oc=5",
+     "source": "Bar and Bench",
+     "feed": "Headlines",
+     "published": "2026-12-24T09:40:20+00:00",
+     "snippet": "Punjab & Haryana High Court stays AAP government's financial assistance scheme for women Bar and Bench High Court Stays Punjab Govt's Women Financial Assistance Scheme, Notes State Was Citing Financial Crunch ... Live Law High Court Halts Bhagwant Mann Government's Flagship Cash Scheme For Women..."
+    },
+    {
      "title": "Tamil Nadu CM Joseph Vijay approves 17 industrial projects worth Rs 97,060 crore; Cabinet confirms... - Moneycontrol.com",
      "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOT3lISEVFRHVOTkpyeFhXLUNYWm5RdnBTQWg3WlkwN0NFa1J2Y25Sdko2Vk1ZNEtoZmw0alE4UTE3NzNNQW8yNGJvQ1J2Qk93LV9aaHBEQUdvQmhTSzZJR3Vfb3hDZ0FmUmtOSEpac3VobHdLaE43TGU5LWVmUHRSa0dvM25Db0s3d1E3d3h0S3ZwR3ZJY0VlOVRkbEJ0ZUFYRlU4Q05LTkJnWGc2YVNrMWUzd0htZlFnY01EWDJZc1pMcEhEZW01dnA1UVJWTmV2SktJa2hOVkdia0dOWHlucGVUbVJhejdBd3k0bkJGcTNZamVnOTl5cjBCUmVzb1B2Tlh0Q0V2Z1Z1WmVhY0HSAZMCQVVfeXFMT19oSkhDQWFnX01palB1VmNzNk9ZdFBicXFTd3NOZGtfUXkwYVdtYXdIWGtDTFF4VDNfaTd6SVd3REFObTN1NVBmTTZwSGpKNXhCX2hxd1E4S3c2ZUtWUmFBQnZELVpQcWdQMG5iTktJYTh0Z05ySGt2a3NaQk9jYkZnVFhFeF9aS29Oblk0ZGxXMl9nZFA5akdfOHlHcVphbm12QWtNdlNuWTlBd1ZacE1tdVhMUDU5LVpXOUo5SXU2S0JpOG1uNnhCY2pJdnpHWWNkMGFOYmFZOTZacXBXcDdYTFB3bG1YZUNQa2kxcktGb2JOLVpsaFA0LXdDSXhOX0tsLTQ0SHdrcjZUQTFTbjdxMlU?oc=5",
      "source": "Moneycontrol.com",
@@ -1354,20 +1354,12 @@
      "snippet": "Tamil Nadu CM Joseph Vijay approves 17 industrial projects worth Rs 97,060 crore; Cabinet confirms... Moneycontrol.com T.N. Cabinet approves scrapping of Parandur airport project; committee to assess alternative use of acquired land The Hindu TN Cabinet clears industrial projects worth \u20b997,060..."
     },
     {
-     "title": "Coimbatore: 24-year-old IT employee found beheaded near crematorium - The News Minute",
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUmk3UDd1NlVvMnF2aDVUeDk5dEs0QjN4Z3g5MTZCaEx2WTB1NXZiTDBPdWN6bWJDTHNEdHAxQUY1WXVPUTFBZ1dodGh0UmtKOXcta1lVbk1EYTJVZ2ZfRGxMY2JIM1o5SjBoRnBaZVMtODFjWmZ6UHFhc1JWYUhDUURSTURnX2J2bjhlZHVMempsOHozemFlWHlUSWFSSU5fb2NkT2VvY0pqdDg?oc=5",
-     "source": "The News Minute",
-     "feed": "Headlines",
-     "published": "2026-12-24T07:51:09+00:00",
-     "snippet": "Coimbatore: 24-year-old IT employee found beheaded near crematorium The News Minute Headless body of Coimbatore IT employee found at crematorium; boyfriend suspected The New Indian Express Techie Beheaded In Coimbatore On Birthday Eve, Her Body Found At Burial Ground NDTV Anbumani condemns murder..."
-    },
-    {
      "title": "Allahabad High Court Allows UPPSC's Appeals Against Verdicts Quashing PCS-2024 Final Result, PCS-2025 &... - Live Law",
      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQVzJ6Ni1kZnY2MlR3VzZiMVlzRi1Oc2poQXVvZWRLZThDMFFnYUYwb1J6OUV5MDFGNnhlMEwzUHViZ1BXM2RYTzFLOW1TYlRZQnFpMWJmZDdscXhIZFdPR3VHOVZJVE9EMGVGb3Q2N19ZbDZmemdOdG5QQzVxTHRhWFl1S2NQdUV6dzRqTmxFdkxvcjRDUDU0eXRXQVRvckdLNC1RctIBqgFBVV95cUxQOXBVX1E0NEtaZjJZRTA4NkVjcXJLT2lMOGd5YkR0S3lycnNZR19YOHM5TENkOEJpa2ltT0hCbjhNbUdPRU5jUXB6R0JubDlMWlpJcS1QSk01YWNsSjdpZW5QWjlrRUdpZFdxVVdEMkVRak9jWXdoZE1wVm1GLXl5ZDlXa0E1aUpoYUVocVZPMWxOU3VLalFNZDB5WXd0Zjg1T2ViRGppN2pDQQ?oc=5",
      "source": "Live Law",
      "feed": "Headlines",
      "published": "2026-12-24T07:39:59+00:00",
-     "snippet": "Allahabad High Court Allows UPPSC's Appeals Against Verdicts Quashing PCS-2024 Final Result, PCS-2025 &... Live Law Reservation row: Allahabad High Court sets aside judgments quashing PCS-2024 final result, PCS-2025, APO-2025 prelims Bar and Bench Allahabad HC allows UPPSC's special appeals against..."
+     "snippet": "Allahabad High Court Allows UPPSC's Appeals Against Verdicts Quashing PCS-2024 Final Result, PCS-2025 &... Live Law Allahabad HC allows UPPSC's special appeals against single-judge order ET Government Reservation row: Allahabad High Court sets aside judgments quashing PCS-2024 final result,..."
     },
     {
      "title": "No religious guru or Chief Minister accompanied CJI Surya Kant to Tirupati temple: Supreme Court - Bar and Bench",
@@ -1383,7 +1375,7 @@
      "source": "The New Indian Express",
      "feed": "Headlines",
      "published": "2026-12-24T07:15:01+00:00",
-     "snippet": "Dense fog blankets Delhi as air quality remains 'very poor', 70 flights cancelled The New Indian Express Dense fog blankets Delhi, red alert issued; flight operations disrupted, office goers struggle The Hindu Delhi disappears under thick fog as IMD sounds red alert, Safdarjung records zero..."
+     "snippet": "Dense fog blankets Delhi as air quality remains 'very poor', 70 flights cancelled The New Indian Express Delhi disappears under thick fog as IMD sounds red alert, Safdarjung records zero visibility Telegraph India Foggy Christmas Day For Delhi, Weather Body Issues Yellow Alert NDTV 50 pc drop in..."
     },
     {
      "title": "Supreme Court Allows Woman With 7 Year Experience As Trademark Examiner To Be District Judge, Invokes... - Live Law",
@@ -1399,7 +1391,7 @@
      "source": "The Hindu",
      "feed": "Headlines",
      "published": "2026-12-24T06:29:37+00:00",
-     "snippet": "Bengal mine blast: BJP workers sprinkle Ganga water on road after Rahul Gandhi\u2019s visit to Asansol The Hindu Proud to be considered impure by BJP-RSS, says Rahul on \u2018purification\u2019 ritual The Hindu Rahul cries 'murder, criminal negligence' after meeting kin of Bengal mine blast victims Telegraph..."
+     "snippet": "Bengal mine blast: BJP workers sprinkle Ganga water on road after Rahul Gandhi\u2019s visit to Asansol The Hindu Opposition protests in Lok Sabha over Rahul Gandhi being stopped from visiting Bengal coal mine, road purification with Ganga jal The Hindu Rahul Gandhi proud to be 'impure' after BJP..."
     },
     {
      "title": "CLAT 2027: Karnataka High Court defers hearing in plea challenging answer key - Bar and Bench",
@@ -1407,7 +1399,7 @@
      "source": "Bar and Bench",
      "feed": "Headlines",
      "published": "2026-12-24T06:27:51+00:00",
-     "snippet": "CLAT 2027: Karnataka High Court defers hearing in plea challenging answer key Bar and Bench What\u2019s the row over the CLAT 2027? | Explained The Hindu The problems with the CLAT law exam were well known. Expert panel had recommended changes Scroll.in Over 3,200 sign petition seeking CLAT reforms amid..."
+     "snippet": "CLAT 2027: Karnataka High Court defers hearing in plea challenging answer key Bar and Bench What\u2019s the row over the CLAT 2027? | Explained The Hindu The problems with the CLAT law exam were well known. Expert panel had recommended changes Scroll.in CLAT-UG 2027: NLU Consortium To Move Supreme Court..."
     },
     {
      "title": "HM Amit Shah to attend ground-breaking ceremony of Asia\u2019s first Telecom Manufacturing Zone in Gwalior - News On AIR",
@@ -1415,23 +1407,7 @@
      "source": "News On AIR",
      "feed": "Headlines",
      "published": "2026-12-24T06:00:55+00:00",
-     "snippet": "HM Amit Shah to attend ground-breaking ceremony of Asia\u2019s first Telecom Manufacturing Zone in Gwalior News On AIR HM Amit Shah to lay foundation stone of telecom manufacturing zone in Gwalior today DD News India's First Telecom Manufacturing Zone In Gwalior To Create 18,000 Jobs NDTV \"BJP never..."
-    },
-    {
-     "title": "Former Bangladesh PM Sheikh Hasina plans to end exile in India, return home on Dec. 26 - The Hindu",
-     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOMEY2OTZqZnlFRFllWnBJQzdPTEpSelhGa2l4bjgwX3VhdTF4SWJNbE5XT1dHRk9MUWZiSXhrNy1hYzY1QWxlcDdCZnFsamoxajRpcFlVb0xmclVTYklhaTRtUndiaG9MbHowU2UyREFDX180QWdZd0RQbzBJNDdUSnozY25LTUlrTFMwUF9GcVAyQk9waVZOVUdLMUpub2RHSkp0a0pObzZuNUQydlJlNmNJSVBqWEttc3FTcjVYM1JBX1F5Y1dXT29tMkNkNWNCSjZXNERjSlY?oc=5",
-     "source": "The Hindu",
-     "feed": "Headlines",
-     "published": "2026-12-24T04:29:02+00:00",
-     "snippet": "Former Bangladesh PM Sheikh Hasina plans to end exile in India, return home on Dec. 26 The Hindu Bangladesh Halts Cargo Trains From India Ahead Of Sheikh Hasina Homecoming NDTV Bangladesh: Awami League gears up for Sheikh Hasina's return, date yet to be finalised Telegraph India Will she, won't..."
-    },
-    {
-     "title": "Elephant on truck drinks from water tanker parked alongside at signal, sparks concern - India Today",
-     "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQTXViMm1SU1dPejBVcnFSNlVUR0FJdk9mZFdOZ2hjeGRtQ1R5dWVEYXI1a2JNanp4OHZiR1JJR0VXNVg5TVNiVjYxaF95clRJWV9CdDZvUFpUUkhTS0tuM2ZSdjIwNVBpT1p5QXhhZ1hkM29Lc0h3QjVnbFdobkNMamRCQXJ2bmNQTXk4Tmc3QzBMOHBwWnNrQ05BbENCZjVva2F0R3huZWlWSEpaS3B6MHJVMXBNSi1zUWxHS1kxVTNDNzJ1RVR0bFcwQ2xPdUluZjdpX0pnaUluYjZKVVc3cGtDbUtrY0k4SkZpOW85OXBVSUFRelBzSGZnVdIBgAJBVV95cUxPVzRQb0stcGRZLXoxYzRNbHVwaDV0VEhydWRZdnM2VWZqQi1tMWJYT0NvaGQ2c1F6bUl0akdMOFZ5Z1JzZjl1VnlkSWd5bU83cm1sMG5sZEF3RnNhR1hIM0YwU29ONFZUampVb2JwMGx5X1Fwc1RTWVhtWEsxbzA1TVZSclYzS1Z0NEJpOWFkNnc2MWVxbW1HNDdXWlNkR2hiYWRrc2ZUOHNTdDdVR09zOXhGWnA3Z2JKMWRqSl9XbFhpNy1abzNuVWZaU29rZHg4NjA5QjEzblh4R2s0ZDdsTEE3aFV5bi1scC1ZdlRTREFENXJRcHRzMWtGMmhONGVF?oc=5",
-     "source": "India Today",
-     "feed": "Headlines",
-     "published": "2026-12-24T04:25:01+00:00",
-     "snippet": "Elephant on truck drinks from water tanker parked alongside at signal, sparks concern India Today Elephant Transported On Truck Drinks From Water Tanker, Video Raises Concerns NDTV Elephant opens water tanker lid at signal, video goes viral | Tap to know more | Inshorts Inshorts Karnataka elephants..."
+     "snippet": "HM Amit Shah to attend ground-breaking ceremony of Asia\u2019s first Telecom Manufacturing Zone in Gwalior News On AIR HM Amit Shah to lay foundation stone of telecom manufacturing zone in Gwalior today DD News MP CM Yadav says Gwalior TMZ to boost industrial growth, create jobs as Union Minister Shah..."
     },
     {
      "title": "Fights over twin daughters, a diaper trigger: Delhi man hammers wife to death - The Indian Express",
@@ -1440,6 +1416,30 @@
      "feed": "Headlines",
      "published": "2026-12-24T03:16:41+00:00",
      "snippet": "Fights over twin daughters, a diaper trigger: Delhi man hammers wife to death The Indian Express Air India manager kills wife in Delhi: Family alleges abuse over birth of twin daughters; accused cites marital discord The Hindu Air India Employee Kills Wife With Hammer In Delhi, Then Dials Police..."
+    },
+    {
+     "title": "Supreme Court may have become over-non-interventionist in arbitration: Gourab Banerji - Bar and Bench",
+     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOTVcyZk80TDc3YVVWMTYtQUQ3ZE16dG5tTHhzTmhZaVdYSmNyNkVXTFJfSEF0TDJmakN2LWJCWVdxMU5aUUFGenE0TFl5ZmVpV01qamNLS3lfbnBKZzBmWHpCakViWEVja1Nza1ZVZ21xVkZuTEZXZVdCY0hYTUxuaWNHbVNUUkpnMXVpMlF1RnZ3a0ZXU2NfdnVPM3VZRG5ZV3RWQ3lWal9Rb0xxMU1ZWXAyS3dERWZVVjhFQkh6QlplbUVrSnRz0gHUAUFVX3lxTFBCRm4wTmYwSkNXbDhJd0t5NUw2WVhSaGNxenlBRFJNX0hYUm41a2dMd0cxRnJWQzhvNW9PcUgyaGZnVnptUm9uT3NrRm9oODhVTS0ySV9MNmEyMzh2aTJYQ0pHV1VvcHB2M1VaNFBnSERQTXg0d0Y0Y3BiRGdtdENIZVBOQkhLTU51QlFUTlZ2bEpNcEY3bFdRS2hwQWlCcmxRUWx1QU5xcThrY2FoX2dRa2ZGYTBmNEZJMHd5NWVuMUZ0SjJERXNLcHhqbWszQTBvLXRC?oc=5",
+     "source": "Bar and Bench",
+     "feed": "Headlines",
+     "published": "2026-12-24T02:55:44+00:00",
+     "snippet": "Supreme Court may have become over-non-interventionist in arbitration: Gourab Banerji Bar and Bench"
+    },
+    {
+     "title": "Rigged Votes, Yet No Repoll: ECI's Internal Reports on 2024 Andhra Elections - The Reporters' Collective",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVDN6TklaS0FwRnA0SFRCMEF4N0lzRlVIQWVxaElRSmZSY2FvRVRkSDgyYnJPU0NsSzlfTDRXSnNIU3FoTEVoVXJHZ0pDU0twQkNDM0tHQ09TVm5qTjNEWjRHMTVNY05fblBuMFlNZmVCYkpGcHZDN2JURmZqSVplU21QWF93Q0dzbHVaMm01UkRHRmZvcGxEWWFZM19udGRNTkhJ?oc=5",
+     "source": "The Reporters' Collective",
+     "feed": "Headlines",
+     "published": "2026-12-24T02:30:39+00:00",
+     "snippet": "Rigged Votes, Yet No Repoll: ECI's Internal Reports on 2024 Andhra Elections The Reporters' Collective"
+    },
+    {
+     "title": "ED now stands for \u2018Election Declared\u2019: Punjab CM Bhagwant Mann targets BJP after raids at in-laws\u2019 premises | Hindustan Times - Hindustan Times",
+     "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNSmFsLXpMWFdfaFNpTHNDYkd0QXVmNG5yeTNiNnc4Z3VsRWZON0tWakZENzhCWTZYVmxxQmJNZVYxMkRqY0FySkxJdV9tSWtVSW1zQ2pTaDVxSmlKZkdfNEhtWURBWVVWMm03ZXdrSkpRbFZ2VW94bFhkQTVqWVI1Q3Itc24wN1hHTU9uZ2tBOGFyWGttVVdvZ1I5MVpiQTZiczBRdHk4eG53dkVwMjBCM0I5d1dpalFGX01qT0h1NWNYVTFvWUFWb2x2cVM0YlRIY1lsVmFHaWFja1RGcDRCMk9vYXU0a0R0NFFuVjNRRGk3dnhTa2x1ck10Sy03ZzBxamZRT0M3Tk9rd9IBjwJBVV95cUxNQmVEOTliMEJtclNFZllQSE02MlpyTkFLRl9Pa0xnZHk4Z05pNjNQMXBRUUxhbFZ0WTNVUk5uamZlMjZ6dndsbjNWZFpoNV82Zm5KaFkxMjNwbmNMQWtyYTFFeG5LRjVEVXBiSVI5bW9pZkh1STRSVUxPOWJIQVRHY3hSYUpBdVNqTVVkM05CZW9CbDNiMm9OaG1yQ0xrTnNGV1lPNHpFT0JiTTQ4eE91Qk9XYzlhQ3lwSGs2UXM2MTZHejFfdlNUbzZRRUlZOXNRWHZGS3pXY0FHbzJyYkVyOXhPd2pwSk14aVYzc25VZm9adXRMWmlCT3RIUTV1XzNYYVdXQjJwYkVyUGl6RjVz?oc=5",
+     "source": "Hindustan Times",
+     "feed": "Headlines",
+     "published": "2026-12-24T02:23:55+00:00",
+     "snippet": "ED now stands for \u2018Election Declared\u2019: Punjab CM Bhagwant Mann targets BJP after raids at in-laws\u2019 premises | Hindustan Times Hindustan Times ED probe would prove CM Bhagwant Mann looted Punjab: Badal The Hindu ED seeks FIR on plan board deputy over illegal firearms, realty project complaints..."
     }
    ]
   },
@@ -1447,6 +1447,46 @@
    "title": "Kerala",
    "blurb": "Kerala, Kochi, Haripad, Kollam and Alappuzha headlines.",
    "items": [
+    {
+     "title": "Festival drug drive: Excise intensifies checks in Thiruvananthapuram, Kollam - The Times of India",
+     "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPdUV4UGRzOS1Hc19zU0E3eUNBM0dVMXJqTjBNWkJTMS10Skg1RWF5OTh1R3lyeXU1ODYtQmFrZnZxUlZ6d0VKZGM3UkpUZ2lTaE9mRE4yV01Bc1FkellUVlNudDdDT0pvRGMwUFZ2Vk1fTDR3NlNpWE1LalZoM0xfUEg2UUxNMUxNYVZhRV9paHBMZGJLdU9JVHlfZ2VtSnprTTc5dkJ6MG9oUXd3T3JLX2dyRWZDWlJOMlNWMEJfNDQyNGY4U1haVEg0emVBN0R0TW4wUjR0UWpuaHRzc0hQUWo5YkdjaDc0c3ExcnpWVVVDUdIB9wFBVV95cUxQdjNBTG54M2NZMEhVLTNlZHdOSUxtY3RTVmoxVTZFMS0wdlhkQXVqVTB1Z1J5Z3lMdWV6TVFnY2Z6MlE3eVlCMFB5dVBRdFFoTkZETUNnNFpIdHo0SXh3T05JQlNMV2lyZEZCSmIwUTkyNkg2TkxZX3VkbG1JcmVhejl6dUNZTk1UTjV6MW5VVHdacFljZ0tsb1lmeXhEOVN2SGFReVp6SVZfUWFiTHpGV3pTRFg3emMydXJTXy1xckx4SFRBb3VFMDQyYlpkMmRIb181dElOZFM3cnRVTkdoSkJXWVFKTG5tV2NjVDZrN2x5c29Ja2Vn?oc=5",
+     "source": "The Times of India",
+     "feed": "Kollam",
+     "published": "2026-12-24T21:40:00+00:00",
+     "snippet": "Festival drug drive: Excise intensifies checks in Thiruvananthapuram, Kollam The Times of India"
+    },
+    {
+     "title": "Kollam edition - Dec 25, 2026 - Deshabhimani",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5FU1ZHem03ODRZNTdWSUVUQnRUVkZBUEVvT0pGaWdQN3dwaGxHNzduUlFrS1ZzYTVNWDdIem5PV1JpOXdiVkF0OEZVOFV6Z1RJLW5KY1BLYWkzUDNqSEtVenQ2UzJSX1B1Qm5MQjlWdXQ?oc=5",
+     "source": "Deshabhimani",
+     "feed": "Kollam",
+     "published": "2026-12-24T21:04:56+00:00",
+     "snippet": "Kollam edition - Dec 25, 2026 Deshabhimani"
+    },
+    {
+     "title": "Alappuzha edition - Dec 25, 2026 - Deshabhimani",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE10ZlBRUS1iOGdieDl3cVFZQ0w4RlBQM1RsbVJidkUzQV9KRVpCUVNrMHRMeXZoMGFtQ3VRTmJOdEQ5czlyX2hVRUpzWW5tcDF2ZkNXNklqUXFKSXhheW5vQU9wMUhIc3M4MDFOaUFyZWNScUJt?oc=5",
+     "source": "Deshabhimani",
+     "feed": "Alappuzha",
+     "published": "2026-12-24T21:04:56+00:00",
+     "snippet": "Alappuzha edition - Dec 25, 2026 Deshabhimani"
+    },
+    {
+     "title": "MLA announces Rs 5L aid to kin of man killed in suspected leopard attack - The Times of India",
+     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOei0yZ3BWVEZkN3JLWEZxWmhoRm01NGZleEVqdGE3SkRaMzFpakJOSkFlN0Niclg2amlnWDBaUkdNMjV2NzcyZnM0bmwyZ1BZNk5mVEZwQWRaaDgxeVhhcmRNcEVqQnVQcWtwNjJqQzBFdEJubUFkN2FUS0xCOFM1ZFgzemZhZnc2YVctb21LaXJWRHNGTGg1d3lweFA1UEp1S3hvOGJTdjdCSG85MUtIV0lMSTllVGNRWGhsdERzZl9mbGNJT2lvVnVLZ25lSUtOTktuRnkwYjczMmxNUkHSAeMBQVVfeXFMTWdMek52VFIzUWM2NDFyTjlyT2hMVUYzSzlYQXJTcEJNZUVsSG1xbGt6Q1VKMVpRX184eXJmeWw4VTZDd3ptMWNWeDIxRE85Q0diaFVtckhBbHl4bVpLei1FNlo4cHJfa09yRG9mWlQxZVBDZ0xPMkctZTdoeG5XSTBKdXJHZkhVbmNZeElpSWtyaXAwV0taaGJvWUMtaUtxbDRIRmFFREZUZFhGQmNNOHdMb0diS0REQWlESEJGblRhenRJeVBjZ0prd3cyOEppUkM0ZVJ2R3VMTTZBVW5SeTBLZHM?oc=5",
+     "source": "The Times of India",
+     "feed": "Kochi",
+     "published": "2026-12-24T20:08:00+00:00",
+     "snippet": "MLA announces Rs 5L aid to kin of man killed in suspected leopard attack The Times of India"
+    },
+    {
+     "title": "CPM nominee wins Kerala University finance committee poll by draw of lots - The Times of India",
+     "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOR1poQmxnNWY4NWV4SGx4cHFkUFZzNVdDaEd6Wkl0VDFabnlfRkxPZWdHN2p3bHdhZEVvQUxQXzBOSU9wM3ZxeWItS0ZxTFZBYzd5bjVsdXplSlNpRlBZZDVqMlAtcGVVUmVYbl9QNExLazNEXzIzbmZxNlAwMGx1ZHkxSWtWNzU5VDhJckdYbGVZcUZXTnVobU1PVzJPRFdJM2M3VHZtS0JUaHVZZFk5Z2U3akotVHdMRjFxYzFjNW1La0pwYUNPU05RTGNyNkRCaENiM0k3QUd4VENKZDNLLUhiZFRUeFNWX2NxOHBoRk7SAfYBQVVfeXFMT2NDVDIwQVpBZGZnQzVSWGxhajEzN1djLXdrU25lemxScUFPa0QyTUh2NTM4RElsdHprNkxjbEhTZ0dsVnRjQnBLVmdKTE9rZFZITURKZE40UWxoX0dKRVZMQnVUWENna1NiZXlpY0Y3QVpiUVFJemxxU2tfeW9LdGhHN0RDRlNUUmotMms2STBMYURxU1pibGtCOUREYmZuQWt1OURUT2xXVDcyUU1rcTdoaldXaG5ENE9CLWFWSklTMjhYcDduR1FIa0lZQ0hHSFpyYmcza3hXX1hYa3FfclJfd09CclVlcXU5TkhmeC0waVZpYWtB?oc=5",
+     "source": "The Times of India",
+     "feed": "Kerala",
+     "published": "2026-12-24T19:24:00+00:00",
+     "snippet": "CPM nominee wins Kerala University finance committee poll by draw of lots The Times of India"
+    },
     {
      "title": "Kerala promotes 2011-batch IAS officers to Super Time Scale - Whispers in the Corridors",
      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOQTFXYzhaemUxR0h4NXBya1Q2T1BzQlJlNEdLQ29kYlZiSkNCMVcyU2swSHhFdFlEcVBUYWdPU3RMenlOell3enRVaFh2bjFsY0tpX19sZGtmZVVTdzRyMXRsZGxJVDdnNURLcTRVWG1rblBnMzhUc1lLb3ZwOXhxeGVLWUdkZGNSQnNWbE44NC1BNXEzWDF2ZGY3NmhVbzQ?oc=5",
@@ -1464,12 +1504,12 @@
      "snippet": "What's next for Kollam Port's satellite role push after in-principle customs nod for cargo operations? The Week"
     },
     {
-     "title": "Six 2014-batch IAS officers promoted to Selection Grade in Kerala - Whispers in the Corridors",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQU1pNXzhDRUx4QTFSLUpjSkxaUTdVSnpMZXgxNDVTWEtKYnZ1OEk1TUpNalhIcS0yMDRWM3Y2SkhHaEZGWVpBckRuVXh4T2REczNpakRKM1VzWFk2VnpfY0txWWVXdF90NEg0NFFxTThxb2xYbmxxRXJIOU5ZVlhJSjVidDZnSTI5eU4yOC1EWlYyTXN2dExKVDdCZlVTblhZYUxCUVh2cw?oc=5",
-     "source": "Whispers in the Corridors",
-     "feed": "Kerala",
-     "published": "2026-12-24T18:26:38+00:00",
-     "snippet": "Six 2014-batch IAS officers promoted to Selection Grade in Kerala Whispers in the Corridors"
+     "title": "Where to find Christmas feasts in Kochi - The Hindu",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNa2d3ZTIxUVpOdVdYd19zN0FVTWNEQ181UENxSEVTdHlkMmlVaV9BcUNVZHFiMU9uN3J3RlZOd0k1clk2ZDdjRzBtbk1Ja1hvZXJaY3pocHprWGdkT2w4YTRDN0k3X1V3VzJRTTBkWmRpYW5nOTlhZ3JHS3ZvNGVhS3hIT05XanBsalF4M9IBkwFBVV95cUxOTjFTM1NRd01DOUtpN1I5TExhTGNxOV9MWldva3g0X0IyWU0zczZIbFI1cnFmLUpsU0h6NzY1aG1tV3pJTWVrZGNKc0RDenQzWHFDT2NzYzk0MG9tOFdXOGtFZmlkOWR2RUVUNHAtanVpMmYtODAxRmNmaTNjUUlLVFV2Q3VqTnU3OFRDQzZsVGJpM3M?oc=5",
+     "source": "The Hindu",
+     "feed": "Kochi",
+     "published": "2026-12-24T18:20:46+00:00",
+     "snippet": "Where to find Christmas feasts in Kochi The Hindu"
     },
     {
      "title": "Absurdist, archival and retrospective: Three art exhibitions to visit in Kochi - The Hindu",
@@ -1520,12 +1560,12 @@
      "snippet": "Kozhikode's Kuttiyadi Ghat Road upgradation slows to a crawl amid mounting commuter woes Onmanorama"
     },
     {
-     "title": "Keralam Governor joins Christmas celebrations with carol group at Lok Bhavan - Mathrubhumi English",
-     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPLW8wa0NOQWFxUEpaOHpfUjdST2c4Vm9NdlZteXhKZUlCb1I2c3lZT3JyZ0REMWptTUExUVlnMzJhangwSWdUNXZGay1ST0s0cEtDWGpwVFVhSUduQUhVNXpMTHhFdlhUdEFra2hTNl95UDNhUEZBZlR0UjNndWlvWnctVmtNT2phLUFYWkpESU1VZlRmeDRMQ2hiWlpVUGhzOXJSV2ZiaGFCbmt6eHZzMzg5NUZpb05lWXZreFZtWko?oc=5",
+     "title": "Kerala Governor joins Christmas celebrations at Lok Bhavan - Mathrubhumi English",
+     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPLW8wa0NOQWFxUEpaOHpfUjdST2c4Vm9NdlZteXhKZUlCb1I2c3lZT3JyZ0REMWptTUExUVlnMzJhangwSWdUNXZGay1ST0s0cEtDWGpwVFVhSUduQUhVNXpMTHhFdlhUdEFra2hTNl95UDNhUEZBZlR0UjNndWlvWnctVmtNT2phLUFYWkpESU1VZlRmeDRMQ2hiWlpVUGhzOXJSV2ZiaGFCbmt6eHZzMzg5NUZpb05lWXZreFZtWkrSAcYBQVVfeXFMT0NnZ3BfXzhVc2VpOGs5MXpvcWNSZVUtOURCRVg2bWhfRVFWREZLSW1IVG9qQVo2MEJ0eEM5TFBlZVJyZ0kydS1UZUNXa3FsM181Vm5QaUZZWENOQXFqR0tFMFZ5cUJhOHFITGtQXzlwSVd4bzFoWkc4aklDS3poZXF0TjB6Q0NTczhGbWE5aGk3OHhTb3FpV0l2Q2V6bld5NDBuQWVHNS1nZk5qLU9UWWdRcC13ZDNwNkprekdxSW5FX1hRb2V3?oc=5",
      "source": "Mathrubhumi English",
      "feed": "Kerala",
      "published": "2026-12-24T16:57:38+00:00",
-     "snippet": "Keralam Governor joins Christmas celebrations with carol group at Lok Bhavan Mathrubhumi English"
+     "snippet": "Kerala Governor joins Christmas celebrations at Lok Bhavan Mathrubhumi English"
     },
     {
      "title": "Govt school students in Thrissur lend a helping hand to save devastated paddy fields - Onmanorama",
@@ -1606,46 +1646,6 @@
      "feed": "Kerala",
      "published": "2026-12-24T16:00:03+00:00",
      "snippet": "NIA Files Chargesheet Against Two PFI Accused in Kerala Terror Case Asianet Newsable"
-    },
-    {
-     "title": "Sewage crisis: P&T apartment residents threaten hunger strike over GCDA inaction - The Times of India",
-     "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQel92Y0VYTENWWEVXNFJicWVkQ21KSVBGamx3UzhWNnZ0UUdMTTNWY1FYOHR5QzFSWjBrVDZubmVSTjF6M2U1RXZ3cUhEcDdvbHY1X1hja0lLaWZsSE5hTWJocmd6a1FBYjZZQnUwODh6WVZaNXBkdjdTQ1FrZ0hvRHVqY1IydUExbm1HZTdFSDhidkNKYldiYmRRXzBfSmVzUnVwOVR3UktqMFpGMV9YclFSLVc1WGJCWlpsUkl4OGZueHpKaURTQWo0UERTZm56alRGa1B3YVFDSW5WN2lBUGE3T1Rod9IB6wFBVV95cUxNZnFFQU42OGVZdmoyLUs2VGRRcktqV1MyODNOS1RKblRxMUJNWlNNaVhDVEVEcW44TXZYdUd4Wjd5eVl5TWFieFU0bmpmZXd3emIxNHhjZXNFakxZUWdBcGR1NC1lemZXaWpmNkpqRDJ1cWUyMXA4akZyMmZWWk84NlZWbTlTeGkyNHB4TERjQ0txM2ZrX1FZaUQ0Q2RWWlVRUWp1Y2lJWGRXZ1FqU0RnSVJVTXFjRjVtaExwTW1aVGhWaTY5ckJScF93VkRkSTMwVkNuS1lDYlk5TTFxRkVXSU5vS0tyOE1HYzE4?oc=5",
-     "source": "The Times of India",
-     "feed": "Kochi",
-     "published": "2026-12-24T15:59:00+00:00",
-     "snippet": "Sewage crisis: P&T apartment residents threaten hunger strike over GCDA inaction The Times of India"
-    },
-    {
-     "title": "Decades of neglect leave Kottayam's Pala-Kozha road in perilous state - Onmanorama",
-     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNOFdKdS1GbEI0X0MwZ3pESkJtNjJrLVlTaUpyN1dWWkV6TFkzLVpuMDR0YVpPa0U0OUN3VXVucFFoYTlQY2RVUE5lOWRSMjJ4bVJEZEJISFEtWkdpWE43bVhOSk9PWjM4TTNlUkFlMVR1b0hJUC1oY3A0Z0FMMmFaUFhVM1JieS1uNUIzRkItZnBVMjYtbHR4WA?oc=5",
-     "source": "Onmanorama",
-     "feed": "Kerala",
-     "published": "2026-12-24T15:54:37+00:00",
-     "snippet": "Decades of neglect leave Kottayam's Pala-Kozha road in perilous state Onmanorama"
-    },
-    {
-     "title": "Work begins on new buildings for landslide-hit Chooralmala schools - Onmanorama",
-     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQOTJKMGVRRXRoQ25jYkRVel9vYWh3RnFDdFVOQ3ROd2s4NkJ2N29pWHNxUHdpbjZKUkRvQ1FjNVNiV0NRTWlrOG5OTnItR093ckFqZ3Z6ZFVyb2RBamdEMzd1RzdNOWdPRUZsc0cxaF8yai01X1VyWlFzS2hZNnNkaGgtd1AydE44MTNnczVsREI1TXNkUXc?oc=5",
-     "source": "Onmanorama",
-     "feed": "Kerala",
-     "published": "2026-12-24T15:45:50+00:00",
-     "snippet": "Work begins on new buildings for landslide-hit Chooralmala schools Onmanorama"
-    },
-    {
-     "title": "NIA chargesheets two PFI reporters wing members in Kerala - Mathrubhumi English",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPa3IwZDJvZzQ2bmp5ckZkdVFNeGJkUmFmT05JQ2Jqbk1uai1IXzhWVlFWLS0tVkN2NUNqRWtDb3pjbFJKWERpM2lRRkdha2d6WkhFUF8wWXpYZGE5MUJOZ3FaZEVIUW5UaElfMmNGaEFuaGxmaDNkekV0a2l6ZzY1enNqc2NjUE9QS21vQlQ1M09td1JESkFVQ2NtZFRDOVBmSWUzYkkxR3I1WXV5T3fSAbMBQVVfeXFMTjdJSW9hanZ1VFZCV0ZDSzZmUlBxQ1ZTNThpX24wdi1jM3pvUHV0c0hfYmpjOGpUeGhLazBqOHM1LWJGQjcyUDlOS3YyQlhjUXZmcnRvTDYyb1l1QjBkSjN2YmEyZE1QZUx2UEpXTTUxaUlkdEFlSVdJLXlTZV9oRUZGXzU4TVlGeVZpaVo4alVfYkFMUTYwXzJva1dBemtIa2dFMzNzOVYxY1FvVjdlTF9ZUzg?oc=5",
-     "source": "Mathrubhumi English",
-     "feed": "Kerala",
-     "published": "2026-12-24T15:40:21+00:00",
-     "snippet": "NIA chargesheets two PFI reporters wing members in Kerala Mathrubhumi English"
-    },
-    {
-     "title": "Cop involved in assault of Shafi Parambil MP suspended | Kozhikode Perambra clash news | Crime Branch probe - Onmanorama",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPVXlzZDJjUjN3SmdYMUhmdHhGZkxqQ1pWejM0TjR5R0ZZM1dXTnRBUW5NWW5ObVZDZjJTaEZBenJYTzFPd2tzbHFzTmZPZGxjNk9VU25lWHBvaThWNjZBdThlaTdsSVJMNVk1ZFNkTEFIamlfaVRrWTJsUDdvX1ItVDVlODZXaHBWWHVJckwwX191TjlEaXhwOGZubXotV0Zy?oc=5",
-     "source": "Onmanorama",
-     "feed": "Kerala",
-     "published": "2026-12-24T15:40:12+00:00",
-     "snippet": "Cop involved in assault of Shafi Parambil MP suspended | Kozhikode Perambra clash news | Crime Branch probe Onmanorama"
     }
    ]
   },
@@ -1654,12 +1654,52 @@
    "blurb": "Bengaluru headlines \u2014 plus North Bengaluru real estate and development.",
    "items": [
     {
-     "title": "CISF holds All India CASOs Conference in Bengaluru - BW Police World",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPdGtSMkQxdUxSNlVmNmtmblhSc3RDanJRZHJmMHNCSUNzR2QwVDFsaHVxNWs2X3lYWUxtNHdqWHpHWTJWZXFheHVUZjI2ZXhjeWlfVjRSNWF3YzRuZldnMFVzYkZ0VmtvRUE0MGpFQzJicXVSbHpIdkJNUEVSUmF1dngxVkxTSFdYeU5IWXJTNzU4aUVuOGJVRWN2aw?oc=5",
-     "source": "BW Police World",
+     "title": "Bengaluru electric cab startup Shoffr suspends operations amid money troubles - NewsBytes",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOQ3ZibnNJYVpHOW9GbmpienA3Y1cxVWdIQkg2UkJhTmRXWnV5aVpDejNVUW54cTJTYWl0RFJ6dEp4MUNBaWNnUnR3aFZqZHpXNjlMNGdzazJtQ2xfNkYwNmdvclg4VnhIb2ZmOW53d0Z3WUtDM3pPN0xtQS1Jb3hqTDJqelRrUk5HWVc1TFM1QkVJNEprN05fNmp3SVI1c3FTLUE1T0xRdDlwbjliVWdyNmF0YllqX1ZpVHYxd3VjSnJTc3c?oc=5",
+     "source": "NewsBytes",
      "feed": "Bangalore",
-     "published": "2026-12-24T18:30:16+00:00",
-     "snippet": "CISF holds All India CASOs Conference in Bengaluru BW Police World"
+     "published": "2026-12-24T23:14:33+00:00",
+     "snippet": "Bengaluru electric cab startup Shoffr suspends operations amid money troubles NewsBytes"
+    },
+    {
+     "title": "Bengaluru residents pay for services to handle daily chores - NewsBytes",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOb01jMkxxZjdIblZMRUs1UkZHNGVtei1NVV9PQzgxNDNRZENadjE2VDZZMWNLQ3EzZ3pkaS1lOTdER1BFVDJwSDE1eDJRdHpvYUxaTFUwNV8yek1OZ3lnb2Zjd0xad2NkazlCRmtOVEhXOGkwU2ZPS3JORXdHdUJzbGNhUUwwUi1YVFFCaE5aZW1lampnZzBYenVsMDJGWTE2c0VJWHItUQ?oc=5",
+     "source": "NewsBytes",
+     "feed": "Bangalore",
+     "published": "2026-12-24T22:19:46+00:00",
+     "snippet": "Bengaluru residents pay for services to handle daily chores NewsBytes"
+    },
+    {
+     "title": "RCBNG vs JHV, 120th Match, Super 16 (D2 V D4), Indian Softball Cricket League 2026 - Commentary - Cricbuzz",
+     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOY2VXVHRJblZRNVB3eUN1dzRrbUtLX3l2S0E4WXZaZzA0NXF6N0I1NmhwZzlFdDl2VG1WWGppaDE5SUhZcno1X3VRX1N0MmhpNktQWVRzQ2VsNUk3bklwNk5jMGplcXNwWVVwaDlsQl8xTVU4M2U1a2g1bWdmbEJRU1VDOFlzTUtJWTZPZTJOc1pQeUh1c2JlMTJCN0Vtc21WUy1xX0s1TkhWTTJnSGNsNzFoTS1YbkZ5Zm01RXFtbklkR0xpeFU1Nw?oc=5",
+     "source": "Cricbuzz",
+     "feed": "Bangalore",
+     "published": "2026-12-24T21:37:00+00:00",
+     "snippet": "RCBNG vs JHV, 120th Match, Super 16 (D2 V D4), Indian Softball Cricket League 2026 - Commentary Cricbuzz"
+    },
+    {
+     "title": "CM DKS launches 'Bengaluru 500' initiative to boost infra activities - The Hans India",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNMTFDaTBfeFVDZVd2QlZZcGxabVdzMlBaVEQtTXVaLW84OTJSTWgyM3ItRWJwam9QbUpjcS1XeW9aVzZ5UGhHSGZkLTI2a2ZnZll0Ty04Z0dMOEM0WWNqa0wwN3hXN2NLd05ET3FuakpFUTBzalJ0eElZYlR2ME5BbG1EUGdQNmprcGkta3Z3Q1RBZk9ZeVJnQ3cwOExIWU82MzkwMFhmOHZjVTFYZFhnMzI4SnZQZ1k5S0o4SXQ3ZE9IZlHSAcgBQVVfeXFMTXF6bGtBdE1reG9UQTBpV0VVYlRDdWs4YnM5dzJUcVFibUJzc1c1TjdaemtxWUxRM3NDSVRfdi1QbmQxc1VoSXFkalNFelI4b2lYYWJ6X0xxaTNJRlNlUDFMMVVSTm45UWVIQTF0SUJUc3hYQy02dHIxZ0NTbmVHdXZsMGZ2c042V185ZTBCSmxzakxNOWs3RXFwTjNJZGF5SFRrSGpjbTRQU1ZCdjhHTEhyQkVUSkhpeWwxZjhBbjVuQVIzTTlrTGM?oc=5",
+     "source": "The Hans India",
+     "feed": "Bangalore",
+     "published": "2026-12-24T19:41:14+00:00",
+     "snippet": "CM DKS launches 'Bengaluru 500' initiative to boost infra activities The Hans India"
+    },
+    {
+     "title": "Bengaluru firms seek human skills as AI handles routine work - NewsBytes",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQQmYtSGRGa2dRVl9qNmhKcU1IeVE4ckE4U1lhTGozczA4aE5NMFpfcnpGektneEEySkZhdklPc1dFQjFSRUtxenVya25GYnNMTTZfQ1hrckZCbENKM1lkTXhZRUVOUTY5XzQzRUNfOWsyQUwwYU53ajFFSEdyLTlnSmNUS1UtZWNlQTFsdjNaRk9JRkJ3dHJXbkEtV3lxVGExa0p0SkFpdmVpdUdv?oc=5",
+     "source": "NewsBytes",
+     "feed": "Bangalore",
+     "published": "2026-12-24T19:19:10+00:00",
+     "snippet": "Bengaluru firms seek human skills as AI handles routine work NewsBytes"
+    },
+    {
+     "title": "3. Edelweiss Rental Yield Plus Fund Acquires Bengaluru's Grade A+ Tablespace Towers - The Realty Today",
+     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPTVhuYjRlQUZsbVd6dHExWXRrVGJLdzh0c3pqRU5wTmh3OXQwT19WYjI3QXQ3c21TbmNlZG5kVEtnbHdxbzZ2X05LM01IcDBUWnMtcmNMZFhZTW5ib1JEd2dHaUttOHoxY21pNERYQ0oxazNiNWc3LVpZeDMydjR5NnFZN1FCSWlCZ2hNY0RZM1pwTktJZ1VOWHRyY09OYUk3ZTBUUDBVcm9Hb0pta3Znd1djdUdSdF9MeFduRFV3eVE5TXN4cXpr?oc=5",
+     "source": "The Realty Today",
+     "feed": "Bangalore",
+     "published": "2026-12-24T18:48:14+00:00",
+     "snippet": "3. Edelweiss Rental Yield Plus Fund Acquires Bengaluru's Grade A+ Tablespace Towers The Realty Today"
     },
     {
      "title": "Bengaluru medical edtech startup MedGurukul receives ElevenLabs startup grant - PropNewsTime",
@@ -1700,22 +1740,6 @@
      "feed": "Bangalore",
      "published": "2026-12-24T16:23:50+00:00",
      "snippet": "Seven Bengaluru lakes to get \u20b91,200-crore development push The Hindu"
-    },
-    {
-     "title": "Puravankara launches Purva Hallmark in South Bengaluru with \u20b9800 crore GDV | EquityBulls - Howl.link",
-     "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5tTmJrUk44Ukh4d3otZlllS3FhWk9hdUNhNzkzRDE5LWRGWXNDYWlkYVpVOU5wOU0wZ3FJ?oc=5",
-     "source": "Howl.link",
-     "feed": "Bangalore",
-     "published": "2026-12-24T16:02:08+00:00",
-     "snippet": "Puravankara launches Purva Hallmark in South Bengaluru with \u20b9800 crore GDV | EquityBulls Howl.link"
-    },
-    {
-     "title": "Likhitha Infrastructure invokes arbitration against GAIL Gas over Bengaluru pipeline contracts - PropNewsTime",
-     "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNNU4weDFzNFdvUkdrYUVpOGR3V0liUUI2Z2RIaDdGRVRLaVRVUndHMGhqWkJ2REJYVTFDTlhyYlVXcGxFeGRZT2NIa2tqRU94VFByZVNCVWJjelYxSk0wYTBnZjB3d05tTXNaVUpTMllCQVRpaHAtSTZXZ0tscjhuSzNtamtnS0RWVmZfYVZvNl94RXVOR1dBYTYyaFRzWS1MTGxuLU1RZ1VJaFN6MHBHV01vNEVReC1EUmd1cUxhZ205Skl3TTR5bGs3X2NVMHpVcWFWS2d4SFdYVWdhdndv?oc=5",
-     "source": "PropNewsTime",
-     "feed": "Bangalore",
-     "published": "2026-12-24T16:00:00+00:00",
-     "snippet": "Likhitha Infrastructure invokes arbitration against GAIL Gas over Bengaluru pipeline contracts PropNewsTime"
     },
     {
      "title": "Bengaluru\u2019s airport-bound suburban rail corridor crawls towards land acquisition - The Times of India",
@@ -1814,12 +1838,12 @@
      "snippet": "WIM condemns notices against anganwadi workers The Times of India"
     },
     {
-     "title": "Bengaluru Airport Road Diversions Till March 21 for Metro Work, 10 pm-5 am - Metro Rail News",
+     "title": "Bengaluru Airport Road Diversions: Night Curbs on City-Bound Traffic Till March 21 for Metro Work - Metro Rail News",
      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBlbHIydXpRc0c1aHFPbG5pZ1hmUmxTeEhXSXhCM2dDREVEbWJ0Q0M1ZmhqOExqQ1pEeGFZR1ZDTEZ6MXRfMVhDUGowNEZ1NGhCUHJCTEt2VjFQWHJ0YUFqbU9HeXlIZzJlS2ZLc283YW9DRUk?oc=5",
      "source": "Metro Rail News",
      "feed": "Bangalore",
      "published": "2026-12-24T13:25:19+00:00",
-     "snippet": "Bengaluru Airport Road Diversions Till March 21 for Metro Work, 10 pm-5 am Metro Rail News"
+     "snippet": "Bengaluru Airport Road Diversions: Night Curbs on City-Bound Traffic Till March 21 for Metro Work Metro Rail News"
     },
     {
      "title": "Old Bangaloreans recall vintage Christmas memories of carols, cake and cheer - The Hindu",
@@ -1828,30 +1852,6 @@
      "feed": "Bangalore",
      "published": "2026-12-24T13:09:49+00:00",
      "snippet": "Old Bangaloreans recall vintage Christmas memories of carols, cake and cheer The Hindu"
-    },
-    {
-     "title": "Bengaluru Man Asked ChatGPT What To Do After Feeling Sad, It\u2019s Unexpected Suggestion Led Him Rediscover Chi - News18",
-     "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQNUJKcU44R0wtUVhXdDRsa0VueFE3SFRleGY3allWTnhkSENxdjctWTR0WDIzVFc3VGhaUy1FeDlWRldlRHNLSmk0TjdvZzkzN3o0bUZQdUd1eDVqbGw1M1FnQktpNjQtd29GZXBMQ1BDY0pwREV5R2FxUUZFLVptdXBmSklBWUJVX3pVNXpVd1dmTVJPNzA5UEZOTkgyTUlDWjJiTGlwZ2hqWWVBNGFlV0tGOWh5MjVuUHB4Q1hHbTFyQklEMmVYLXVxc1dWQ1lOZ3NuT2FxZG1hS004eUVBQkJGajMwc2tCTDk4a1dmS1hzNURzTVpEUVlB0gH_AUFVX3lxTE5lcm5GRTJqNzZXanZRczZLUmJ0UUNQSWJrNmpvU1ZCTGdFY1l0cE9pRVNCN0Zady12T1c5ckRyQndUV1ZCVUxRLXc3aHRDMmVlZE9tWjV3clNlUGF0LWY3WkhRR0FpMmJ5Z2o4eThCUy0tZGM4Y3poSERxWF8xMTRHbGoxdWlpcUxPUjA5TDA2eHJybFNDOWx0SkxuUWMySzN2TXhuSi00YXR2MmQ0VlJPanhaLUF1ajhOcXhSa2lWTTVRRXVDVHo2aXd5RXJlQlBIQ2ZUbXp0cG5zd2dhcjBPLVBnRVdVanFoS1RMNVQ0Y2FFVTJ0RnpaLWRfMVhFVQ?oc=5",
-     "source": "News18",
-     "feed": "Bangalore",
-     "published": "2026-12-24T13:00:14+00:00",
-     "snippet": "Bengaluru Man Asked ChatGPT What To Do After Feeling Sad, It\u2019s Unexpected Suggestion Led Him Rediscover Chi News18"
-    },
-    {
-     "title": "Record geo-tagged photographs of road works: MCC commissioner - The Times of India",
-     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPWGZiX1RzeVlqel9HSEFfRmZUcEJtVDhZYTk3T0pjSkVTSTFoMkFDOGtXTFE1LUY2dnR1YnZLcGo2N2FWSnBzdmhpWG0xcGZPMTNaUHZxOU53WnJJeERUYUZTM3o3ME1xVy1EZ3pOOVJXb3hneXNleW84Y2RjMzhGRWlabXhBUDQ3OGpTSUZHUl9IY0JUUHc0SFJZdFU5dkhZZy14X1MtOUM5ZG54VEQ1MXpRdS1FT294Zm5MRmRuMEgxQTZxbUVZSEo1SUZSSVEyTWdz0gHYAUFVX3lxTE55ZFhNaWpTajdPanR0X2NZTDk2MXhadW9ualdaQXpUTGotRmVHaTZzV2w0YUhuakM5ZG93SlJGR3lsUjJyTU1LRFF2ajNBYmtPWGtDeGdxUXA5anppWkFYMkNreDU3X3BLb1V6aUF0ejBVYUlaam53OG5sSjhpZkNtNlhBeU1vNW9kbTBCNWx0SGVDTFhDN0RULVNEa1JoaGJDTHh6Y0tRMDU2aXd5SWQyT3phbkNXdnVCM1BrZmtxVkp3alRRQVJnZXA1M21ESHdvVXBFUzUyUA?oc=5",
-     "source": "The Times of India",
-     "feed": "Bangalore",
-     "published": "2026-12-24T12:35:00+00:00",
-     "snippet": "Record geo-tagged photographs of road works: MCC commissioner The Times of India"
-    },
-    {
-     "title": "Bengaluru New Year security tightened; extra metro trains ordered - Mathrubhumi English",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORU9LUkVRcENGaDVPYUhIRTVGV0dBazd5R3R6Wmk1RXBCLWlYTDc2YTJ1RE9BR3pfRDdZM05FcVdIeXcyZFVyU25hNXB4bWNzZldmYXVWVlo3VVRjV3QtRmhYNFFmT3pIRnNsbzJHRE16LWIwMTlzYU85MzQ1YXlNaTZCZm5pR21kMkVleFhTZHpxcUVJYmFGdk5LRWxVdXRfZ09iUUcyemRvQk8yOFVicTUxeUbSAboBQVVfeXFMT1o5cHpXY2s4UTF3bUtsLURKc1gyT2lOdzBPT1BwZDVDMV9iR1o4TTh6MV9yNDFfaVdwb1hlWTVkaktoUEFNZDM1ZmRBaWoydmFEbmthQWlnS2swSVpQaUhNdVk1ZmllY3pnT2I5S0V6ejU1d1F1QW5PNE1KM0tzaVhIT1FXalp1cmpuYlNOYTlISHdfNFV6WFM3UTc2bUZVZFFhRHNlcXFsSUMzZzdaUExRRUhvcTNGcjdn?oc=5",
-     "source": "Mathrubhumi English",
-     "feed": "Bangalore",
-     "published": "2026-12-24T12:26:08+00:00",
-     "snippet": "Bengaluru New Year security tightened; extra metro trains ordered Mathrubhumi English"
     }
    ]
   },
@@ -1859,6 +1859,14 @@
    "title": "Airline News",
    "blurb": "Airlines, fares, routes and aviation industry news.",
    "items": [
+    {
+     "title": "Allegiant Air Drops 17 Routes In Early 2027: 14 Gone for Good - Simple Flying",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9DcGYxUERqWmRpbkdaVUN1WmdRd1pfaXRKSFZEVDRkOXFUQ0M2RGZDY2dEdzZoRnJsd19JNmlHVzMzbTQtUzZ0aWgxMkdVMEJvanFBTHVnSGNDMHhDMGhBdkZPSTJmUmZoZDA1cm5XMEFTTEw2?oc=5",
+     "source": "Simple Flying",
+     "feed": "Aviation",
+     "published": "2026-12-24T17:05:18+00:00",
+     "snippet": "Allegiant Air Drops 17 Routes In Early 2027: 14 Gone for Good Simple Flying"
+    },
     {
      "title": "American Airlines Shares Edge Higher Amid Sector Focus on Year-End Activity - \uc7ac\uacbd\uc77c\ubcf4",
      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9ubDRrajVTUTYzbGw0YjdRN0tnSTNwZmZhb0dFUnNLdjAwbXFEdmFtcHdiZW5uWUdMR1VKeEZrcTRhRENFdHkyRWtzbzd2V0ZnOVl2UlJicERFZW1jbV95LWtR?oc=5",
@@ -1885,11 +1893,19 @@
     },
     {
      "title": "Aviation's biggest comebacks of 2026 - Aerospace Global News",
-     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9adWg1N09xbXFYU1RyUFBkREhJMElKUUlkV2U3OHlDVl9NZDBSeUIya1hhZGJTNTBjVTBEVnpMTy1aTjJvV2xFVy1DdkhOZ3hqcTJ1bG4yb2hENnlfZ3VkcU4yXzBDZlVZbHB0UWppSEFkMDBkQU5n?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBSX09ma1lNQjFXYlEwU1BnaVh0OEFIWTFIa1BqdDg0c2hyRVNrWEdHRk0tcEttWnhLdjU0cVBDa29mZ3lJUDVLYzl5eno0R0xCc1N4SGdyM1hyWTcwNG05X1BlckMwMWlqbFh2ZWhFdEJVUTRuYW00ag?oc=5",
      "source": "Aerospace Global News",
      "feed": "Aviation",
      "published": "2026-12-24T14:19:00+00:00",
      "snippet": "Aviation's biggest comebacks of 2026 Aerospace Global News"
+    },
+    {
+     "title": "IndiGo extends Riyadh flight suspension until January 15: Latest Saudi travel updates from Air India, Akasa - Gulf News",
+     "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQWndzNGNBOVlBS3BWb3FhZDMzdEwxS29aS3Y5SVBSejA4dy1hVGpuMUVJaEpzblZwaG5DZXJkMWVTekN6UkthY2xPakgtcjYxNGpMb3lIb2cxYlU2SGtvSC13RUQzMkY4YnpuTlAwSnJLQmJfWjFlTEZNRHNCZU5fOWZzZWs3SFNIcUVuUDlCVWYyb0luMG9LazhJcHhpTUNiS09pN1RmQTlHT2lwa2hzN1hjNE5zWHpyM3dZb2k2dU9uX3duR2tPV1VQQkxJb1VONVNSTU92Z0tqc09lT3FlcUF3ZkRMVlRrSzRBddIB_wFBVV95cUxQN0NTWFRNbDZyaHRHVGpUZ014SFVxYjVYc0x2Tk9qTzB1NTVqZWV5bjJ2UUFHU1RkQWVVWDNaWG9ZVnBGSHA3VVpaR21lNWd0TGFLeDJuZVVwNThLM2FtckhBSS1ydXh0QV93X1RDdk1hSEJ5VmJmaVV5bkQ5OE1xaXBXTlhFamxjelN4SWw4eVQ5Z21xZGpIOGpJWWpIM01ibDhfQ25vSDlOYlpjODZGZlRSYUctTUt0R01pR04wZmFqWGZrblF2cEF6ajBGcGlaMVRrY0RUVVFtdUtvTnRhSDlUbHJYN1ZHRlZGQjBkakN0V285cWE3c3dNeU1sNHM?oc=5",
+     "source": "Gulf News",
+     "feed": "Aviation",
+     "published": "2026-12-24T14:15:21+00:00",
+     "snippet": "IndiGo extends Riyadh flight suspension until January 15: Latest Saudi travel updates from Air India, Akasa Gulf News"
     },
     {
      "title": "These 2 popular U.S. flight routes will have the worst holiday travel days, per airport data - Time Out Worldwide",
@@ -1932,12 +1948,12 @@
      "snippet": "Vietnam Airlines opens route to Ca Mau, improving aviation connectivity capacity Laodong.vn"
     },
     {
-     "title": "Gov. Peter Mbah says Enugu Air targets US, China routes by Q1 2027 - Nairametrics",
-     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQTzFrUGtXTVM5anRVRzgtR0NmR1EwRzR3eHM0QXNoZW5NREQxUzZLbXk1NlFPRXFyMkJDeFNiYkZSSmEwV0FzVDFkRmFjYWUtWUFNRENSSWx5aG0zajZVYkczZEFmSUZLSkFDQkJQQVpoak1MTHhIcWZqWUVyb2MzNzk0TnctQTdpLWNFbE1TaEtwOENraUZJWkpBTDdpcDQtMll3?oc=5",
-     "source": "Nairametrics",
-     "feed": "Aviation",
-     "published": "2026-12-24T06:33:03+00:00",
-     "snippet": "Gov. Peter Mbah says Enugu Air targets US, China routes by Q1 2027 Nairametrics"
+     "title": "What to know about Spirit Airlines as it says it is 'winding down all operations' - ABC News - Breaking News, Latest News and Videos",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQjFSRmNWb2U5ZkpkSkpiNThZdGhpVTNyalZlaUdPVTRveWF0aDNEWjdUb2NsMDdDOEZ3Z2FpWFFJVW9VYll0RGJFZ0FuR25ZUWhialpGUWZNb1NjZE9aS0hSanhQSVRSX0pZdkpOS2dhY2xJYl9sVEY2QXc5TWpQZ295UFBwWWJONTJPQjhxMHJsbmlFTk5EMGEyOTNYSkxvUTVSbzNha9IBrAFBVV95cUxPTWt4Rm9ZaU9NYUNrMFNrbjhEcG1hcjN1WkZualg5SzhPZGpyanJ3X3BPZnI5ak1QaGRVOTZrUWhuZGtGVl9PNE9uYlp1aHJQalprSmgzaWFEaHpJUUphYVFpazY2alZueG9OU0F5Z2ZTUmpZTFpxQnRUQ3NxRXgwakREaXZLbC1Ud3JiV1dZODV5ZThiRDZNOUtWZXdYMUpVYUJPSXRjNVd3RS1Q?oc=5",
+     "source": "ABC News - Breaking News, Latest News and Videos",
+     "feed": "Airlines",
+     "published": "2026-12-24T06:38:16+00:00",
+     "snippet": "What to know about Spirit Airlines as it says it is 'winding down all operations' ABC News - Breaking News, Latest News and Videos"
     },
     {
      "title": "Dubai and Middle East flight disruption: Bahrain and Saudi Arabia issue security alerts - Cond\u00e9 Nast Traveller Middle East",
@@ -1949,19 +1965,11 @@
     },
     {
      "title": "India weighs cutting airline pilot notice period to 60 days after 3 years of service - The Economic Times",
-     "link": "https://news.google.com/rss/articles/CBMi-AJBVV95cUxPNlpvcFVhWmgzRHl6THE3UkpwXy1vUThvQjhtalV6Q3JKQWMwczRta1dHRThWWFE4dHdRZGZpcXJrdzV6bVR1Z0t3UVN6ZW9JcmdZSzNpaGJYSkdXazlMTXZLb053U3FBZTBIcG41c1dKZng3WDFkN3E0cGRQUlFfcXphR0tMV0xPOW1qMUR5bDRZRXhrRGd0RzZWRkgzNEU1T2RNdDlRVHhhbWtRc3hrZkFkckRCVVkxVktWTlg2WFlBTGpJTFFNMHpSYzdQTzRyT0dsbzRSeEN2RFQ4TWlvdXVVQUI3bGQtUWdJUGhIY0VrT2tmczN1bEJ4RTVKc3AtNjhwSm9UcEhJVnU4SlpOTkZsMm9EbDdHVk8yVE1Ma3ZhYm5mR0hjTXpSWF9DalRjQkJZZERTSFJ1Y2xGUks4aThBWTFCRXVmMkZiVTBzZWVYMWxuai1oUnQzNTBJYWI3U1UzRUdsSGxpYUhrTGRURkFQX1U1YXhp0gGUAkFVX3lxTE9ZQ3duWGhmRkhxSjBRRVJRLTJZd1BTNHRWTHFYdnZHc2lsVW9Ib1JpYXpMMnpJdHdEN1ZYdm5KNFNxQVkwMFQzSXZtdWhSemFFYlJiWnlYYTZhQmNFMzF6a2ZVVE0tRndCZW9Fb0dfdG8zM3hKelZtLW43cy12VmZpSVJ5UmhQb0dEcVkzX29Yazh3aFN3WjlNLUVkek1HZ05sZTNxT216MlN6N0t1VjNlRUZlS2tMTmNVaVM5ZWU3TGkxQmhZb3Q0ckktT2JXb3p0Q01vdnB1YWZnWEpGOUlwZ3dzYTlrYURMTU0wVmN4RDdMX1NfU1pBS0hzR281NmJTV1dsSmhmcHNnQTF5UVhTNl9hdw?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNSExweGlIX254YzRUVHMxZ3ZqTk5ZcUlrQ0pDaEg5RU1zYmx6aXpkbTZ1QUJkdWJJcGdYdjhTZ2tjaDdXSm4taEt0QjhDU2Z4bHZvWXpkQzIwdlFQOWFPWC1VcjRjT29mOEhSS19jRnpBQ0c4alJmNHp1dW42c2RkSFlRWTNnWjUzbzJheEt3Z19PMDdHMTY5c2c0T3AwTnlicTNxVDdTTmRkU0Vvb3doZEN3dkc3YW40djJ4Z054eGNlMUEtc2h1UTlpc0ZSSHNSTC11eFRiYTNVN3RPbFdqT1djamJ3SDNvcFVYdlNvd3dZa1JDQ0JzNm0xeHR0bXZqRFMtZTVja2tubURhcTA40gGUAkFVX3lxTE9ZQ3duWGhmRkhxSjBRRVJRLTJZd1BTNHRWTHFYdnZHc2lsVW9Ib1JpYXpMMnpJdHdEN1ZYdm5KNFNxQVkwMFQzSXZtdWhSemFFYlJiWnlYYTZhQmNFMzF6a2ZVVE0tRndCZW9Fb0dfdG8zM3hKelZtLW43cy12VmZpSVJ5UmhQb0dEcVkzX29Yazh3aFN3WjlNLUVkek1HZ05sZTNxT216MlN6N0t1VjNlRUZlS2tMTmNVaVM5ZWU3TGkxQmhZb3Q0ckktT2JXb3p0Q01vdnB1YWZnWEpGOUlwZ3dzYTlrYURMTU0wVmN4RDdMX1NfU1pBS0hzR281NmJTV1dsSmhmcHNnQTF5UVhTNl9hdw?oc=5",
      "source": "The Economic Times",
      "feed": "Airlines",
      "published": "2026-12-24T05:57:32+00:00",
      "snippet": "India weighs cutting airline pilot notice period to 60 days after 3 years of service The Economic Times"
-    },
-    {
-     "title": "Pelita Air Flight Returns to Juanda Airport After Smoke Reported in Cabin - Tempo.co English",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWmdUWW9hUW1POWtKUUJBR0lXZmZGSmI4MWtqUHFpcm1nT3hzOGxSMEY3ZDRCVFZCQS1QWUtCeWF4aUJROFVNaFU3WFA2YmZ5cEtqdUV0bGVRU3R0cTZWaWdzNUwxb0tPT1hxQXYyNjJRRnJITDBDT19GRzRLREFvbjM5YUxudHBjT05jNlM2LUdOMENxV3lYRWtXc040SWhzX3VyUnFoM214dw?oc=5",
-     "source": "Tempo.co English",
-     "feed": "Aviation",
-     "published": "2026-12-24T05:16:11+00:00",
-     "snippet": "Pelita Air Flight Returns to Juanda Airport After Smoke Reported in Cabin Tempo.co English"
     },
     {
      "title": "Summer 2027 flights: 25 direct routes planned - KarloBag.eu",
@@ -1986,14 +1994,6 @@
      "feed": "Aviation",
      "published": "2026-12-24T00:48:00+00:00",
      "snippet": "Alaska Airlines cuts five California routes to Hawaii as it consolidates Mainland service - Pacific Business News The Business Journals"
-    },
-    {
-     "title": "Donald Trump, US envoy congratulate Air India on acquiring Boeing 787-9 aircraft - The Economic Times",
-     "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPRE13ZW05bjl1Z0Rtal9MYnR2a0E2TmxqSXFLLUEtcEVsWHVobmhqMnlDMklfdjFDWjNUdlhrRWI3WllJSkI5U1RHcUI2UDF1TkRKYjZyeEhrTHNsLWZwRGYxUFQ5ak5HVGhybmd2YXQzazNGcEpFZEw4STZIdFg2cGdoNUR5RWJMeW96QkM5QVJEZGxfS1NESFNWR0Rrbl9ORUpBNG9BVzdmcG0yUmFxbTF3YUNTSWFSeFJPQmZGSV92RjJLR2V4LWt3UDNPMzAtLTNyNFFKbVJ6VE1jR3lLOUppRl9PZUEtdjBYSDJ3VTJNZ1ZDRGM0TUVUemFBdHpSZExZMFJscGNfYlYwQVgxaHQ3aXjSAZoCQVVfeXFMTVh4b0hOd3JYUWpzemlFbE5GS2pFRmw1V0tDTkNRTlo0aUk2VVlLUURZWGp4ekx5ODBnU3VMaHVKUWkwUVEzZTVKSzhkWkJUNTlYVWRLalNNUk9rdVJHcEpuclZock45TXBDMVB4N05uYzRuLVV3LUlnNUZmbWhPWUV0a28wWnp1enhtS2xwb25FNldwVnB4VDl3U3hlemdQdmxLYUpXWmNBTVlpeFk0dlBVSmVOZEhxczktRHluTERZZXFkNzV2MjJZek96REJTTHIzTi10RmhodFdjMUdCMUxicWRUbHlWMGN0OFZ0amNCWm1iaWFvTXFaX3hNczJQWjBJLXJPZlFnWHFJaXdYM2hWT095Ul9WNlZR?oc=5",
-     "source": "The Economic Times",
-     "feed": "Aviation",
-     "published": "2026-12-24T00:43:45+00:00",
-     "snippet": "Donald Trump, US envoy congratulate Air India on acquiring Boeing 787-9 aircraft The Economic Times"
     },
     {
      "title": "Airline expected to launch new 'value-based' domestic flights in 2027 - ABC News & Headlines \u2013 Australian Broadcasting Corporation",
@@ -2066,6 +2066,22 @@
    "blurb": "North Carolina college news - for Vybhav's college hunt.",
    "items": [
     {
+     "title": "Five keys to a UNC victory in Duke's Mayo Bowl vs. Illinois - Tar Heels Wire",
+     "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOQ1h4N2w4R0s3RWYyUG83dnF1QU9pdUl3dEZQNTZVRUVVYWw1Q0lwSDZEUTVOVDdJMmRmbXQ2NHh5cUpiOG96UDU1cFJCTkg3NkMwaHJYa3BSWTRRUlRRZy1sVFl5R3JXM2NWZXc1aU8wVlNTaTRJNjE0LUk2NlBJVlBhUzZNY2hweFRfQWt4SHhBR1pkcW5uS09sSlYwR1hZRDAwbDVSVnUtMzZhMmxseG1wTV9FbjN2SmlFRDVkU2NhVUgyaV80cU5ETHktdEttcWRvWlBjTExwcV90d3FSckZJSTVUU1huVlJFbnFUdDRKbEpKMUxXT2JEMVY2Y2pFckZtcUU1OTRLSjdT?oc=5",
+     "source": "Tar Heels Wire",
+     "feed": "UNC news",
+     "published": "2026-12-24T20:15:00+00:00",
+     "snippet": "Five keys to a UNC victory in Duke's Mayo Bowl vs. Illinois Tar Heels Wire"
+    },
+    {
+     "title": "Tensions Rise at UNC as Bill Belichick\u2019s Reported Interest in $17 Billion NFL Franchise Could Complicate GM Search - EssentiallySports",
+     "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPZ2RMcHBySlRCcUJMenJ6cUJvSDFNaE1ZenBPaDZDek1FdHl5dG5zbXFZMXAxZGV0Z2FVYU5xeXZmNzA2ancybDdXdFg5SHJOd19mUmpBU2EwZXhqYl9HcGF5TjdBRUNBcUVwRnJULVp2eGltSEw4bVlzYW9xcTJFWC15TWtqOEJKOXpfNjE3d3hWV0lYdHNQYkVCaUdOOVBnMGxpUkR5cFRDWnVTZlk3UHlEenVSU0pTbHY2OUVZS2EtWURlRjNoZGJnYlE2NEREcWk2Nm00YzRpT2JyZWhLRDNlQ2YwT2ZXeGhaMkI3SzJJM3dOVzR4OE12aFBkVGxwNzQ0RGtDLXh0NEZLbmhrUUN3VnRyeTJaczFaMVFhTU9odw?oc=5",
+     "source": "EssentiallySports",
+     "feed": "UNC news",
+     "published": "2026-12-24T18:37:00+00:00",
+     "snippet": "Tensions Rise at UNC as Bill Belichick\u2019s Reported Interest in $17 Billion NFL Franchise Could Complicate GM Search EssentiallySports"
+    },
+    {
      "title": "5-Star Forward Bentley Lusakueno Sets UNC Official Visit - Tar Heel Times",
      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBTSjlZRnozVm9Ka19UZHV0X1AyaXJjXy14bndBSFg2bWtCY0J0dFlfTUJYdDMtLWg5VGMtUWpKYmk2YlQwdXE3QklxQjVEM2tGOFMwTThGbjloNEk?oc=5",
      "source": "Tar Heel Times",
@@ -2083,7 +2099,7 @@
     },
     {
      "title": "Some North Carolina universities would be non-compliant with college sports bill if it began today - FOX8 WGHP",
-     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOck0zRHM4eVBQUUlGRzlVS2pGelpjRTRQSXV3ekh4Tk1MZFhfYkY2OTlyRGJLVFFnRUw4VExIamhyNG9mYWpDNUloS2tYU2FzQWpyMmhacGp0aVNWLTVsR2E0c1I4SW5ESzY2SW9GelotN3RMdUJRYkkyWnFlMkJMNmdsVmxORFJOYVJlZmhyamxPcFVDTUpFa1ZYN1NuOEV1V3JpRUdta0JSTkxXTVB0RHp0WDFzT21nMnZJRWFZQmE3d2c?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOck0zRHM4eVBQUUlGRzlVS2pGelpjRTRQSXV3ekh4Tk1MZFhfYkY2OTlyRGJLVFFnRUw4VExIamhyNG9mYWpDNUloS2tYU2FzQWpyMmhacGp0aVNWLTVsR2E0c1I4SW5ESzY2SW9GelotN3RMdUJRYkkyWnFlMkJMNmdsVmxORFJOYVJlZmhyamxPcFVDTUpFa1ZYN1NuOEV1V3JpRUdta0JSTkxXTVB0RHp0WDFzT21nMnZJRWFZQmE3d2fSAcgBQVVfeXFMTm8yT0FWSmwtSXI4X1JMZkJIbUtrRDJJdWpPLUd3WDVlSzY0Ri1STlpwd245NV9DRWF5eVU3T0JrUU9sZERfNjdIYUFkY2o0V0dsczVvTmxINnc1YXZ1RFZHX1NZTUdUT2FPbFVaSzFYUDlhdHZkd3pCWTY5X082NnVmcUpkVkpiZW03NzYxLXVYa3VQSUdlWVMtdF9NQ21lS0dNSVJPUzZqeEl6Tmw0d1A2UkE0MjRuSVpzN2FXQUd0eHF4TkdsanU?oc=5",
      "source": "FOX8 WGHP",
      "feed": "NC colleges",
      "published": "2026-12-24T16:29:01+00:00",
@@ -2096,6 +2112,14 @@
      "feed": "UNC news",
      "published": "2026-12-24T16:21:53+00:00",
      "snippet": "Katherine Duff Smith Obituary Dec 13, 2026 Appalachian Funeral Service"
+    },
+    {
+     "title": "2027 UNC Baseball Player Spotlight: Walker McDuffie - Tar Heel Times",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBRRWFjQ2dJNzhJQVE2eWxPQkpMUkZlV2hlSEFlNE55OXNzTVNaOGtWNXVabTUwWVgzZk9tRTZ5ZUY1UnJITFM3Z3Fmcy1OU1ViVGYwZFlHYkdLekE?oc=5",
+     "source": "Tar Heel Times",
+     "feed": "UNC news",
+     "published": "2026-12-24T15:44:14+00:00",
+     "snippet": "2027 UNC Baseball Player Spotlight: Walker McDuffie Tar Heel Times"
     },
     {
      "title": "What UNC Football Is Hoping To Get Tonight Under the Christmas Tree - Sports Illustrated",
@@ -2138,6 +2162,14 @@
      "snippet": "Carolina Courtside: Malone Still Searching for Answers on UNC's Biggest Flaw Sports Illustrated"
     },
     {
+     "title": "A Year in Photos: Governor Stein Reflects on 2026 - NC Governor (.gov)",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQRXJPclZNLWdMZWJKbU0wdFJVbTZmZ2QyWmkxcktmV3FLYnF6c051cFlZRmhWdnltYTc2Q21yeDRNbVpleEphZnRmNVRfUTlkV1ItYjdkTEc1OVh0bWxqSnRyeGZXcjhrY1RZaDJONFQ4OGN4Tk9MZHYwb2xCOGJUQ2wwbEN0M0xsTTRtX19OVEpmRkZvelEyVDBjSQ?oc=5",
+     "source": "NC Governor (.gov)",
+     "feed": "NC colleges",
+     "published": "2026-12-23T08:00:00+00:00",
+     "snippet": "A Year in Photos: Governor Stein Reflects on 2026 NC Governor (.gov)"
+    },
+    {
      "title": "Cameron Fens receives some very encouraging news regarding his eligibility at UNC - Keeping It Heel",
      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOM2tJd01fWGl5RU0yb2Q2UHdWVDdkT1lNMVZ2MlhZVS1qbFBiTkVjdTZQczZXVjEtYXFtam0taFBkRjVyQjR0OTBCb25ZMjFrSi1pMktELTQ0YUo5cURwdDk0dUg3bFBKVTVkcVlLWHNTY2NTU1ExOU1JYi0xTExaSEZQTndQSTBZNG9RdDMxSEhUUDRyT3pkS3hYRkhnVk9DelhlUF9DNnFVbTQ?oc=5",
      "source": "Keeping It Heel",
@@ -2154,12 +2186,12 @@
      "snippet": "Cybersecurity expert weighs in on NC cyberattacks Spectrum News"
     },
     {
-     "title": "Live Clip: What Michael Malone Did After UNC's Blowout Loss to Kentucky\u2026 - 247Sports",
-     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxObXZ1TUxNNkpVSjhpb0lVLV9GMXJ5Y1BUX0ZBWlBPMHU1bjZSeXEtczlHc3kwREZTaEJRaFd6NUQ1RUsweWk1bnN4akhoRU81YWFqeHJ5QWZqV1FPNnNyUU9WZ3BzVk15RV9RamJ0Y09ZamNEOWhaRTFhaHlDelVTRmhacThUclRyVG1MaVRjcEMwcl9QMGdNd2dOSlBGbGhfTEZJLXIwN05wSERsbHdxVVVyeWE0UnpYRzUwUHVyeVc5SG9sZURV?oc=5",
-     "source": "247Sports",
+     "title": "How Bill Belichick Blew Up His Life\u2014And Put It Back Together - The Atlantic",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSHdlX2dTY3VaZ0NTVTd1MGJwYm1Dc1dadWQzamRtaG14bzhUN1ZiMVBwWHVLSkpFWU9aSXMwR2FMTmlYeXQ4RnVZemJkZENNNlBQSXBDOWlDUFppVmxmMWphNVRUaDk3ZkZ2N204QjZRT3JVc0RCRGFnRi1jTVg4WnhxX3k4djVkWUp1c0E0ZzBHbTdiek9PVw?oc=5",
+     "source": "The Atlantic",
      "feed": "UNC news",
-     "published": "2026-12-22T20:13:16+00:00",
-     "snippet": "Live Clip: What Michael Malone Did After UNC's Blowout Loss to Kentucky\u2026 247Sports"
+     "published": "2026-12-22T14:00:00+00:00",
+     "snippet": "How Bill Belichick Blew Up His Life\u2014And Put It Back Together The Atlantic"
     },
     {
      "title": "The Morning News: Chapel Hill Climbing Wall, UNC Football Allegations - Chapelboro.com",
@@ -2232,38 +2264,6 @@
      "feed": "UNC news",
      "published": "2026-12-21T17:46:00+00:00",
      "snippet": "UNC football players mulled boycott over racial discrimination, ex-staffer alleges Raleigh News & Observer"
-    },
-    {
-     "title": "UNC News: International recruiting concerns, basketball doubleheader awaits, more - Keeping It Heel",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNaHNwODFVX3FMVU50UnNxYUtDOGZKUVdMTWhPZmQ4TVBvVjZMVkVrSG5tN1BmbjJlRzNWcEVRSkpQXzJUS01UYWpkTkF6SkZOenVseU8tRUhBVU1XQmFEalR2MlhhUjNFTnhtMEVrbWU4dU11Zl9SSW9UaWY5RzVRMjFyMklNTWpOdU1LQi1pYmQ4ZnFrcDJlbHhPZXpYOUZoYnJWU3JHVQ?oc=5",
-     "source": "Keeping It Heel",
-     "feed": "UNC news",
-     "published": "2026-12-21T13:00:01+00:00",
-     "snippet": "UNC News: International recruiting concerns, basketball doubleheader awaits, more Keeping It Heel"
-    },
-    {
-     "title": "Top Stories of 2026: UNC Begins Planning Work for Carolina North, Stops Dean Dome Relocation - Chapelboro.com",
-     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOODRYTDdyV21tSVE1X2NmeFVad3E4NTdqck00cmU1MlJJdWl2UVlLZ3M1d2lrcFM3WUdGckx5WThsRWhzNkJ5Um5QeTFFRV9kZlZ5Q2d2cEF0bGl0S1paS19vcWlBVENVcHN3YWM0SVBPSTF0bDI1SnhsdjZPZUZsbkF6ZzNlRUhjQWJBOGtCQ0ttSGVDSHVHWWN1czNwVlJPYXQwMlFraDlELWFBWXhEQTNLVHNkdWxqNTZkajdLbXNrYlg3bGU3MzBnZDBtbEZ2ZzFVVQ?oc=5",
-     "source": "Chapelboro.com",
-     "feed": "UNC news",
-     "published": "2026-12-21T10:26:16+00:00",
-     "snippet": "Top Stories of 2026: UNC Begins Planning Work for Carolina North, Stops Dean Dome Relocation Chapelboro.com"
-    },
-    {
-     "title": "Tar Heels Look To Rebound Monday Vs. The Citadel - University of North Carolina Athletics",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQdGswM0Q1NVppRGZMbDh6blVOcWRqTlF5MkVZMDI4Wk9McmF5T0tWVldBejRWOFo4MmMwblBSeUw4cXBYaWV3YkhKSTQ5bThWem1RNDdpcThjNXFnQkdTZ213ZTNFdExQWU9SLTRtNDRscnNQOWNkbXlndWM5ZFdrWUY2cmUydVVrVUMzUlpHWEdTeHBxV29mN3hlbkxYclZB?oc=5",
-     "source": "University of North Carolina Athletics",
-     "feed": "UNC news",
-     "published": "2026-12-20T21:55:21+00:00",
-     "snippet": "Tar Heels Look To Rebound Monday Vs. The Citadel University of North Carolina Athletics"
-    },
-    {
-     "title": "Triangle schools are home to largest MBA programs in North Carolina - The Business Journals",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPU3VVbE0xSWVaWjFUT3h2VE0tbUhkZFBBQW10VnEwZGt2RnlWVHRpNXh6SWRlQ0NEcVpCOFg1bEs5bG9oRFhvLTNmTHdHSXhzaHdsRXdCWVRZUVgybDlpX3pCTzFESG93N0UtdG9OQkl6NU9UY1I4VEJwOEM4WkRQTzN4LXRoemxReUI2dmlRY21Xbzd1d3o1ZVRabFc0Y3kxMVNEejdPRWE5VnNidy1XRA?oc=5",
-     "source": "The Business Journals",
-     "feed": "NC colleges",
-     "published": "2026-12-18T13:00:00+00:00",
-     "snippet": "Triangle schools are home to largest MBA programs in North Carolina The Business Journals"
     }
    ]
   }
